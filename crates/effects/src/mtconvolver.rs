@@ -211,11 +211,14 @@ impl Spectrum {
 
     /// `self += g · x · h`, bin by bin.
     fn add_product(&mut self, x: &Spectrum, h: &Spectrum, g: f32) {
+        // Six slices of one length: no bounds check per bin, so the loop
+        // runs several bins at a time.
         let n = self.re.len();
+        let (re, im) = (&mut self.re[..n], &mut self.im[..n]);
         let (xr, xi, hr, hi) = (&x.re[..n], &x.im[..n], &h.re[..n], &h.im[..n]);
         for k in 0..n {
-            self.re[k] += g * (xr[k] * hr[k] - xi[k] * hi[k]);
-            self.im[k] += g * (xr[k] * hi[k] + xi[k] * hr[k]);
+            re[k] += g * (xr[k] * hr[k] - xi[k] * hi[k]);
+            im[k] += g * (xr[k] * hi[k] + xi[k] * hr[k]);
         }
     }
 }

@@ -353,34 +353,40 @@ impl FilterChannel {
     fn process_blocks(&mut self, buffer: &mut [f32]) {
         let n = self.coefficients.len();
         let m = &self.block_coefficients;
-        let row = |sec: usize, r: usize| &m[32 * sec + 4 * r..32 * sec + 4 * r + 4];
+        // A section's eight rows of four, read once before its pass over the
+        // buffer.
+        let rows = |sec: usize| -> [[f32; 4]; 8] {
+            std::array::from_fn(|r| m[32 * sec + 4 * r..32 * sec + 4 * r + 4].try_into().unwrap_or_default())
+        };
         // ((M0·x3 + M1·x2) + M2·x1) + M3·x0 + (((M4·s3 + M5·s2) + M6·s1) + M7·s0).
-        let first = |sec: usize, x: [f32; 4], s: [f32; 4]| {
-            let mut y = lanes_add(lanes_mul(row(sec, 0), x[3]), lanes_mul(row(sec, 1), x[2]));
-            y = lanes_add(y, lanes_mul(row(sec, 2), x[1]));
-            y = lanes_add(y, lanes_mul(row(sec, 3), x[0]));
-            let mut w = lanes_add(lanes_mul(row(sec, 4), s[3]), lanes_mul(row(sec, 5), s[2]));
-            w = lanes_add(w, lanes_mul(row(sec, 6), s[1]));
-            w = lanes_add(w, lanes_mul(row(sec, 7), s[0]));
+        let first = |m: &[[f32; 4]; 8], x: [f32; 4], s: [f32; 4]| {
+            let mut y = lanes_add(lanes_mul(&m[0], x[3]), lanes_mul(&m[1], x[2]));
+            y = lanes_add(y, lanes_mul(&m[2], x[1]));
+            y = lanes_add(y, lanes_mul(&m[3], x[0]));
+            let mut w = lanes_add(lanes_mul(&m[4], s[3]), lanes_mul(&m[5], s[2]));
+            w = lanes_add(w, lanes_mul(&m[6], s[1]));
+            w = lanes_add(w, lanes_mul(&m[7], s[0]));
             lanes_add(y, w)
         };
         let mut i = 0;
         while i < n {
+            let m0 = rows(i);
             let mut s0: [f32; 4] = self.block_state[4 * i..4 * i + 4].try_into().unwrap_or_default();
             if i + 1 < n {
+                let m1 = rows(i + 1);
                 let mut s1: [f32; 4] = self.block_state[4 * i + 4..4 * i + 8].try_into().unwrap_or_default();
                 for block in buffer.chunks_exact_mut(4) {
                     let x = [block[0], block[1], block[2], block[3]];
-                    let y = first(i, x, s0);
+                    let y = first(&m0, x, s0);
                     // (((((N4·t3 + N5·t2) + N6·t1) + N7·t0) + N0·y3) + N1·y2) + N2·y1) + N3·y0.
-                    let mut z = lanes_add(lanes_mul(row(i + 1, 4), s1[3]), lanes_mul(row(i + 1, 5), s1[2]));
-                    z = lanes_add(z, lanes_mul(row(i + 1, 6), s1[1]));
-                    z = lanes_add(z, lanes_mul(row(i + 1, 7), s1[0]));
+                    let mut z = lanes_add(lanes_mul(&m1[4], s1[3]), lanes_mul(&m1[5], s1[2]));
+                    z = lanes_add(z, lanes_mul(&m1[6], s1[1]));
+                    z = lanes_add(z, lanes_mul(&m1[7], s1[0]));
                     s0 = [y[2], y[3], x[2], x[3]];
-                    z = lanes_add(z, lanes_mul(row(i + 1, 0), y[3]));
-                    z = lanes_add(z, lanes_mul(row(i + 1, 1), y[2]));
-                    z = lanes_add(z, lanes_mul(row(i + 1, 2), y[1]));
-                    z = lanes_add(z, lanes_mul(row(i + 1, 3), y[0]));
+                    z = lanes_add(z, lanes_mul(&m1[0], y[3]));
+                    z = lanes_add(z, lanes_mul(&m1[1], y[2]));
+                    z = lanes_add(z, lanes_mul(&m1[2], y[1]));
+                    z = lanes_add(z, lanes_mul(&m1[3], y[0]));
                     s1 = [z[2], z[3], y[2], y[3]];
                     block.copy_from_slice(&z);
                 }
@@ -390,7 +396,7 @@ impl FilterChannel {
             } else {
                 for block in buffer.chunks_exact_mut(4) {
                     let x = [block[0], block[1], block[2], block[3]];
-                    let y = first(i, x, s0);
+                    let y = first(&m0, x, s0);
                     block.copy_from_slice(&y);
                     s0 = [y[2], y[3], x[2], x[3]];
                 }

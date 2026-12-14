@@ -12,8 +12,13 @@ impl FlueVoice {
     /// y_k(n+1) = G_k·(a_k·y_k(n) + c_k·x_k(n)), for every mode.
     pub fn update_mode_y(&mut self) {
         let r = &mut self.resonator;
-        for k in 0..r.y_next.len() {
-            r.y_next[k] = r.y_scale[k] * (r.y_feedback[k] * r.y[k] + r.coupling[k] * r.x[k]);
+        // Slices of one length, so the loop runs without a bounds check per
+        // read and 4 modes at a time.
+        let n = r.y_next.len();
+        let (y_scale, y_feedback, coupling) = (&r.y_scale[..n], &r.y_feedback[..n], &r.coupling[..n]);
+        let (y, x) = (&r.y[..n], &r.x[..n]);
+        for (k, y_next) in r.y_next.iter_mut().enumerate() {
+            *y_next = y_scale[k] * (y_feedback[k] * y[k] + coupling[k] * x[k]);
         }
     }
 
@@ -41,24 +46,45 @@ impl FlueVoice {
         let s = &self.jet_state;
         let drive = s.gate * s.drive;
         let shared = s.gate.mul_add(s.noise_drive, s.bernoulli);
+        // Slices of one length: no bounds check per read.
+        let (jet_weight, x_feedback, coupling, x_scale) =
+            (&r.jet_weight[..modes], &r.x_feedback[..modes], &r.coupling[..modes], &r.x_scale[..modes]);
+        let (x, y, y_next) = (&r.x[..modes], &r.y[..modes], &r.y_next[..modes]);
+        let x_next = &mut r.x_next[..modes];
         for k in 0..modes {
-            let v = shared + r.jet_weight[k] * drive;
-            let v = v + r.x_feedback[k] * r.x[k];
-            let v = v - r.coupling[k] * r.y_next[k];
-            r.x_next[k] = r.x_scale[k] * v;
+            let v = shared + jet_weight[k] * drive;
+            let v = v + x_feedback[k] * x[k];
+            let v = v - coupling[k] * y_next[k];
+            x_next[k] = x_scale[k] * v;
         }
 
+        // Mode k adds to lane k mod 4: whole groups of four first, then the
+        // modes left over, each on its own lane.
+        let (radiation_x, radiation_y) = (&r.radiation_x[..modes], &r.radiation_y[..modes]);
+        let (side_x, side_y, mouth_weight) = (&r.side_x[..modes], &r.side_y[..modes], &r.mouth_weight[..modes]);
         let mut side = [0.0f32; 4];
         let mut radiated = [0.0f32; 4];
         let mut mouth = [0.0f32; 4];
-        for k in 0..modes {
-            let lane = k % 4;
-            let sum = r.y_next[k] + r.y[k];
-            let m = r.radiation_x[k] * r.x_next[k] + sum * r.radiation_y[k];
-            let n = r.x_next[k] * r.side_x[k] + sum * r.side_y[k];
+        let whole = modes - modes % 4;
+        for first in (0..whole).step_by(4) {
+            for lane in 0..4 {
+                let k = first + lane;
+                let sum = y_next[k] + y[k];
+                let m = radiation_x[k] * x_next[k] + sum * radiation_y[k];
+                let n = x_next[k] * side_x[k] + sum * side_y[k];
+                side[lane] += n;
+                radiated[lane] += m;
+                mouth[lane] += m * mouth_weight[k];
+            }
+        }
+        for k in whole..modes {
+            let lane = k - whole;
+            let sum = y_next[k] + y[k];
+            let m = radiation_x[k] * x_next[k] + sum * radiation_y[k];
+            let n = x_next[k] * side_x[k] + sum * side_y[k];
             side[lane] += n;
             radiated[lane] += m;
-            mouth[lane] += m * r.mouth_weight[k];
+            mouth[lane] += m * mouth_weight[k];
         }
         let mouth_velocity = lane_sum(mouth);
         self.output.radiated = lane_sum(radiated);
