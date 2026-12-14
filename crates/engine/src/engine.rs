@@ -912,11 +912,19 @@ impl AudioEngine {
         (self.frames_done - self.frames_done % nfx::BLOCK as u64) as f64 / self.config.sample_rate as f64
     }
 
-    /// Render one block into `left`/`right` (equal lengths ≤ `max_block`).
-    /// Events are applied at their sample offsets within the block.
+    /// Render one block into `left`/`right` (to the shorter of the two).
+    /// Events are applied at their sample offsets within the block. More
+    /// than `max_block` frames are rendered as blocks of that length.
     pub fn process(&mut self, left: &mut [f32], right: &mut [f32]) {
+        let n = left.len().min(right.len());
+        let max = self.config.max_block;
+        if n > max {
+            for (left, right) in left[..n].chunks_mut(max).zip(right[..n].chunks_mut(max)) {
+                self.process(left, right);
+            }
+            return;
+        }
         let began = std::time::Instant::now();
-        let n = left.len().min(right.len()).min(self.config.max_block);
         self.origin = self.frames_done;
         self.flush_deferred();
         self.collect_events();

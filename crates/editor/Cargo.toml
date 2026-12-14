@@ -10,20 +10,20 @@ omnicoustic.workspace = true
 serde.workspace = true
 ron.workspace = true
 midir = "0.11"
-# GPUI is pre-1.0: GPUI Kit 0.9.1 pins the matching gpui-pre =0.3.12 snapshot
+# GPUI is pre-1.0: GPUI Kit 1.0.0 pins the matching gpui =0.3.0 release
 # (runtime-compiled Metal shaders, so no full Xcode is needed). Only the
 # core facade is used.
 gpui-kit.workspace = true
 anyhow = "1"
 thiserror.workspace = true
-gpui-test-support = { package = "gpui-pre", version = "=0.3.12", optional = true, features = ["test-support"] }
-gpui-platform-test-support = { package = "gpui-pre-platform", version = "=0.3.12", optional = true, features = ["test-support"] }
+gpui-test-support = { package = "gpui", version = "=0.3.0", optional = true, features = ["test-support"] }
+gpui-platform-test-support = { package = "gpui_platform", version = "=0.3.0", optional = true, features = ["test-support"] }
 # Same major as GPUI's own `image`, for scaling and marking check pictures.
 image = { version = "0.25", default-features = false, features = ["png"], optional = true }
 
 [target.'cfg(target_os = "macos")'.dependencies]
 # The fork in vendor/gpui, through the workspace's [patch.crates-io].
-gpui-pre-macos = "=0.3.12"
+gpui_platform_macos = "=0.3.0"
 raw-window-handle = "0.6"
 
 [features]

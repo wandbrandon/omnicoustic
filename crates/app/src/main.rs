@@ -2,7 +2,7 @@
 //!
 //!   cargo run -p omnicoustic-app [-- INSTRUMENT]
 //!   cargo run -p omnicoustic-app --features check -- `INSTRUMENT` --snapshot out.png [--angle keys|inside|mics] [--tab voicing] [--chord]
-//!   cargo run -p omnicoustic-app --features check -- --check OUTDIR [--quick]     (scripts/ui/check.sh)
+//!   cargo run -p omnicoustic-app --features check -- --check OUTDIR [--smoke | --quick]     (scripts/ui/check.sh)
 //!
 //! INSTRUMENT is a catalogue id such as `steinwayny` (the default) or `harp`.
 //! Sound comes from Omnicoustic's own instrument library
@@ -24,7 +24,8 @@ struct Args {
     tab: Option<String>,
     chord: bool,
     check: Option<std::path::PathBuf>,
-    quick: bool,
+    #[cfg(feature = "check")]
+    depth: editor::check::Depth,
 }
 
 fn parse_args() -> Args {
@@ -35,7 +36,8 @@ fn parse_args() -> Args {
         tab: None,
         chord: false,
         check: None,
-        quick: false,
+        #[cfg(feature = "check")]
+        depth: editor::check::Depth::Full,
     };
     let mut it = std::env::args().skip(1);
     while let Some(a) = it.next() {
@@ -45,7 +47,10 @@ fn parse_args() -> Args {
             "--tab" => args.tab = it.next(),
             "--chord" => args.chord = true,
             "--check" => args.check = it.next().map(Into::into),
-            "--quick" => args.quick = true,
+            #[cfg(feature = "check")]
+            "--quick" => args.depth = editor::check::Depth::Quick,
+            #[cfg(feature = "check")]
+            "--smoke" => args.depth = editor::check::Depth::Smoke,
             _ if !a.starts_with('-') => args.instrument = a,
             other => eprintln!("omnicoustic-app: ignoring argument {other:?}"),
         }
@@ -73,22 +78,37 @@ fn main() {
             ..Default::default()
         };
         let instrument = args.instrument.clone();
-        let (window, view) = gpui_kit::open_window(options, cx, |window, cx| {
-            let view = cx.new(|cx| Omni::new(&instrument, |midi| Arc::new(audio::Device::new(midi)), cx));
+        // A check plays to the device, so its blocks are timed, but muted.
+        let sounding = if args.check.is_some() { audio::Sounding::Muted } else { audio::Sounding::Heard };
+        // GPUI opens the window on its executor; the rest follows once it is open.
+        let opening = gpui_kit::open_window(options, cx, move |window, cx| {
+            let view = cx.new(|cx| Omni::new(&instrument, |midi| Arc::new(audio::Device::new(midi, sounding)), cx));
             view.read(cx).focus().clone().focus(window, cx);
             view
+        });
+        cx.spawn(async move |cx| {
+            let (window, view) = match opening.await {
+                Ok(opened) => opened,
+                Err(e) => {
+                    eprintln!("omnicoustic-app: failed to open the window: {e}");
+                    cx.update(|cx| cx.quit());
+                    return;
+                }
+            };
+            cx.update(|cx| {
+                cx.activate(true);
+                view.update(cx, |v, _| v.set_start(args.angle.as_deref(), args.tab.as_deref(), args.chord));
+                if let Some(dir) = args.check {
+                    #[cfg(feature = "check")]
+                    editor::check::schedule(window, view.clone(), dir, args.depth, cx);
+                    #[cfg(not(feature = "check"))]
+                    eprintln!("omnicoustic-app: --check {} needs `--features check`", dir.display());
+                } else if let Some(path) = args.snapshot {
+                    snapshot::schedule(window, view, path, cx);
+                }
+            });
         })
-        .expect("failed to open the window");
-        cx.activate(true);
-        view.update(cx, |v, _| v.set_start(args.angle.as_deref(), args.tab.as_deref(), args.chord));
-        if let Some(dir) = args.check {
-            #[cfg(feature = "check")]
-            editor::check::schedule(window, view.clone(), dir, args.quick, cx);
-            #[cfg(not(feature = "check"))]
-            eprintln!("omnicoustic-app: --check {} needs `--features check`", dir.display());
-        } else if let Some(path) = args.snapshot {
-            snapshot::schedule(window, view, path, cx);
-        }
+        .detach();
     });
 }
 

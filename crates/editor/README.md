@@ -49,7 +49,7 @@ MIDI keyboards connect by themselves, also when plugged in later, and play on an
 
 ## Self-check
 
-`scripts/ui/check.sh` builds the app with `--features check` and drives the real window offscreen through GPUI's own mouse and keyboard events, then writes `target/ui-check/report.md`, a gallery (`index.html`) and contact sheets (`sheet-NN.png`, failures first). It exits 1 when anything failed. `--quick` takes 9 instruments (3 presets each) at two sizes (about 3 minutes); the full run takes all 52 at three.
+`scripts/ui/check.sh` builds the app with `--features check` and drives the real window offscreen through GPUI's own mouse and keyboard events, then writes `target/ui-check/report.md`, a gallery (`index.html`) and contact sheets (`sheet-NN.png`, failures first). It exits 1 when anything failed. The check plays muted. `--smoke` is the fast gate for a change that should not touch the window, such as a dependency update: the window opens, the engine plays, keys, pedals, MIDI, the add menu, the organ's console and the violin's sections work, and three instruments keep the layout rules (about a minute). `--quick` takes 9 instruments (3 presets each) at two sizes (about 3 minutes); the full run takes all 52 at three.
 
 - **Engine:** it must be playing within 20 s.
 - **Controls:** every clickable element in the graph and in every opened node is clicked and must change something; every knob and slider is dragged and must move its value; the model menu changes the mic; Save must write a preset (into the check's folder, `OMNICOUSTIC_PRESETS`).

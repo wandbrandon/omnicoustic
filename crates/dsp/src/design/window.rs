@@ -26,27 +26,31 @@ fn bessel_i0(x: f64) -> f64 {
     }
 }
 
-/// Kaiser window of `n` points, computed from the middle to the
-/// start and mirrored.
+/// Kaiser window of `n` points: I₀(β·√(1 − (2x/(n−1))²)) / I₀(β) with x the
+/// distance from the middle, computed for the first half and mirrored. One
+/// point is 1.
 pub fn kaiser(beta: f64, n: usize) -> Vec<f64> {
+    if n == 1 {
+        return vec![1.0];
+    }
     let mut w = vec![0.0; n];
     let norm = bessel_i0(beta);
     let span = (n as f64 - 1.0) * (n as f64 - 1.0);
-    let centre = (1.0 - (n & 1) as f64) * 0.5;
-    for i in 0..n {
-        if i > n / 2 {
-            w[i] = w[n - 1 - i];
-            continue;
-        }
-        let x = centre + i as f64;
+    let middle = (n as f64 - 1.0) * 0.5;
+    for i in 0..n.div_ceil(2) {
+        let x = middle - i as f64;
         let v = (x * x * -4.0) / span + 1.0;
-        w[n / 2 - i] = bessel_i0(beta * if v < 0.0 { 0.0 } else { v }.sqrt()) / norm;
+        w[i] = bessel_i0(beta * if v < 0.0 { 0.0 } else { v }.sqrt()) / norm;
+        w[n - 1 - i] = w[i];
     }
     w
 }
 
-/// The Hamming window 0.54 − 0.46 cos(2πi/(n−1)), computed to the middle then mirrored.
+/// The Hamming window 0.54 − 0.46 cos(2πi/(n−1)), computed to the middle then mirrored. One point is 1.
 pub fn hamming(n: usize) -> Vec<f64> {
+    if n == 1 {
+        return vec![1.0];
+    }
     let mut w = vec![0.0; n];
     for i in 0..n {
         w[i] =

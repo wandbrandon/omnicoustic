@@ -70,7 +70,6 @@ fn every_round_returns_every_item_exactly_once_at_any_size() {
 // smaller than the work of one block (a preset with more harp banks than
 // `max_voices`) would reach it. COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: a Pool::start over capacity panics after queuing capacity items; the next round returns the strays and may return before its own items ran"]
 fn a_round_over_capacity_does_not_leak_into_the_next_round() {
     let pool = Pool::new(2, 2, Priority::Ordinary);
     let mut items: Vec<Square> = (0..3).map(Square::new).collect();

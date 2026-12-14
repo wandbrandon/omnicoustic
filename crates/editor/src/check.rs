@@ -31,6 +31,11 @@
 //!   and the hint, the instrument doesn't show through the deck, and the Keys
 //!   view fills the window with the keys. Clicking each instrument plays it.
 //!
+//! How much of this a run does is its [`Depth`]: `Smoke` is the gate for a
+//! change that should not touch the window's behaviour (a dependency update,
+//! a refactor) and takes about a minute; `Quick` and `Full` do all of it,
+//! on eleven instruments or on every one. The app plays a check muted.
+//!
 //! It writes `report.md` and a picture gallery (`index.html`) to the output
 //! folder and exits with status 1 when anything failed.
 use crate::console::control_tag;
@@ -49,6 +54,23 @@ use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, mpsc};
 use std::time::{Duration, Instant};
+
+/// How much a run checks.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Depth {
+    /// The window opens, the engine plays, keys, pedals, MIDI and the add
+    /// menu work, the organ's console and the violin's sections work, and
+    /// three instruments keep the layout rules at one size. Nothing that
+    /// times the audio device or sweeps the library.
+    Smoke,
+    /// Every step, on one instrument of each shape at two sizes.
+    Quick,
+    /// Every step, on every instrument at three sizes.
+    Full,
+}
+
+/// The instruments `Depth::Smoke` lays out: a piano, the organ and the violin.
+const SMOKE: [&str; 3] = ["steinwayny", "church-organ", "violin"];
 
 const SIZES: [(f32, f32); 3] = [(1440., 1040.), (1200., 820.), (1920., 1200.)];
 /// The instruments `--quick` sweeps: one of each kind of shape.
@@ -663,12 +685,14 @@ impl Ears {
     }
 }
 
-pub fn schedule(window: AnyWindowHandle, view: Entity<Omni>, out: PathBuf, quick: bool, cx: &mut App) {
+pub fn schedule(window: AnyWindowHandle, view: Entity<Omni>, out: PathBuf, depth: Depth, cx: &mut App) {
     cx.spawn(async move |cx| {
         let _ = std::fs::create_dir_all(&out);
         let mut d = Driver { cx, window, view, out: out.clone() };
         let mut r = Report::default();
-        run(&mut d, &mut r, quick).await;
+        let start = Instant::now();
+        run(&mut d, &mut r, depth).await;
+        r.notes.push(format!("{depth:?} check in {:.0} s.", start.elapsed().as_secs_f32()));
         let failed = !r.failures.is_empty();
         write(&out, &r);
         println!(
@@ -708,7 +732,8 @@ fn nodes_off_line(v: &Omni) -> Vec<String> {
         .collect()
 }
 
-async fn run(d: &mut Driver<'_>, r: &mut Report, quick: bool) {
+async fn run(d: &mut Driver<'_>, r: &mut Report, depth: Depth) {
+    let quick = depth != Depth::Full;
     d.resize(SIZES[0].0, SIZES[0].1).await;
     match d.settle_engine().await {
         Some(t) if d.read(|v| matches!(v.sound.status, crate::sound::Status::Playing { .. })) => {
@@ -718,6 +743,17 @@ async fn run(d: &mut Driver<'_>, r: &mut Report, quick: bool) {
             let s = d.read(|v| format!("{:?}", v.sound.status));
             r.fail("engine", format!("the engine is not playing after 20 s: {s}"));
         }
+    }
+    if depth == Depth::Smoke {
+        step!(d, r, "Knob changes, silent", settings_changes(d, false));
+        step!(d, r, "Add menu by right-click and search", add_menu_gestures(d, r));
+        step!(d, r, "Playing", playing(d, r));
+        #[cfg(unix)]
+        step!(d, r, "MIDI", midi(d, r));
+        step!(d, r, "An organ's console", organ_console(d, r));
+        step!(d, r, "A violin's sections", violin_sections(d, r));
+        step!(d, r, "Three instruments at one size", sweep(d, r, depth));
+        return;
     }
     // Held first: nothing else is rendering, so what it costs is the window's and the engine's own.
     step!(d, r, "Chord held in the graph", held_chord(d, None));
@@ -737,7 +773,7 @@ async fn run(d: &mut Driver<'_>, r: &mut Report, quick: bool) {
     step!(d, r, "A violin's sections", violin_sections(d, r));
     step!(d, r, "Sound of every instrument", sound_everywhere(d, r, quick));
     step!(d, r, "Every preset in the window", presets(d, r, quick));
-    step!(d, r, "Every instrument at every size", sweep(d, r, quick));
+    step!(d, r, "Every instrument at every size", sweep(d, r, depth));
 }
 
 const CHORD: [u8; 6] = [48, 55, 60, 64, 67, 72];
@@ -2766,10 +2802,14 @@ async fn check_here(d: &mut Driver<'_>, r: &mut Report, label: &str) {
 }
 
 /// Every instrument, angle and window size: layout rules, and a picture of each main view.
-async fn sweep(d: &mut Driver<'_>, r: &mut Report, quick: bool) {
+async fn sweep(d: &mut Driver<'_>, r: &mut Report, depth: Depth) {
     let ids: Vec<String> = d.read(|v| v.catalog.entries().iter().map(|e| e.id.clone()).collect());
-    let ids: Vec<String> = if quick { ids.into_iter().filter(|i| QUICK.contains(&i.as_str())).collect() } else { ids };
-    let sizes: &[(f32, f32)] = if quick { &SIZES[..2] } else { &SIZES };
+    let (kept, sizes): (Option<&[&str]>, &[(f32, f32)]) = match depth {
+        Depth::Smoke => (Some(&SMOKE), &SIZES[..1]),
+        Depth::Quick => (Some(&QUICK), &SIZES[..2]),
+        Depth::Full => (None, &SIZES),
+    };
+    let ids: Vec<String> = ids.into_iter().filter(|i| kept.is_none_or(|k| k.contains(&i.as_str()))).collect();
     for (si, (w, h)) in sizes.iter().enumerate() {
         d.resize(*w, *h).await;
         for id in &ids {

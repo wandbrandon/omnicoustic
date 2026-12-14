@@ -81,7 +81,6 @@ fn parse_is_total_and_well_formed_messages_stay_in_range() {
 // byte 248 (= 120 + 128) is a `Controller` 120 instead of all-off. Who
 // controls it: MIDI input bytes. COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: parse(&[0x90, 60, 128]) is NoteOn with velocity 0, parse(&[0xb0, 248, 0]) a Controller 120 not AllOff"]
 fn parse_of_bytes_with_the_high_bit_set_keeps_its_meaning() {
     let on = MidiMessage::parse(&[0x90, 60, 128]);
     assert!(
@@ -235,7 +234,6 @@ fn players_prepare_and_play_at_the_edges_of_the_sample_rate_range() {
 // product does not reach it; the API accepts it. Who controls it: host block
 // length through any other caller. COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: Renderer::render with a block longer than MAX_STREAM_BLOCK leaves the tail of the output untouched"]
 fn a_host_block_longer_than_the_stream_limit_is_fully_written() {
     let Some((_, _, player)) = prepared("celesta", 48_000) else { return };
     let (_controls, mut renderer) = player.stream();
@@ -276,7 +274,6 @@ fn unequal_buffers_render_to_the_shorter() {
 // value tried (inf, 1e30, -1, 2, out-of-range channel) is harmless, and the
 // church organ was unaffected. COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: Controls::apply(PitchBend { value: NaN }) makes every keyed instrument output NaN afterwards; the violin panics"]
 fn a_nan_controller_value_is_harmless() {
     let Some((_, _, player)) = prepared("celesta", 48_000) else { return };
     let (controls, mut renderer) = player.stream();
@@ -293,7 +290,6 @@ fn a_nan_controller_value_is_harmless() {
 // whole stream (and, in a shared player, later streams) stays poisoned, and a
 // randomized run that fed it to a player went on to spin for minutes in `render`.
 #[test]
-#[ignore = "counterexample: a NaN or infinite pedal 67 makes the output NaN"]
 fn a_nan_third_pedal_before_a_note_is_harmless() {
     let Some((_, _, player)) = prepared("celesta", 48_000) else { return };
     let (controls, mut renderer) = player.stream();
@@ -307,7 +303,6 @@ fn a_nan_third_pedal_before_a_note_is_harmless() {
 }
 
 #[test]
-#[ignore = "counterexample: a NaN wheel on the violin panics in Bow::slow (clamp with NaN)"]
 fn a_nan_wheel_on_the_violin_does_not_panic() {
     let Some((_, _, player)) = prepared("violin", 48_000) else { return };
     let (controls, mut renderer) = player.stream();
@@ -327,7 +322,6 @@ fn a_nan_wheel_on_the_violin_does_not_panic() {
 // `[Pedal(Cc69, 1e30), NoteOn(78)]` then a 64-frame block, on the celesta.
 // Who controls it: host/API only (wire MIDI gives 0..=1). COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: Pedal(Cc69, 1e30) followed by a note makes Renderer::render spin forever"]
 fn a_huge_fourth_pedal_value_does_not_hang_the_renderer() {
     let Some((_, _, player)) = prepared("celesta", 48_000) else { return };
     let (tx, rx) = std::sync::mpsc::channel();

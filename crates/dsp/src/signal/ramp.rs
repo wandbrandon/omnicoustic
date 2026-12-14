@@ -20,10 +20,10 @@ impl Linear {
         Self { value, target: value, step: 0.0, count: 0 }
     }
 
-    /// `steps` is truncated to an integer.
+    /// `steps` is truncated to an integer; fewer than one step is at once.
     pub fn set(&mut self, target: f32, steps: f32) {
         self.target = target;
-        let n = steps as i32 as u32;
+        let n = (steps as i32).max(0) as u32;
         self.count = n;
         if n != 0 && (target - self.value).abs() >= 1e-6 {
             self.step = (target - self.value) / n as f32;
@@ -107,7 +107,7 @@ impl Exp {
 
     /// Towards `target` over `samples` by a constant factor
     /// (ln of the ratio over the length, clamped to ±20, through expf);
-    /// at once when the length is 0 or the value is within 1e-6. A target
+    /// at once when the length is under one sample or the value is within 1e-6. A target
     /// across zero from the value is reached at once too. Non-finite
     /// values and |target| ≥ 1e20 fail the trial's assertion; here they
     /// leave the ramp unchanged.
@@ -119,7 +119,7 @@ impl Exp {
         }
         self.target = target;
         self.count = samples as u32;
-        if samples == 0.0 || (((target - cur).abs()) as f64) < 1e-6 {
+        if self.count == 0 || (((target - cur).abs()) as f64) < 1e-6 {
             self.value = target;
             self.step = 1.0;
             self.count = 0;

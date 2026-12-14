@@ -166,6 +166,8 @@ impl<W: Work> Pool<W> {
     pub fn start(&self, items: &mut Vec<W>) -> usize {
         let s = &*self.shared;
         let n = items.len();
+        // Checked before anything is queued, so a refused round leaves nothing behind for the next.
+        assert!(n <= s.todo.capacity(), "pool: more than {} items at once", s.todo.capacity());
         s.schedule.set(Schedule::InBlock);
         for item in items.drain(..) {
             if s.todo.push(item).is_err() {

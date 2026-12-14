@@ -54,7 +54,6 @@ fn the_four_keyboards_mapping_is_total_and_in_range() {
 // wire protocol has 7-bit velocities: a corrupt stream plays louder than
 // a full-velocity note. Who controls it: MIDI bytes. COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: four_keyboards(&[0x91, 60, 255]) is a note-on of velocity 2.0 (255/127)"]
 fn a_velocity_byte_above_127_is_not_louder_than_full() {
     let Some(Action::NoteOn { velocity, .. }) = four_keyboards(&[0x91, 60, 255]) else { panic!("no note-on") };
     assert!(velocity <= 1.0, "velocity {velocity}");

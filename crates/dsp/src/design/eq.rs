@@ -122,6 +122,10 @@ pub fn design(kind: BandKind, f: f32, q: f32, gain_db: f32) -> Section {
         }
         _ => (kind, q),
     };
+    // A quality of zero or less has no bandwidth: the band passes the signal as it is.
+    if !(q > 0.0) {
+        return BYPASS;
+    }
     let fc = f.max(3.0e-5_f32);
     let fc = 0.99997_f32.min(fc);
     let w0 = (fc as f64 * std::f64::consts::PI) as f32;

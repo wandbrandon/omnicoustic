@@ -149,7 +149,8 @@ impl Settings {
     #[must_use]
     pub fn key(&self, place: usize, velocity: u8, page: Page) -> Option<Key> {
         let u = self.remapped(velocity);
-        let of_three = (2.0 * u).round() as usize;
+        // A remap outside 0..=1 (a hand-written preset) stays on the three choices.
+        let of_three = ((2.0 * u).round() as usize).min(2);
         let upper = u >= 0.5;
         Some(match (page, place) {
             (Page::First, 0) => Key::Next(Switch::Play(

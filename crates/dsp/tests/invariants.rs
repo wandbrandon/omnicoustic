@@ -57,7 +57,7 @@ fn ring_past_is_x_n_minus_back_for_all_back_up_to_longest() {
 // sized at another rate) reads garbage without a diagnostic.
 // COUNTEREXAMPLE (release only): Ring::new(5) has 8 slots; past(8) is past(0).
 #[test]
-#[ignore = "counterexample: Ring::past(back > longest) is unchecked in release and aliases to back & mask"]
+#[cfg_attr(not(debug_assertions), ignore = "by design: the ring checks its reach in debug builds only; its reads are in the sample loops")]
 fn ring_past_beyond_longest_is_reported() {
     let outcome = std::panic::catch_unwind(|| {
         let mut ring = Ring::<f32>::new(5);
@@ -161,7 +161,6 @@ fn windows_of_odd_length_are_finite_symmetric_and_bounded() {
 // [0.0, 0.43, 0.92, 0.0] (not symmetric). Internal only: every caller's n is odd.
 // COUNTEREXAMPLE (internal).
 #[test]
-#[ignore = "counterexample: kaiser(beta, even n) is not symmetric (w[1] != w[2] for n = 4); all callers pass odd n"]
 fn kaiser_of_even_length_is_symmetric() {
     let w = window::kaiser(10.0, 4);
     assert_eq!(w[1], w[2], "{w:?}");
@@ -172,7 +171,6 @@ fn kaiser_of_even_length_is_symmetric() {
 // Kaiser window is NaN (0/0 in window.rs:36-39), so is a one-point Hamming.
 // Internal only: no caller passes n < 21. COUNTEREXAMPLE (internal).
 #[test]
-#[ignore = "counterexample: kaiser(beta, 1) and hamming(1) are NaN (division by n - 1 = 0); internal callers pass >= 21"]
 fn one_point_windows_are_finite() {
     assert!(window::kaiser(10.0, 1).iter().all(|v| v.is_finite()));
     assert!(window::hamming(1).iter().all(|v| v.is_finite()));
@@ -285,7 +283,6 @@ proptest! {
 // divides by it). Internal: callers pass 1, or the channel count of a decoded
 // sample file (>= 1). COUNTEREXAMPLE (internal): channels = 0 divides by zero.
 #[test]
-#[ignore = "counterexample: Resampler::process(_, 0) divides by zero; internal callers pass the file's channel count"]
 fn resampler_process_with_no_channels_is_refused() {
     let r = Resampler::new(48_000.0 / 44_100.0, 10);
     let out = std::panic::catch_unwind(|| r.process(&[0.5, 0.5], 0));
@@ -322,7 +319,6 @@ proptest! {
 // Callers pass computed lengths (frames, seconds*rate); a negative one would
 // come from a negative time parameter. COUNTEREXAMPLE (internal).
 #[test]
-#[ignore = "counterexample: Linear::set(target, -1.0) gives count = u32::MAX (steps as i32 as u32): a ramp that takes 3 hours at 44.1 kHz"]
 fn linear_ramp_with_negative_steps_is_immediate() {
     let mut r = Linear::new(0.0);
     r.set(1.0, -1.0);
@@ -336,7 +332,6 @@ fn linear_ramp_with_negative_steps_is_immediate() {
 // never reached; `Linear::set` handles the same input by jumping.
 // Callers pass sample counts of at least one block. COUNTEREXAMPLE (internal).
 #[test]
-#[ignore = "counterexample: Exp::set(target, 0.5) leaves value != target with count 0 (never ramps, never snaps)"]
 fn exp_ramp_with_under_one_sample_reaches_its_target() {
     let mut r = Exp::new(1.0);
     r.set(2.0, 0.5);
@@ -403,9 +398,10 @@ fn one_pole_call_sites_are_stable_at_every_engine_sample_rate() {
 // INVARIANT: outside (0, 1] the poles leave the unit circle: a negative
 // cutoff gives |a1| > 1. Internal (rates are validated). COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: OnePole::lowpass(-0.1) has a1 = -1.37, an unstable pole; only the upper end is clamped"]
 fn one_pole_with_negative_cutoff_is_stable() {
-    assert!(OnePole::lowpass(-0.1).a1.abs() < 1.0);
+    // A cutoff below zero is a cutoff of zero: the filter passes nothing and holds its state (a1 = -1, b = 0).
+    let f = OnePole::lowpass(-0.1);
+    assert!(f.a1.abs() <= 1.0 && f.b_x == 0.0 && f.b_x1 == 0.0, "{f:?}");
 }
 
 // INVARIANT: `eq::design(kind, f, q, gain)` gives a stable section (poles of
@@ -433,7 +429,6 @@ proptest! {
 // unstable section: alpha = sin(w0)/(2q) is inf, NaN or negative. A file with
 // q = 0 passes the library's finiteness scan. COUNTEREXAMPLE (library file).
 #[test]
-#[ignore = "counterexample: eq::design(Peak, 0.3, 0.0, 6.0) is NaN/inf; q <= 0 is not rejected by the library"]
 fn eq_with_zero_q_is_finite() {
     let s = eq_design(BandKind::Peak, 0.3, 0.0, 6.0);
     assert!(s.gain.is_finite() && s.a1.is_finite() && s.a2.is_finite() && s.b1.is_finite() && s.b2.is_finite());

@@ -429,7 +429,7 @@ fn mesh_radii(m: &mut Mesh, pr: &BoreProfile) -> Result<(), BoreError> {
 /// J₀(z) and J₁(z), both scaled by exp(−|Im z|): the factor cancels in
 /// their ratio and keeps the large arguments of wide bores finite.
 fn bessel_j0_j1(z: Complex64) -> Result<(Complex64, Complex64), BoreError> {
-    let j = besselj_seq(0.0, z, 2, Scaling::Exponential).map_err(BoreError::Bessel)?;
+    let j = besselj_seq(0.0, z, Scaling::Exponential, 2).map_err(BoreError::Bessel)?;
     if j.status == Accuracy::Reduced {
         return Err(BoreError::BesselPrecision);
     }

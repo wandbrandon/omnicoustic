@@ -85,15 +85,32 @@ impl MidiMessage {
         bytes.first().filter(|status| (0x80..0xf0).contains(*status)).map(|status| status & 0x0f)
     }
 
+    /// The message with its values inside their ranges (a pedal in 0..=1, the
+    /// wheel in −1..=1), or `None` when one is not a number: a host or a
+    /// caller can hand over what no MIDI byte can say.
+    fn in_range(self) -> Option<Self> {
+        Some(match self {
+            Self::Pedal(_, value) if value.is_nan() => return None,
+            Self::Pedal(input, value) => Self::Pedal(input, value.clamp(0.0, 1.0)),
+            Self::PitchBend { value, .. } if value.is_nan() => return None,
+            Self::PitchBend { channel, value } => Self::PitchBend { channel, value: value.clamp(-1.0, 1.0) },
+            Self::Control { value, .. } if !value.is_finite() => return None,
+            Self::Tuning { semitones, .. } if !semitones.is_finite() => return None,
+            other => other,
+        })
+    }
+
     /// Reads one channel message; `None` for anything else (system
     /// messages, a truncated one).
     pub fn parse(bytes: &[u8]) -> Option<Self> {
         let channel = Self::channel(bytes)?;
         let &[status, a, ref rest @ ..] = bytes else { return None };
+        // A data byte is seven bits: one with the high bit set is read by its low seven.
+        let a = a & 0x7f;
         let b = match (status & 0xf0, rest.first()) {
-            (0xc0, _) => return Some(Self::Program { channel, program: a & 0x7f }),
-            (0xd0, _) => return Some(Self::Pressure { channel, value: a & 0x7f }),
-            (_, Some(&b)) => b,
+            (0xc0, _) => return Some(Self::Program { channel, program: a }),
+            (0xd0, _) => return Some(Self::Pressure { channel, value: a }),
+            (_, Some(&b)) => b & 0x7f,
             (_, None) => return None,
         };
         match status & 0xf0 {
@@ -244,7 +261,10 @@ impl Controls {
         self.apply(MidiMessage::AllOff, 0);
     }
 
+    /// Takes `message`, `offset` frames into the next block. A value that is
+    /// not a number is dropped, and one outside its range is kept to it.
     pub fn apply(&self, message: MidiMessage, offset: u32) {
+        let Some(message) = message.in_range() else { return };
         let newest_only = match message {
             // A controller plays a declared control, a program change recalls one.
             MidiMessage::NoteOn { .. }
@@ -345,11 +365,19 @@ impl Renderer {
         }
     }
 
-    /// Renders the next block into `left` and `right` (equal lengths, at
-    /// most [`MAX_STREAM_BLOCK`] frames), clamped to the safe output range.
+    /// Renders the next frames into `left` and `right` (to the shorter of
+    /// the two), clamped to the safe output range. More than
+    /// [`MAX_STREAM_BLOCK`] frames are rendered as blocks of that length.
     pub fn render(&mut self, left: &mut [f32], right: &mut [f32]) {
-        let n = left.len().min(right.len()).min(MAX_STREAM_BLOCK);
-        let (left, right) = (&mut left[..n], &mut right[..n]);
+        let n = left.len().min(right.len());
+        for (left, right) in left[..n].chunks_mut(MAX_STREAM_BLOCK).zip(right[..n].chunks_mut(MAX_STREAM_BLOCK)) {
+            self.render_block(left, right);
+        }
+    }
+
+    /// One block of at most [`MAX_STREAM_BLOCK`] frames.
+    fn render_block(&mut self, left: &mut [f32], right: &mut [f32]) {
+        let n = left.len();
         left.fill(0.0);
         right.fill(0.0);
         self.add(left, right, None);

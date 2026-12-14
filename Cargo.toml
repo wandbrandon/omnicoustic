@@ -85,7 +85,7 @@ violin = { path = "crates/violin" }
 prepare = { path = "crates/prepare" }
 omnicoustic = { path = "crates/omnicoustic" }
 editor = { path = "crates/editor" }
-# GPUI is pre-1.0: GPUI Kit 0.9.1 pins the matching gpui-pre =0.3.12 snapshot.
+# GPUI is pre-1.0: GPUI Kit 1.0.0 pins the matching gpui =0.3.0 release.
 thiserror = "2"
 serde = { version = "1", features = ["derive"] }
 ron = "0.12"
@@ -96,7 +96,7 @@ crossbeam-queue = "0.3"
 rustfft = "6.4"
 # Pure-Rust numerics for the organ's pipe set-up: complex Bessel functions
 # (Amos's algorithms) and dense linear algebra.
-complex-bessel = "0.4"
+complex-bessel = "0.6"
 faer = { version = "0.24", default-features = false, features = ["std"] }
 realfft = "3.5"
 smallvec = "1"
@@ -105,7 +105,7 @@ num-complex = "0.4.6"
 libm = "0.2"
 # Property tests: the regressions and invariants each crate checks.
 proptest = "1"
-gpui-kit = { version = "=0.9.1", default-features = false }
+gpui-kit = { version = "=1.0.0", default-features = false, features = ["gpui-pre"] }
 
 # Thin link-time optimization across the crates and one codegen unit per
 # crate: the render loop's calls cross dsp, physics, effects and engine.
@@ -153,5 +153,5 @@ opt-level = 3
 # GPUI with an embedded mode, so the plugin's editor can draw inside a DAW's
 # window: see vendor/gpui/README.md.
 [patch.crates-io]
-gpui-pre-apple = { path = "vendor/gpui/gpui-pre-apple" }
-gpui-pre-macos = { path = "vendor/gpui/gpui-pre-macos" }
+gpui_platform_apple = { path = "vendor/gpui/gpui_platform_apple" }
+gpui_platform_macos = { path = "vendor/gpui/gpui_platform_macos" }

@@ -43,7 +43,8 @@ pub fn four_keyboards(message: &[u8]) -> Option<Action> {
     match kind {
         0x90 | 0x80 if keyboard < 4 => {
             let key = u32::from(*data.first()?);
-            let velocity = *data.get(1)?;
+            // A data byte is seven bits.
+            let velocity = *data.get(1)? & 0x7f;
             if kind == 0x90 && velocity != 0 {
                 Some(Action::NoteOn { keyboard, key, velocity: f32::from(velocity) / 127.0 })
             } else {
@@ -54,7 +55,7 @@ pub fn four_keyboards(message: &[u8]) -> Option<Action> {
             let program = usize::from(*data.first()?);
             Some(Action::Combination { bank: program / 10, combination: program % 10 })
         }
-        0xb0 => match (*data.first()?, *data.get(1)?) {
+        0xb0 => match (*data.first()?, *data.get(1)? & 0x7f) {
             (MOD_WHEEL, value) => Some(Action::Crescendo { value: f32::from(value) / 127.0 }),
             (EXPRESSION, value) => Some(Action::Expression { swell_box: 0, value: f32::from(value) / 127.0 }),
             (ALL_NOTES_OFF, _) if keyboard < 4 => Some(Action::KeyboardOff { keyboard }),

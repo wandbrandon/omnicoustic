@@ -266,7 +266,6 @@ fn the_engine_runs_at_every_supported_sample_rate() {
 // the plugin chunks at MAX_STREAM_BLOCK, so the product avoids it; the
 // engine alone does not). COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: AudioEngine::process with a block longer than max_block leaves the tail of the buffers unwritten"]
 fn a_block_longer_than_max_block_is_fully_written() {
     let (h, mut e) = engine_of(4, 4, 512, SR);
     h.note_on(60, 100).unwrap();
@@ -356,7 +355,7 @@ fn rendering_is_independent_of_blocks_that_are_multiples_of_the_grid() {
 // attacks. Who controls it: the host's block size. COUNTEREXAMPLE
 // (documented design, listed for the block-length independence question).
 #[test]
-#[ignore = "counterexample: output depends on the host block length when blocks are not multiples of 64 (events apply at the host block's start)"]
+#[ignore = "by design: events inside a 64-frame block apply at the host block's start, as the trial's do, so blocks that are not multiples of 64 differ"]
 fn rendering_is_independent_of_any_block_partition() {
     let notes = [(0usize, true, 60u8), (130, true, 64), (700, true, 67), (1600, false, 60), (2500, false, 64)];
     let reference = render_at_frames(&[512], 4096, &notes);

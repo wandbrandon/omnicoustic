@@ -76,29 +76,36 @@ impl ParamStore {
         self.info.iter().position(|i| i.identifier == identifier)
     }
 
-    /// Audio-thread safe.
+    /// Audio-thread safe. An index past the end reads 0.
     pub fn value(&self, index: usize) -> f32 {
-        f32::from_bits(self.values[index].load(Ordering::Relaxed))
+        self.values.get(index).map_or(0.0, |v| f32::from_bits(v.load(Ordering::Relaxed)))
     }
 
-    /// Audio-thread safe; marks the parameter changed.
+    /// Audio-thread safe; marks the parameter changed. An index past the end is ignored.
     pub fn set_value(&self, index: usize, value: f32) {
-        let old = self.values[index].swap(value.to_bits(), Ordering::Relaxed);
+        let Some(slot) = self.values.get(index) else { return };
+        let old = slot.swap(value.to_bits(), Ordering::Relaxed);
         if old != value.to_bits() {
             self.dirty[index / 64].fetch_or(1 << (index % 64), Ordering::Release);
             self.generation.fetch_add(1, Ordering::Release);
         }
     }
 
+    /// The value's position in 0..=1; a value outside its range reads as the nearer end.
     pub fn normalized(&self, index: usize) -> f32 {
         let v = self.value(index);
         match &self.info[index].interpolator {
-            Some(i) => i.to_normalized(v).unwrap_or(0.0),
+            Some(i) => i.to_normalized(v).unwrap_or(0.0).clamp(0.0, 1.0),
             None => v,
         }
     }
 
+    /// Sets the value at a position, kept to 0..=1; a NaN is ignored.
     pub fn set_normalized(&self, index: usize, normalized: f32) {
+        if normalized.is_nan() {
+            return;
+        }
+        let normalized = normalized.clamp(0.0, 1.0);
         let v = match &self.info[index].interpolator {
             Some(i) => i.from_normalized(normalized).unwrap_or(normalized),
             None => normalized,

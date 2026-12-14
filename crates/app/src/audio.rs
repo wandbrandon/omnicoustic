@@ -70,7 +70,7 @@ impl Live {
     /// Opens the default audio output on `player`'s stream; the player's
     /// sample rate must match the device's ([`default_output_rate`]).
     /// `activity` hears what the audio thread reports.
-    pub(crate) fn start(player: &Player, activity: Arc<Activity>) -> Result<Live> {
+    pub(crate) fn start(player: &Player, activity: Arc<Activity>, sounding: Sounding) -> Result<Live> {
         use cpal::traits::{DeviceTrait, StreamTrait};
         let (device, config) = default_output()?;
         if config.sample_rate != player.sample_rate() {
@@ -106,7 +106,11 @@ impl Live {
                         used = 0;
                     }
                     for (c, s) in frame.iter_mut().enumerate() {
-                        *s = if c % 2 == 0 { l[used] } else { r[used] };
+                        *s = match sounding {
+                            Sounding::Heard if c % 2 == 0 => l[used],
+                            Sounding::Heard => r[used],
+                            Sounding::Muted => 0.0,
+                        };
                     }
                     used += 1;
                 }
@@ -159,17 +163,27 @@ impl Live {
     }
 }
 
+/// Whether the device gets what is rendered or silence. Muted, everything
+/// still runs and is measured (blocks, peaks, underruns); only the samples
+/// written to the device are zero.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub(crate) enum Sounding {
+    Heard,
+    Muted,
+}
+
 /// The default audio device as the session's output.
 pub(crate) struct Device {
     live: Mutex<Option<Live>>,
     activity: Arc<Activity>,
     /// Where MIDI devices send: the controls of the stream playing.
     target: Target,
+    sounding: Sounding,
 }
 
 impl Device {
-    pub(crate) fn new(target: Target) -> Self {
-        Device { live: Mutex::new(None), activity: Arc::default(), target }
+    pub(crate) fn new(target: Target, sounding: Sounding) -> Self {
+        Device { live: Mutex::new(None), activity: Arc::default(), target, sounding }
     }
 }
 
@@ -191,7 +205,7 @@ impl Output for Device {
             let stream = player.stream();
             locked(&self.live).as_mut().map_or(Ok(()), |live| live.take_over(stream))
         } else {
-            Live::start(player, self.activity.clone()).map(|live| *locked(&self.live) = Some(live))
+            Live::start(player, self.activity.clone(), self.sounding).map(|live| *locked(&self.live) = Some(live))
         };
         // An output that refuses streams has stopped (its callback no
         // longer takes them) or changed rate: it is dropped, and the next

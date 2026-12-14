@@ -14,11 +14,12 @@ pub struct OnePole {
 
 impl OnePole {
     /// Bilinear one-pole low-pass. `normalized` is the cutoff over Nyquist,
-    /// clamped to <= 0.95. With t = tan(x·π/2) and a = (t − 1)/(t + 1) (in
+    /// clamped to 0..=0.95. With t = tan(x·π/2) and a = (t − 1)/(t + 1) (in
     /// double precision), both numerator coefficients are (a + 1)/2. The
     /// state starts cleared.
     pub fn lowpass(normalized: f64) -> Self {
         let x = if normalized <= 0.95 { normalized } else { 0.95 };
+        let x = if x < 0.0 { 0.0 } else { x };
         let t = (x * std::f64::consts::FRAC_PI_2).tan();
         let a = (t - 1.0) / (t + 1.0);
         let b1 = (a + 1.0) * 0.5;

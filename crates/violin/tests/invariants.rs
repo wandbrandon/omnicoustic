@@ -152,7 +152,6 @@ fn key_switch_velocity_choices_are_in_range_for_every_declared_remap() {
 // does not (the library only checks finiteness). Who controls it: preset
 // file. COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: keys.remap = -5 with velocity 77 indexes a 3-element array with 4 (a preset file is not range-checked)"]
 fn key_switch_remap_outside_its_range_does_not_panic() {
     let mut s = keys::Settings::default();
     s.remap = -5.0;

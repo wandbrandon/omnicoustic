@@ -86,12 +86,12 @@ impl Resampler {
 
     /// Resamples interleaved `channels`: the output holds
     /// max(channels, ⌊frames·L/M⌋) frames, padded with zero frames to a
-    /// multiple of 64.
+    /// multiple of 64. No channels give no output.
     pub fn process(&self, input: &[f32], channels: usize) -> Vec<f32> {
         if self.up == 1 && self.down == 1 {
             return input.to_vec();
         }
-        if input.is_empty() {
+        if input.is_empty() || channels == 0 {
             return Vec::new();
         }
         let frames_in = input.len() / channels;

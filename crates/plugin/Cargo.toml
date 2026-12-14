@@ -22,7 +22,7 @@ clack-plugin = "0.2"
 clack-extensions = { version = "0.2", features = ["clack-plugin", "audio-ports", "gui", "note-ports", "params", "raw-window-handle_06", "state"] }
 # free-audio's clap-wrapper, compiled with `cc`: the same binary also exports
 # the VST3 and Audio Unit v2 entry points, both wrapping the CLAP plugin.
-clap-wrapper = "0.3.1"
+clap-wrapper = "0.18"
 crossbeam-queue.workspace = true
 ron.workspace = true
 serde.workspace = true

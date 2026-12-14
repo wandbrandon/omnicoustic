@@ -114,7 +114,6 @@ proptest! {
 // overshoot, a script may) reaches every consumer of `value(i)` with it.
 // Who controls it: host. COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: ParamStore::set_normalized(i, 2.0) stores a value outside the parameter's range (linear curves extrapolate)"]
 fn out_of_range_normalised_values_are_clamped_into_the_range() {
     let store = ParamStore::new();
     for (index, id, curve) in interpolators() {
@@ -134,7 +133,6 @@ fn out_of_range_normalised_values_are_clamped_into_the_range() {
 // engine's consumers see NaN parameters. Who controls it: host / script.
 // COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: ParamStore::set_normalized(i, NaN) stores NaN for a discrete parameter (and set_value stores anything)"]
 fn nan_is_not_stored() {
     let store = ParamStore::new();
     for (index, id, _) in interpolators() {
@@ -148,7 +146,6 @@ fn nan_is_not_stored() {
 // (curve.rs:211-213), so a stored 1e9 on a 0..1 parameter reads as 1e9.
 // Who controls it: host plain values through `set_value`. COUNTEREXAMPLE.
 #[test]
-#[ignore = "counterexample: ParamStore::normalized() of an out-of-range plain value lies outside [0, 1] for linear curves"]
 fn normalised_reading_of_any_stored_value_is_in_zero_one() {
     let store = ParamStore::new();
     for (index, id, curve) in interpolators() {
@@ -267,7 +264,6 @@ fn a_drained_index_reads_the_value_written_before_its_mark() {
 // COUNTEREXAMPLE (caller's contract; documented here, not a defect of the
 // store alone).
 #[test]
-#[ignore = "counterexample: ParamStore::value(len) / set_value(len, _) panic (the caller must map ids first)"]
 fn an_index_past_the_end_is_refused_quietly() {
     let store = ParamStore::new();
     let n = store.len();
