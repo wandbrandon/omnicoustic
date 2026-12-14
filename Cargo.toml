@@ -1,0 +1,157 @@
+[workspace]
+members = [
+    "crates/library",
+    "crates/params",
+    "crates/dsp",
+    "crates/threads",
+    "crates/physics",
+    "crates/engine",
+    "crates/organ",
+    "crates/violin",
+    "crates/effects",
+    "crates/prepare",
+    "crates/omnicoustic",
+    "crates/app",
+    "crates/editor",
+    "crates/plugin",
+    "tools/compare",
+    "tools/probes",
+]
+default-members = ["crates/omnicoustic"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+
+# No new unwraps outside tests (clippy.toml allows them there). `expect` with its reason stays allowed.
+# Nothing is more public than its use, and every public type can be printed.
+[workspace.lints.rust]
+unreachable_pub = "warn"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+# Idiom: plain loops, method paths for closures, reused allocations,
+# borrowed arguments, and `expect` in place of `allow`.
+explicit_iter_loop = "warn"
+needless_for_each = "warn"
+redundant_closure_for_method_calls = "warn"
+assigning_clones = "warn"
+semicolon_if_nothing_returned = "warn"
+default_trait_access = "warn"
+needless_pass_by_value = "warn"
+trivially_copy_pass_by_ref = "warn"
+allow_attributes = "warn"
+fn_params_excessive_bools = "warn"
+# An allowed lint says why, and `expect` in its place complains once the
+# reason is gone.
+allow_attributes_without_reason = "warn"
+# Comparisons and clamps are written as the trial computes them: `!(a < b)`
+# is true for a NaN where `a >= b` is not, and `x.max(lo).min(hi)` passes a
+# NaN bound through where `clamp` panics.
+neg_cmp_op_on_partial_ord = "allow"
+manual_clamp = "allow"
+# Constants keep the digits they were read with.
+excessive_precision = "allow"
+too_many_arguments = "allow"
+type_complexity = "allow"
+# A loop over several arrays by one index reads as the formula it computes.
+needless_range_loop = "allow"
+# The large variants are the common ones and each value is built once.
+large_enum_variant = "allow"
+# `next`, `add` and the like name what the trial's objects do; they are not
+# the standard traits' contracts.
+should_implement_trait = "allow"
+# `chunks_exact(4)` and a zero check beside its division say what they do.
+chunks_exact_to_as_chunks = "allow"
+manual_checked_ops = "allow"
+
+# Cargo's own lints (Rust 1.100): a dependency no code of the crate uses.
+[workspace.lints.cargo]
+unused_dependencies = "warn"
+
+# One version of each dependency several crates share, and the crates
+# themselves by path.
+[workspace.dependencies]
+dsp = { path = "crates/dsp" }
+library = { path = "crates/library" }
+params = { path = "crates/params" }
+physics = { path = "crates/physics" }
+effects = { path = "crates/effects" }
+threads = { path = "crates/threads" }
+engine = { path = "crates/engine" }
+organ = { path = "crates/organ" }
+violin = { path = "crates/violin" }
+prepare = { path = "crates/prepare" }
+omnicoustic = { path = "crates/omnicoustic" }
+editor = { path = "crates/editor" }
+# GPUI is pre-1.0: GPUI Kit 0.9.1 pins the matching gpui-pre =0.3.12 snapshot.
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+ron = "0.12"
+fearless_simd = "1.2"
+fearless_simd_macros = "0.1"
+rayon = "1.12"
+crossbeam-queue = "0.3"
+rustfft = "6.4"
+# Pure-Rust numerics for the organ's pipe set-up: complex Bessel functions
+# (Amos's algorithms) and dense linear algebra.
+complex-bessel = "0.4"
+faer = { version = "0.24", default-features = false, features = ["std"] }
+realfft = "3.5"
+smallvec = "1"
+num-complex = "0.4.6"
+# frexp/ldexp: splitting a float into mantissa and power of two.
+libm = "0.2"
+# Property tests: the regressions and invariants each crate checks.
+proptest = "1"
+gpui-kit = { version = "=0.9.1", default-features = false }
+
+# Thin link-time optimization across the crates and one codegen unit per
+# crate: the render loop's calls cross dsp, physics, effects and engine.
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+# Live playback renders in the audio callback; unoptimized engine code runs
+# about 8x slower than real time and underruns. The engine crates (and
+# their dependencies) are optimized in dev builds too, keeping debug info
+# and debug assertions.
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.dev.package.dsp]
+opt-level = 3
+
+[profile.dev.package.physics]
+opt-level = 3
+
+[profile.dev.package.effects]
+opt-level = 3
+
+[profile.dev.package.engine]
+opt-level = 3
+
+[profile.dev.package.threads]
+opt-level = 3
+
+[profile.dev.package.organ]
+opt-level = 3
+
+[profile.dev.package.prepare]
+opt-level = 3
+
+[profile.dev.package.params]
+opt-level = 3
+
+[profile.dev.package.library]
+opt-level = 3
+
+[profile.dev.package.omnicoustic]
+opt-level = 3
+
+# GPUI with an embedded mode, so the plugin's editor can draw inside a DAW's
+# window: see vendor/gpui/README.md.
+[patch.crates-io]
+gpui-pre-apple = { path = "vendor/gpui/gpui-pre-apple" }
+gpui-pre-macos = { path = "vendor/gpui/gpui-pre-macos" }

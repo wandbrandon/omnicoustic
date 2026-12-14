@@ -1,0 +1,10 @@
+[alias]
+# Für Elise rendered by our engine (crates/omnicoustic, example fur_elise) on
+# K2 Warm, from the instrument library. Extra flags go after it:
+# `cargo fur-elise --dry`, `cargo fur-elise --wav out.wav`.
+fur-elise = [
+    "run", "--release", "-p", "omnicoustic", "--example", "fur_elise", "--",
+    "--instrument", "k2", "--preset", "K2 Warm",
+]
+# The bare example, for choosing the instrument and preset yourself.
+fur = ["run", "--release", "-p", "omnicoustic", "--example", "fur_elise", "--"]

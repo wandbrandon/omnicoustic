@@ -1,0 +1,5770 @@
+(
+    identity: (
+        name: "Romantic Church - Crescendo",
+        description: "Your daily church organ, inspired by the work of French manufacturer Cavaillé-Coll. Pre-filled combinations with a ten-steps crescendo. As the manual couplers are engaged for all combination steps, it is meant to be played on the Grand Orgue manual and the Pédale only.",
+        instrument: "church-organ",
+        variant: "",
+        extra: "",
+    ),
+    author: "Modartt & V. Monin",
+    tags: ["French Romantic"],
+    tuning: (
+        diapason_hz: 440.0,
+        temperament_cents: (
+            knots: [60.0],
+            values: [0.0],
+        ),
+        temperament: Equal,
+    ),
+    volume_db: 0.0,
+    noise_volume_db: -9.624971,
+    keyboards: [(
+        slots: [(
+            stop: Some("F32Brdn"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 1.733332,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.26605505,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F16Pcpl"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F16Brdn"),
+            drawn: true,
+            wind: 0.0,
+            volume_db: (
+                value: 2.443036,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0],
+                    values: [0.15082073, -0.5901718, 0.33236933, 0.50352764, 0.15330124, 0.36077547, -0.24901724, -0.08550596, -0.040287018, 0.23756552, -0.1914382, -0.20739937, 0.3338232, 0.6118288, 0.9422116, -0.62695265, -0.07690525, 0.11273193, -0.2644229, -0.5191417, 0.38588953, 0.8333545, 0.34524727, 0.67319775, -0.5678096, 0.7286167, -0.4020729, 0.20238018, -0.72958994, -0.43211126, -0.44264746, -0.3439784],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.21041787,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8Brdn"),
+            drawn: true,
+            wind: 0.0,
+            volume_db: (
+                value: -3.4000027,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0],
+                    values: [-0.19219065, 0.34548616, 0.14864445, 0.052104473, 0.09100962, -0.032716274, -0.39157438, 0.061340332, -0.405838, 0.04734373, -0.047863483, -0.2042594, 0.6050525, 0.0127363205, 0.79314375, -0.027542591, 0.90486574, 0.52766895, 0.11423826, 0.27718687, 0.6214242, -0.0077991486, -0.1087718, 0.7391629, 0.40898848, -0.7151375, -0.60612917, 0.36620235, -0.60268545, -0.06419706, -0.24318933, -0.4205761],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.24770643,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8Flut"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -9.536743e-7,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0],
+                    values: [0.6319709, 0.28391933, -0.157444, -0.65680504, 0.46208, -0.18566418, 0.6017275, 0.27937603, 0.0009689331, -0.43502522, 0.60190964, 0.5453272, -0.18987751, -0.33837318, 0.7214751, 0.5529046, 0.34890366, 0.805614, 0.638844, 0.2109356, -0.07809639, 0.27539825, -0.40621758, 0.0011262894, 0.9223728, 1.335433, -0.06311798, -0.056898117, 0.04562664, -0.493186, 0.26990128, -0.2841606],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.7155963,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F4Flut"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 3.200001,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0],
+                    values: [-0.35806942, -0.44538498, 0.10832596, -0.6250949, 0.103162766, -0.46889687, -0.19664288, 0.4691, -0.1691451, -0.27085447, -0.006464958, 0.34433842, -0.1527338, -0.5864353, -0.7503748, -0.7401619, 0.52908516, -0.379735, -0.58714056, -1.4471769, 0.6527529, 0.23308563, 0.34832, 0.20847416, 0.24777508, -0.20822716, -0.4641719, 0.29790878, -0.12314415, 0.2330246, -0.17344761, -0.2958269],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.82568806,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R16TBomb"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 3.5666661,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0],
+                    values: [3.6628222, 3.6628222, 2.9490232, 3.20045, 2.6975942, 2.9490232, 2.9490232, 2.446166, 2.1947355, 1.9433064, 1.189024, 0.9375925, 1.189024, 1.2322073, 1.1680565, 0.39571905, 0.21189022, 0.3044939, 0.7465677, -0.7972889, 0.7879939, 0.13305473, 0.12125826, -0.008494377, -0.17794418, 0.38613367, 0.6124973, 0.41105604, 0.10317278, 0.5992298, 0.6079469, 0.11336517],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.22018349,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R8Trpt"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -1.566667,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0],
+                    values: [0.052327156, 0.3681097, 0.18521214, -0.14164829, 0.13621807, 0.5399194, -0.099932194, -0.1270237, -0.09212351, 0.060217857, -0.6425133, 0.8842583, 0.46324158, 0.29499102, -0.9177704, -0.24825382, -0.31030512, 0.5658035, 0.16815615, 0.07978916, -0.07702923, 0.033571243, 0.3317728, 0.12562752, 0.20053291, 0.65159416, -0.204566, 0.23891449, -0.51398325, 1.0439382, 0.0044965744, -0.3330183],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.70642203,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R4Clrn"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -9.536743e-7,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0],
+                    values: [-3.630135, -4.1639366, -4.3336077, -3.720645, -3.0914936, -3.7470384, -4.536066, -3.5015202, -3.289526, -2.4303656, -2.3587646, -2.8956957, -1.6939402, -1.4462461, -1.3192339, -1.7248726, -1.490715, -1.9361897, -1.151659, 0.07371426, -0.48514462, -1.0947857, -0.62560177, 0.13335323, -0.17861366, 0.37722397, 0.139081, -0.75122833, 0.2697401, -0.02458477, -0.37752438, -0.54046345],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: None,
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        )],
+    ), (
+        slots: [(
+            stop: Some("F8Pcpl"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.82501507,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-3.1655464, 4.1189613, -1.3116608, 5.301773, -0.3373909, 0.74380493, -0.9418411, 1.0517197, 0.5250397, -1.6703606, -0.06694031, -3.7360916, -0.69823456, 0.546669, 2.509819, -1.7506447, 1.671505, -1.744297, -0.8061905, -0.076057434, 1.0949364, -0.123031616, -1.0587616, -0.34656906, 1.0937996, -2.2864037, 3.177475, -1.409523, 0.27558136, -2.8162613, 3.0863762, 1.2036247, 1.1163788, 1.2347298, -2.5125809, -0.8757515, 1.3769264, -1.0756836, -0.14768982, -1.5893478, 0.59708405, 2.7547379, -0.6704407, -2.0616684, -0.09012985, 1.8173332, 1.9889526, -0.9584236, -0.9979286, 0.71400833, 0.6123657, -2.2599373, 3.8364716, 0.8818321, 0.43805695, -1.6920509, 1.5377579, -1.7752342, 0.9595871, -1.0487556, -0.936985],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 4.649977,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.44310853,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: Some(2),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8Gamb"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -3.6106021,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.8456664, -0.7092171, -0.13984346, 0.63576555, 0.76238155, 0.50161505, -0.035410404, -0.0090994835, 0.14212132, -0.2285757, -0.5606098, 0.090726376, -0.13935995, 0.8035817, -0.10151148, -0.71975183, 0.09942007, 0.7218194, 0.19533968, 0.14656019, 0.6037965, -0.5125489, -0.09436464, -0.9417157, 1.0937362, 0.2322936, 0.15197039, 0.64771795, -0.5738659, 0.044374466, 0.012375355, 0.07526684, 0.2946558, 0.22765207, 0.0636816, -0.09422064, -0.4213643, -0.2256608, -0.2100091, 0.13370085, 0.012169838, -0.09007311, 0.24542809, 0.15632582, -0.7621174, -0.13441658, 0.09265709, 0.55748034, -0.017358303, -0.9000726, 0.108641624, -0.13310003, -0.010951996, -0.6168361, -0.13262272, 0.76803446, 0.39501047, 0.26962233, 0.06695843, -0.2697196, -0.23137951],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: -4.0458713,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.3027523,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.45812428,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(2),
+            tremulant: Some(2),
+            crescendo_stages: [false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8FltT"),
+            drawn: true,
+            wind: 0.0,
+            volume_db: (
+                value: -1.2000017,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.30722237, -0.39762592, 0.8300648, 0.19308567, 0.061676025, 0.2793846, 0.26577282, -0.27760267, -0.262475, -0.22843933, -0.66758776, -0.4448824, 0.16401863, 0.13971424, 0.81820107, 0.7219448, 0.1088686, 0.53981304, 0.42540073, -0.7467203, 0.73025036, 0.628211, -0.39074326, -0.875206, -0.15380955, -0.049253464, -0.34904957, -0.24003315, 0.0058517456, 0.67992496, -0.17796707, -0.17577457, 0.07148266, -0.21584654, 0.5795193, 0.509325, -0.08182621, -0.47201872, 0.40836334, 0.3160448, -0.2916088, 0.3017559, 0.09296036, 0.19529533, -0.1400652, -0.44646835, -0.13345623, 0.16298676, -0.00013446808, -0.36934662, -0.028038025, 0.33119202, 0.09472084, -0.60637474, -0.3472886, -0.014157295, -0.45364857, 0.030220032, 0.08821106, 0.20467281, -0.20967388],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.79816514,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.35779816,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(2),
+            tremulant: Some(2),
+            crescendo_stages: [false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F4Flut"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -3.766668,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [0.37110233, -0.17520142, -0.26220417, -0.6574621, -0.2587061, -0.011126518, 0.1276455, -0.023737907, -1.1341572, -0.3070717, -0.9649887, -0.4022665, 0.3156395, -0.14020538, -0.26839447, 0.052257538, 0.17063808, 0.06698322, 0.010630608, 0.088555336, 0.3315525, -0.1519785, -0.0075387955, 0.06410599, 0.112633705, -0.21890354, -0.5553045, -0.23952961, 0.15552711, -0.36780357, -0.01693821, -0.13372993, -0.06860638, -0.25498772, -0.44326115, -0.48586082, -0.64244366, -0.17921734, -0.49723053, 0.31508636, 0.36969757, -0.17835522, -0.4935274, -0.32168007, -0.39645767, 0.3385086, 0.24618053, -0.32561493, 0.22665596, 0.31212997, 0.19849968, -0.33619118, -0.68173885, -0.5513582, 0.07238388, -0.18215561, 0.24669838, -0.38856506, 0.40153694, 0.25127506, -0.76811504],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.49541286,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(2),
+            tremulant: Some(2),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F3Nas"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -5.233334,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.6528926, 0.27949095, 0.40279245, 0.7925463, -0.57520914, 0.30857277, 0.16818094, -0.12631178, 0.11775732, -0.26395082, 0.21945715, -0.13178778, -0.16369677, -0.5455909, 0.19333601, -0.035235405, 0.1917901, 0.1306591, 1.1188426, 0.0532279, -0.5758748, -0.1993146, -0.5168166, -0.13571501, -0.022642612, -0.19955349, 0.29174948, -0.044020176, 0.21575451, 0.34033823, 0.5471482, 0.17717409, 0.29792213, 0.5587611, 0.09903765, -0.21763325, 0.09242582, 1.0173717, -0.5807748, 0.38582134, -0.43208504, -0.8842516, 0.458858, -0.26949263, 0.1505351, 0.32132006, 0.7319684, -0.27984238, 0.22221708, 0.2047739, 0.6262369, 0.31754923, 0.018594265, 0.40401983, 0.43511724, 0.095683575, -0.7529359, -0.4692626, -0.0017704964, -0.5142007, -0.17166328],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: -2.5596333,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.40366971,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(2),
+            tremulant: Some(2),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F2Doub"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -2.9631996,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [1.0499263, 0.24584818, -0.518497, 0.22325993, -0.05690813, 0.7828574, -0.2088666, 0.11134958, 0.25238848, 1.1088538, 0.65752745, -0.06328583, -0.031624317, 0.13512278, -0.19695425, -0.19055796, -0.5665345, -0.02360344, 0.14838266, 0.29494858, 0.004392147, 0.1504407, -0.0065407753, 0.13774967, 0.33867598, -0.25588274, -0.6687803, 0.36596155, 0.049665928, 0.067472935, -0.11485481, 0.6389432, 0.26317787, 0.33278704, 0.35414362, 0.18403292, 0.020902634, -0.500896, -0.39752245, -0.02619791, 0.11673784, -0.17918348, -0.35257387, 0.13118982, 0.7491708, 0.2536025, -0.31117678, -0.5897536, -0.21192884, -0.39384747, 0.35801697, 0.24079227, -0.40762663, -0.04595089, -0.024117947, -0.70706034, -1.1705489, -0.59373236, -0.14053011, 0.41072035, 0.3784976],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.3119266,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.32110092,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(2),
+            tremulant: Some(2),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F1Tier"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -3.0203886,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: -4.3693733,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.40035483,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.36727706,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(2),
+            tremulant: Some(2),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F1Pclo"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -8.900001,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.19266056,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.44954127,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(2),
+            tremulant: Some(2),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R8Trpt"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -2.6666648,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.7614679,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.34862384,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(2),
+            tremulant: Some(2),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R8Clrt"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 3.0000014,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.35579824, 0.45048332, 0.36379528, 0.28064013, -0.34608126, -0.0737586, -0.45171976, -0.5514326, 0.41947365, 0.19396544, 0.15113497, 0.4271779, 0.24800348, 0.26610518, -0.039904118, 0.12068415, -0.1109643, -0.5452676, -0.15308046, -0.054535866, 0.1486969, 0.27159262, 0.34131002, 0.22341824, 0.6049042, 0.9994025, 0.25900555, 0.14754486, -0.16448593, -0.15511465, -0.40430117, -0.12955427, 0.24866724, 0.25787258, -0.045701027, 0.21647215, 0.3727312, -0.3461771, 0.036396503, -0.06978607, 0.12742805, 0.7654519, 0.29751015, 0.26109362, 0.13400173, -0.08637619, -1.057859, -0.8761878, -0.4387765, -0.35111523, -0.28171682, -0.138031, -0.012316704, 0.47835684, 0.20287657, -0.08016205, -0.10639477, -0.15553951, 0.124415874, 0.48883867, 0.8871589],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.44954127,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(2),
+            tremulant: Some(2),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        )],
+    ), (
+        slots: [(
+            stop: Some("F16Pcpl2"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F16Brdn"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.8278023,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8Pcpl2"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-1.1228142, -0.7695999, 1.2607498, 3.659462, 1.0653915, 1.9752045, 2.0235138, 1.8804474, 1.2130661, 2.551056, -1.8026276, -1.531971, 1.7653656, -0.35459518, -1.3665428, 2.719452, 1.8194389, 2.2867622, -2.2624512, 2.8829765, -0.24083328, -2.9742813, -2.0448341, -1.792942, -1.3804779, -2.0841866, -2.1551323, -0.49599838, -1.9231415, 0.74282837, 0.31848526, 1.1361542, 0.34436417, 2.9524193, 3.4510956, 1.0402489, 2.423233, 0.5584488, -3.3351326, -2.021103, 1.905777, 1.329525, -0.012023926, 0.23181534, -0.16896057, 0.1825676, 2.133049, -2.5892372, 0.23173141, -1.842205, 0.022953033, -0.82904434, -0.09750748, 4.013336, -1.5660629, 0.2621231, -2.5197563, -0.4750862, 1.8468742, -0.21839523, -3.7448387],
+                ),
+            ),
+            air_noise_db: (
+                value: -2.4770637,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.4429186,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 4.1587577,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.3836726,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8Gamb"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -1.9738809,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.4241867, 0.3638363, -0.26019955, -0.3154974, 0.18385887, -0.2546339, 0.41119385, 0.53615475, 0.35151005, 0.73837566, 0.3524189, -0.9905224, 0.28692818, -0.8634348, -0.49903297, 0.77503777, 0.4132309, -0.42266655, -0.551466, -0.47170925, 0.4717102, -0.5635958, 0.11259079, -0.25442362, -0.3827343, -0.46580648, -0.53614235, 0.01938057, 0.55480576, 0.09781551, 0.18752003, -0.25828266, 0.0052261353, -0.29581928, -0.6859603, -0.16423512, -0.08577728, 0.23675251, 0.9781618, 0.60301876, 0.3499756, -0.2521248, -0.59566784, -0.028553009, -0.5453577, 0.11434269, -0.19490719, 0.41761398, 0.61407185, 0.51014805, -0.3811407, -0.60932255, -0.23989105, -0.5933199, 0.13029575, 0.23226261, -0.68246937, 0.45983982, -0.057745934, 0.18363953, -0.31643295],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.2530784,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.51376146,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8FlHa"),
+            drawn: true,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.80264485,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.6146789,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8Brdn"),
+            drawn: true,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.39887905, 0.123083115, 0.4103651, 0.90733814, 0.46726322, 0.4266367, 0.14689684, 0.31855202, 0.8607855, 0.6709876, 0.6869478, -0.102277756, -0.6621866, -0.29318237, 0.38103485, 0.765429, -0.12105894, 0.03389454, -0.63772917, -0.7198572, -0.7992029, -0.29121685, -0.52226114, 0.31487942, 0.2426157, 0.7251854, 0.2916851, 0.027552605, -0.021790504, 0.41628265, 0.44402122, 0.14194918, 0.20783615, 0.18876886, 0.26494408, -0.48857594, -0.44296312, -0.024219036, -0.3116169, 0.09706688, -0.36236, -0.42566872, -0.8078861, -0.2325244, -0.1959014, -0.43334675, 0.07520294, 0.6256952, -0.25601435, 0.044377327, -0.12661266, 0.111587524, -0.07633543, 0.1667347, 0.32500362, -0.29353905, 0.19441462, -0.11443329, -0.5961046, -0.46701956, -0.4092741],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.18111803,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.78899086,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F4Pcpl"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -5.158844,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [0.6245637, -0.2696786, -0.8180666, -0.4448352, 0.1775403, 0.77467585, 0.112326145, 0.05416727, -0.62365484, -0.94142103, -0.81901073, -0.26044226, -0.5565553, -0.27054453, -0.60991526, -0.19482088, 0.18818998, 0.35858345, 0.17504072, 0.1456914, 0.41854048, 0.023412228, 0.8394065, 0.38673782, 0.39623785, 0.3138194, 0.3242116, 0.46554232, 0.37521124, 0.76405, -0.1795845, -0.28839827, -0.39896393, 0.46297407, -0.044478416, 0.20532131, -0.4211688, 0.7419319, 0.7535353, -0.30421066, 0.4297452, 0.8237529, -0.71522665, -0.57671213, 0.13292933, 0.128551, 1.06632, -0.14376879, -0.29106665, 0.7329149, -0.09580135, -0.33980036, 0.1248765, 0.20708895, 0.29756355, 0.5297599, -0.08913374, -0.41689157, 0.35731554, 0.013984203, 0.15003729],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.3119266,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F3Flut"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -2.722452,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [0.07612419, -0.06335592, -0.24885035, -0.31392574, -0.1489377, -0.29796982, -0.40853786, -0.11797142, -0.47083855, 0.5687728, 0.62411547, 0.5144162, 0.23318338, -0.2775736, -0.04961872, -0.45448637, 0.12860346, 0.024385452, 0.07146025, -0.4265561, -0.37932777, -0.21620464, 0.21913958, 0.1621418, 0.5263028, -0.09704542, 0.44505548, 0.27898312, 0.019876957, 0.73881197, -0.21560335, -0.025162697, 0.002690792, -0.7882676, -0.48762846, 0.5908036, 0.06399107, 0.4816141, -0.26338577, 0.5385628, 0.295619, 0.48615122, -0.19702244, 0.23023081, -0.06594801, -0.6312356, -0.6106467, 0.85509443, 0.22403717, 0.035091877, -0.37383127, -0.043012142, 0.3919449, 0.2657609, 0.32674026, -0.002421379, -0.14290714, -0.48227453, -0.45590258, 0.47377348, -0.20002222],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.20902018,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.18348624,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F2Doub"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -0.2961998,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.11868477, 0.2154808, -0.75280523, 0.5591912, 0.25981283, 0.16102552, -0.56576014, -0.80214834, -0.22445393, -0.055165768, 0.29954672, -0.033530712, -0.48984003, 0.023430824, -0.39545345, 0.6268506, 0.8379841, -0.28361368, -0.52951, -0.16708565, -0.17867279, -0.4315033, -0.51440096, -0.3492174, -0.42005634, 0.92765045, 0.3724742, 0.45600748, 0.44052792, -0.59941816, 0.8098297, 0.7840214, 0.6529331, -0.26590443, -0.3213911, 0.6739068, 0.4342518, -0.4167261, 0.0150642395, 0.15026236, -0.21386099, 0.7063756, 0.05501747, 0.7810025, 0.08673096, -0.5158744, 0.50433254, -0.14020681, 0.39059925, -0.14231157, -0.13452053, 0.3460641, 0.3567114, 0.5326166, 0.38088655, 0.010590553, -0.8212218, -0.9315915, -0.50611734, 0.9559512, -0.35372114],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.22749424,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.45812428,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("FxPlJ5"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -7.5055118,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [0.077917576, 0.56899595, 0.38231707, 0.05537176, -0.097323895, 0.45645475, 0.6941767, -0.52022696, 0.053572178, -0.103415966, -0.6501355, -0.9155874, 0.07790232, 0.34287977, -0.2648263, 0.5636406, -0.16031694, 0.15012503, 0.14442444, -0.18522882, -0.32986498, -0.19956064, -0.15660238, -0.1596961, 0.2898097, 0.334208, -0.2092042, -0.29264688, -0.036842823, 0.11501932, -0.50784445, -0.4131379, 0.24337721, -0.07716465, 1.2190633, -0.15842628, 0.75972843, -0.41268015, 0.46279716, 0.20489168, 0.51728106, 0.10154009, -0.024618626, -0.3156824, -0.03366041, 0.6535249, -0.56127596, 0.47492456, -0.57783127, -0.613956, 0.305799, 0.6222167, 0.42646456, -0.5097041, -0.5894513, -0.06652212, -0.2631364, -0.18746328, -0.38879824, -0.7819371, 0.47607374],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.2610916,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.19266056,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("FxCV"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -6.3333344,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.27522936,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.3119266,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R16Bass"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 5.794627,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.33944955,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.57798165,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R8Trpt"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 2.466668,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [0.65372086, 0.12794447, 1.1203208, 0.62009287, 0.720901, -0.1544919, 0.082396984, 0.31948423, -0.6906533, -0.38718367, 0.3037715, -0.7494426, -0.5544305, -0.35745764, -0.075778484, -0.13782072, -0.2567067, -0.13391161, 0.66260004, 0.5268755, 0.5201278, 0.12365341, 0.49483633, 0.6664262, -0.15200853, 0.19394922, -0.17626333, -0.56116533, -0.35532808, -0.12720394, 0.81649446, -0.32013083, 0.6930423, -0.25856924, -0.19813728, -0.28976774, -0.0047516823, -0.6490264, 0.0007853508, 0.434031, 0.2173171, 1.2192264, 0.08756685, -0.22024107, 0.88254404, 0.9939523, 0.59054136, -0.36060858, -0.0516181, -1.0450287, -0.011936665, 0.1677146, -0.47020197, -0.8588424, 0.015099049, -0.10958433, 0.5842228, -0.44110107, -0.030866146, 0.63553476, 0.32429218],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.23005661,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.49541286,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R4Clrn"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.41284403,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(1),
+            tremulant: Some(1),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: None,
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: None,
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: None,
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: None,
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: None,
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: None,
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 1.0,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: None,
+            tremulant: None,
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        )],
+    ), (
+        slots: [(
+            stop: Some("F8Gamb"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -2.2999997,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.24480963, 0.15330935, -0.21698427, 0.4438281, -0.0044817924, 0.23678017, -0.15737581, -0.72423124, 0.30936575, 0.8119397, 0.93761873, 0.029167175, 0.067463875, -0.10840988, -0.5355172, -0.6083932, -0.37807465, 0.0733366, 0.23575401, 0.22679663, 0.4003806, 0.15071964, 0.10407257, 0.20371246, 0.17971945, 0.35885286, -0.12273264, -0.20549822, -0.7464843, -0.47148752, 0.17945051, 0.6730528, 0.18178177, 0.599638, -0.22968006, -0.8310056, -0.18419838, -0.45501232, 0.31081533, 1.1448855, 0.89503145, 0.08280611, 0.22184944, 0.39705563, 0.18870306, 0.09393501, -0.19720364, -0.14953518, 0.06425381, 0.52790785, -0.009301186, -0.37431526, 0.21872663, -0.15009356, -0.28664017, -0.66601324, -0.3762431, 0.25429678, -0.10888195, -0.31317043, -0.47489834],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.59573895,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(0),
+            tremulant: Some(0),
+            crescendo_stages: [false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8Vxcl"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 1.0000014,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [0.06434822, -0.4859519, -0.47516966, 0.8335576, 0.11611509, 0.026478767, -0.3690133, -0.82105494, -0.5414357, -0.36533546, -0.9680915, 0.23311043, -0.8382592, -0.22277069, 0.061768055, 0.42866707, 0.7182245, 0.036564827, 0.120137215, -0.17135143, -0.11905575, 0.7545738, 0.0043673515, 0.33771563, -0.12986326, -0.556932, 0.62497044, 0.7580385, 0.80233765, 0.35118914, -0.343019, 0.5949578, 0.30127, 0.34302664, -0.3520217, 0.43864202, 0.05057335, 0.1014905, -0.21657562, -0.39684248, -0.9877353, -0.5502944, -0.19721413, -0.59601545, -0.2619176, 0.47651815, 0.25734615, -0.6096244, -0.22695589, -0.10038471, 0.5239854, -0.3854413, 0.107721806, -0.6812844, -0.548676, -0.18928766, 0.27317667, 0.58405304, 0.06683111, 0.029926777, 0.1650095],
+                ),
+            ),
+            detune_cents: (
+                value: -4.6516714,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.4678899,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(0),
+            tremulant: Some(0),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8FltT"),
+            drawn: true,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.4678899,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(0),
+            tremulant: Some(0),
+            crescendo_stages: [false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F8Brdn"),
+            drawn: true,
+            wind: 0.0,
+            volume_db: (
+                value: -1.9333344,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.62216234, -0.091094494, 0.23871851, -0.43124866, -0.1650796, -0.56898165, 0.36215258, -0.7357316, -0.21589994, -0.63044214, -0.5459666, 0.08362055, 0.4955454, -0.053961754, -0.1730833, -0.99597025, 0.29163742, -1.0745463, -0.4377632, 0.72327137, 0.31578588, -0.3874998, 0.34519577, 0.06810999, 0.6708288, 0.80650663, 0.24557304, 1.0439615, 0.091930866, -0.3825121, -0.49444437, 0.11915016, -0.47136497, -0.23705149, 0.4063053, -0.040019512, 0.22275543, -0.15054417, -0.0063095093, 0.35851336, 0.78591204, 0.32674742, -0.16496372, -0.391963, 0.010697365, -0.15094328, -0.2643962, -0.32389593, 0.056712627, 0.35442686, 0.8658953, -0.30226707, -0.32504225, -0.22166443, -0.8992858, 0.17800331, -0.24903679, -0.86510134, 0.5494857, -0.5357127, 0.33543348],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.47706422,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(0),
+            tremulant: Some(0),
+            crescendo_stages: [false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F4Flut"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 2.000002,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.16446686, -0.10560703, -0.16856623, 0.114946365, -0.28267717, 0.59712696, 0.072230816, -0.0332036, -0.28509665, -0.10258293, -0.29991055, 0.3194294, 0.22923851, -0.49598646, -0.0885272, 0.19292688, 0.095387936, 0.25067043, 0.34164762, -0.027560234, -0.3585248, -0.71791506, -0.20671988, -0.384161, -0.31240368, 0.23495817, -0.06745672, 0.22763872, 0.39131594, -0.027255535, -0.021713257, -0.088609695, 0.22481823, -0.4399948, -0.31291103, -0.52285194, 0.15711308, -0.27920818, -0.1732378, 0.119951725, -0.097706795, -0.39855814, 0.25883722, -0.55884933, -0.7770276, -0.29174614, 0.4093027, -0.51299953, -0.29971218, 0.41334772, 0.24832869, 0.2665062, 0.4029665, 0.26474333, 0.21737576, -0.3977704, 0.26114607, 0.0018172264, 0.2366767, 0.12756443, 0.19300222],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.36697248,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(0),
+            tremulant: Some(0),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("F2Doub"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -4.133333,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-0.1237154, -0.64654064, -0.22729206, -0.7705889, -0.28356743, 0.44007874, -0.33610153, -0.32486153, -0.66135406, -0.581583, -0.46392822, -0.37175465, 0.18539047, -0.11344814, -1.0719576, -0.43207073, -0.01126194, -0.7549343, 0.28012085, -0.042552948, 1.1920013, 0.5476556, 0.45109844, -0.79748535, -0.32131863, -0.97970104, 0.65778494, 0.58993435, 0.2287054, -0.0031957626, 0.5778117, -0.4528675, 0.21541405, -0.3086624, -0.66914654, 0.22842693, 0.01856327, 0.2129898, 0.33164406, -0.29093933, 0.34178925, -0.64197636, -0.6435833, -0.09302902, -0.24004745, -0.2835188, 0.8492632, 0.35198307, 0.42973995, 0.16247559, -0.2627678, 1.1940742, -0.5445576, 0.9775362, 0.21012211, 0.041625977, 0.02956295, 0.10595608, -0.91156006, 1.0210419, -0.50490856],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.26605505,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.5504587,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(0),
+            tremulant: Some(0),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R8Trpt"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: -0.46666902,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.34862384,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(0),
+            tremulant: Some(0),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R8Htbs"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: -2.7247703,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.7706422,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.26605505,
+                per_key: (
+                    knots: [],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(0),
+            tremulant: Some(0),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R8Vxhu"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 5.7666664,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [0.08599663, 0.71108866, -0.1564703, -0.7471576, 0.25031853, 0.42432117, 0.37956238, 0.59580517, 0.39459038, 0.23976278, -0.4259863, 0.31291056, -0.48213816, 0.044862747, 0.36328554, -0.051579, 0.18218756, -0.63938427, -0.16059351, 0.40338182, -0.38196278, -0.58393, -0.17802238, -0.68961, -0.065063, -0.3329215, 0.39696026, -0.24578285, 0.1917963, -0.5419049, 0.3309083, -0.026523113, 0.78892136, -0.7532029, -0.31307173, 0.30410433, -0.09438372, -0.56432533, -0.4062767, -0.2574334, 0.7080159, -0.2993207, 0.7018695, -0.15300941, 0.13760042, -0.11529112, 0.17814016, 1.0301785, 0.17853832, -0.5622082, -0.43457937, -0.8251691, -0.39043856, -0.37493134, -0.3252225, 0.2893095, 0.07594395, 1.0046072, -0.32205963, 0.46378088, 0.17428541],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.35779816,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(0),
+            tremulant: Some(3),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        ), (
+            stop: Some("R4Clrn"),
+            drawn: false,
+            wind: 0.0,
+            volume_db: (
+                value: 6.843033,
+                per_key: (
+                    knots: [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 81.0, 82.0, 83.0, 84.0, 85.0, 86.0, 87.0, 88.0, 89.0, 90.0, 91.0, 92.0, 93.0, 94.0, 95.0, 96.0],
+                    values: [-12.013295, -10.398282, -11.209202, -9.980683, -9.978722, -9.622865, -9.592379, -8.987283, -7.954269, -8.079886, -7.752856, -7.173356, -6.6581335, -6.361483, -5.9288507, -5.989018, -4.8960276, -5.648392, -5.201329, -4.1392164, -4.2764444, -3.3596354, -3.5813918, -2.9727535, -2.4272356, -2.216939, -2.42024, -2.5521803, -0.8809433, -0.735096, -0.10985184, 0.16132355, -0.43542385, 0.13811111, 0.45544147, -0.7062168, -0.6795473, -0.43915844, 0.4158268, -0.50968933, -0.23125648, 0.30202293, 0.38936806, -0.12730694, 0.46033573, 0.3542757, -0.32445717, 0.49491692, 0.34318352, 0.45523357, -0.12594795, 0.7790556, 0.097893715, -0.08635998, 0.17700005, -0.56920433, -0.09155941, 0.037792206, -0.0023288727, -0.12141037, -0.068642616],
+                ),
+            ),
+            detune_cents: (
+                value: 0.0,
+                per_key: (
+                    knots: [],
+                    values: [0.0],
+                ),
+            ),
+            air_noise_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            wind_jitter: (
+                value: 0.3,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            chiff_db: (
+                value: 0.0,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            brightness: (
+                value: 0.5,
+                per_key: (
+                    knots: [60.0],
+                    values: [0.0],
+                ),
+            ),
+            tremulant_depth: (
+                value: 0.26605505,
+                per_key: (
+                    knots: [60.0],
+                    values: [1.0],
+                ),
+            ),
+            reverb_mix_db: 0.0,
+            expression_box: Some(0),
+            tremulant: Some(0),
+            crescendo_stages: [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true],
+            key_offset: 0,
+            tongue_follows_wind: false,
+        )],
+    )],
+    couplers: [(
+        from: 0,
+        to: 1,
+        transpose: 0,
+        transitive: false,
+        low_key: 0,
+        high_key: 128,
+        crescendo_stages: [false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+    ), (
+        from: 0,
+        to: 2,
+        transpose: 0,
+        transitive: false,
+        low_key: 0,
+        high_key: 128,
+        crescendo_stages: [false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+    ), (
+        from: 0,
+        to: 3,
+        transpose: 0,
+        transitive: false,
+        low_key: 0,
+        high_key: 128,
+        crescendo_stages: [false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+    ), (
+        from: 2,
+        to: 1,
+        transpose: 0,
+        transitive: false,
+        low_key: 0,
+        high_key: 128,
+        crescendo_stages: [false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+    ), (
+        from: 2,
+        to: 3,
+        transpose: 0,
+        transitive: false,
+        low_key: 0,
+        high_key: 128,
+        crescendo_stages: [false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+    ), (
+        from: 1,
+        to: 3,
+        transpose: 0,
+        transitive: false,
+        low_key: 0,
+        high_key: 128,
+        crescendo_stages: [false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+    )],
+    registration: (
+        couplers: [true, true, true, true, true, true],
+        mono_couplers: [false, false, false, false],
+        tremulants: [false, false, false, false],
+        tutti: false,
+        expression_pedals: [0.34, 1.0, 1.0],
+        crescendo_pedal: 0.0,
+        combination: (0, 0),
+    ),
+    crescendo: (
+        mono_coupler_stages: [[false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]],
+        tremulant_stages: [[false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]],
+    ),
+    combinations: [(
+        name: "Romantic Church - Crescendo",
+        combinations: [[(
+            state: On,
+            keyboard: Some(0),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(0),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(1),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(2),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(3),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(4),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(5),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(0),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(1),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(2),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(3),
+            tremulant: None,
+        )], [(
+            state: On,
+            keyboard: Some(0),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(0),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(1),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(2),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(3),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(4),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(5),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(0),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(1),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(2),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(3),
+            tremulant: None,
+        )], [(
+            state: On,
+            keyboard: Some(0),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(0),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(1),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(2),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(3),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(4),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(5),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(0),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(1),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(2),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(3),
+            tremulant: None,
+        )], [(
+            state: On,
+            keyboard: Some(0),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(0),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(1),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(2),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(3),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(4),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(5),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(0),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(1),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(2),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(3),
+            tremulant: None,
+        )], [(
+            state: On,
+            keyboard: Some(0),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(0),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(1),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(2),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(3),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(4),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(5),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(0),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(1),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(2),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(3),
+            tremulant: None,
+        )], [(
+            state: On,
+            keyboard: Some(0),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(9),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(0),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(1),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(2),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(3),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(4),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(5),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(0),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(1),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(2),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(3),
+            tremulant: None,
+        )], [(
+            state: On,
+            keyboard: Some(0),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(8),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(9),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(0),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(1),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(2),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(3),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(4),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(5),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(0),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(1),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(2),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(3),
+            tremulant: None,
+        )], [(
+            state: On,
+            keyboard: Some(0),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(8),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(9),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(9),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(0),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(1),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(2),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(3),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(4),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(5),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(0),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(1),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(2),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(3),
+            tremulant: None,
+        )], [(
+            state: On,
+            keyboard: Some(0),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(8),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(8),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(9),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(11),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(9),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(0),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(1),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(2),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(3),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(4),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(5),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(0),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(1),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(2),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(3),
+            tremulant: None,
+        )], [(
+            state: On,
+            keyboard: Some(0),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(0),
+            slot: Some(8),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(8),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(1),
+            slot: Some(9),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(1),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(8),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(9),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(10),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(11),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(12),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(2),
+            slot: Some(13),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(0),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(2),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(3),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(4),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(5),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(6),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(7),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: Some(3),
+            slot: Some(9),
+            coupler: None,
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(0),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(1),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(2),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(3),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(4),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: On,
+            keyboard: None,
+            slot: None,
+            coupler: Some(5),
+            mono_coupler: None,
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(0),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(1),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(2),
+            tremulant: None,
+        ), (
+            state: Off,
+            keyboard: None,
+            slot: None,
+            coupler: None,
+            mono_coupler: Some(3),
+            tremulant: None,
+        )]],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    ), (
+        name: "",
+        combinations: [[], [], [], [], [], [], [], [], [], []],
+    )],
+    tremulants: [(
+        rate_hz: 3.0,
+        amplitude: 0.5,
+        skew: 0.0,
+        shape: 1.0,
+    ), (
+        rate_hz: 3.0,
+        amplitude: 0.5,
+        skew: 0.0,
+        shape: 1.0,
+    ), (
+        rate_hz: 3.0,
+        amplitude: 0.5,
+        skew: 0.0,
+        shape: 1.0,
+    ), (
+        rate_hz: 6.8484826,
+        amplitude: 0.8212118,
+        skew: 0.0,
+        shape: 1.0,
+    )],
+    expression: [(
+        gain_closed_db: -6.0,
+        gain_open_db: 0.0,
+        shelf_gain_closed_db: -3.0,
+        shelf_gain_open_db: 0.0,
+        shelf_hz: 2000.0,
+        shelf_q: 0.5,
+    ), (
+        gain_closed_db: -6.0,
+        gain_open_db: 0.0,
+        shelf_gain_closed_db: -3.0,
+        shelf_gain_open_db: 0.0,
+        shelf_hz: 2000.0,
+        shelf_q: 0.5,
+    ), (
+        gain_closed_db: -6.0,
+        gain_open_db: 0.0,
+        shelf_gain_closed_db: -3.0,
+        shelf_gain_open_db: 0.0,
+        shelf_hz: 2000.0,
+        shelf_q: 0.5,
+    )],
+    divisions: [(
+        gain_db: 0.0,
+        box_presence: 0.50169504,
+        box_factor: 1.0,
+        eq: [(
+            frequency: 200.0,
+            gain_db: 6.0,
+            q: 0.6,
+            kind: 2.0,
+        ), (
+            frequency: 800.0,
+            gain_db: 0.0,
+            q: 0.6,
+            kind: 1.0,
+        ), (
+            frequency: 2000.0,
+            gain_db: 0.0,
+            q: 0.6,
+            kind: 3.0,
+        )],
+    ), (
+        gain_db: 0.0,
+        box_presence: 0.39830494,
+        box_factor: 1.1588986,
+        eq: [(
+            frequency: 200.0,
+            gain_db: 0.0,
+            q: 0.6,
+            kind: 2.0,
+        ), (
+            frequency: 800.0,
+            gain_db: 0.0,
+            q: 0.6,
+            kind: 1.0,
+        ), (
+            frequency: 2000.0,
+            gain_db: 3.0,
+            q: 0.6,
+            kind: 3.0,
+        )],
+    ), (
+        gain_db: 0.0,
+        box_presence: 0.55084753,
+        box_factor: 1.4004235,
+        eq: [(
+            frequency: 200.0,
+            gain_db: 3.0,
+            q: 0.6,
+            kind: 2.0,
+        ), (
+            frequency: 800.0,
+            gain_db: 0.0,
+            q: 0.6,
+            kind: 1.0,
+        ), (
+            frequency: 2000.0,
+            gain_db: 0.0,
+            q: 0.6,
+            kind: 3.0,
+        )],
+    ), (
+        gain_db: 0.0,
+        box_presence: 0.5,
+        box_factor: 0.8983049,
+        eq: [(
+            frequency: 200.0,
+            gain_db: 0.0,
+            q: 0.6,
+            kind: 2.0,
+        ), (
+            frequency: 800.0,
+            gain_db: 0.0,
+            q: 0.6,
+            kind: 1.0,
+        ), (
+            frequency: 2000.0,
+            gain_db: -3.0,
+            q: 0.6,
+            kind: 3.0,
+        )],
+    )],
+    reverb: (
+        on: true,
+        room: "Church",
+        room_id: "church1",
+        mix_db: 3.1089249,
+        size_m: 18.0,
+        resampling: 1.0,
+        duration_s: 2.3636267,
+        envelope: 0.0,
+        pre_delay_s: 0.015446376,
+        early_reflections_db: 0.0,
+        tone: 0.4,
+    ),
+    output: (
+        mode: 1,
+        microphones: [(
+            on: true,
+            position_m: (0.0, -0.4, 0.0),
+            azimuth_deg: -225.0,
+            elevation_deg: 0.0,
+            model: 0,
+            channel_levels_db: [0.0, -9.0, -96.0, -96.0],
+            channel_delays_s: [0.0, 0.03, 0.0, 0.0],
+            channel_inverts: [false, false, false, false],
+        ), (
+            on: true,
+            position_m: (0.0, 0.4, 0.0),
+            azimuth_deg: 45.0,
+            elevation_deg: 0.0,
+            model: 0,
+            channel_levels_db: [-9.0, 0.0, -96.0, -96.0],
+            channel_delays_s: [0.03, 0.0, 0.0, 0.0],
+            channel_inverts: [false, false, false, false],
+        ), (
+            on: false,
+            position_m: (1.0, -0.9, -3.0),
+            azimuth_deg: 0.0,
+            elevation_deg: 0.0,
+            model: 0,
+            channel_levels_db: [-12.0, -12.0, -60.0, -60.0],
+            channel_delays_s: [0.0, 0.0, 0.0, 0.0],
+            channel_inverts: [false, false, false, false],
+        ), (
+            on: false,
+            position_m: (1.0, 0.9, -3.0),
+            azimuth_deg: 0.0,
+            elevation_deg: 0.0,
+            model: 0,
+            channel_levels_db: [-12.0, -12.0, -60.0, -60.0],
+            channel_delays_s: [0.0, 0.0, 0.0, 0.0],
+            channel_inverts: [false, false, false, false],
+        )],
+        level_compensation: true,
+        delay_compensation: true,
+        head: (
+            position: (1.5, 1.0, 1.5),
+            diameter_cm: 18.0,
+            angle_deg: 120.0,
+        ),
+        routing: [[1, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 0, 1]],
+        limiter: (
+            on: true,
+            sharpness: 1.0,
+            threshold_db: -12.0,
+            gain_db: 0.0,
+        ),
+        stereo_width: 0.5,
+        mic_spacing: 0.5,
+    ),
+    midi_mapping: "One keyboard simple",
+)

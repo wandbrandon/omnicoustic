@@ -1,0 +1,23 @@
+[package]
+name = "prepare"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "Prepares a library instrument and preset for the engine: every key's voices, the voice bank, the string network and the output chain"
+
+[dependencies]
+dsp.workspace = true
+engine.workspace = true
+library.workspace = true
+effects.workspace = true
+physics.workspace = true
+rayon.workspace = true
+serde.workspace = true
+ron.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

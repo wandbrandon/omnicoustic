@@ -1,0 +1,24 @@
+[package]
+name = "engine"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "Real-time voice engine for the synthesis recovered from the trial"
+
+[dependencies]
+dsp.workspace = true
+physics.workspace = true
+library.workspace = true
+crossbeam-queue.workspace = true
+effects.workspace = true
+# The worker pool the voices render on.
+threads.workspace = true
+thiserror.workspace = true
+fearless_simd.workspace = true
+fearless_simd_macros.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

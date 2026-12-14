@@ -1,0 +1,22 @@
+[package]
+name = "dsp"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "General numerics with no instrument knowledge: buffers, ramps, filters, FIR design, resampling, roots, RNG, host maths"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+libm.workspace = true
+fearless_simd.workspace = true
+num-complex.workspace = true
+rayon.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

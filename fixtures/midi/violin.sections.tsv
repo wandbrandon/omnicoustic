@@ -1,0 +1,170 @@
+0.372	range
+5.213	dynamics
+10.664	line
+14.216	held
+17.572	glides
+20.822	vibrato
+24.677	wheel
+27.928	note stack
+32.282	sustain pedal
+36.032	chords
+40.786	gesture_mode Bipolar: gesture
+44.437	gesture_mode Bipolar: line
+47.99	gesture_mode Bowing: gesture
+53.644	gesture_mode Bowing: line
+59.199	bowing_sensitivity 0.0: gesture
+64.853	bowing_sensitivity 1.0: gesture
+70.507	bow_lift On String: line
+74.06	bow_lift On String: chords
+78.814	bow_start Up Bow: line
+82.367	keep_bow_direction ON: line
+85.92	attack_control Vel. Hard: dynamics
+91.371	attack_control Expression: dynamics
+96.821	attack_control Mix Vel. Expr.: dynamics
+102.272	bow_pressure 0.0: line
+105.825	bow_pressure 1.0: line
+109.378	bow_pressure_accent 0.0: line
+112.93	bow_pressure_accent 1.0: line
+116.483	attack_ramp_speed 4.0: line
+120.036	attack_ramp_speed 10.0: line
+123.588	bow_pizz_position 0.04: line
+127.141	bow_pizz_position 0.16: line
+130.694	rosin 0.0: line
+134.246	rosin 1.0: line
+137.799	bow_noise 0.0: line
+141.351	bow_noise 1.0: line
+144.904	dynamic_transitions 0.0: line
+148.457	dynamic_transitions 1.0: line
+152.009	interactive_bow_compensation 0.0: line
+155.562	interactive_bow_compensation 1.0: line
+159.115	random_bow_amount 0.0: line
+162.667	random_bow_amount 1.0: line
+166.22	string_resonance 0.0: line
+169.773	string_resonance 1.0: line
+173.325	open_strings 0.0: line
+176.878	open_strings 1.0: line
+180.431	bow_polyphony Mono Poly Release: chords
+185.185	bow_polyphony Mono Poly Release: line
+188.738	bow_polyphony Double: chords
+193.492	bow_polyphony Double: line
+197.045	bow_polyphony Double/Hold: chords
+201.799	bow_polyphony Double/Hold: line
+205.351	bow_polyphony Auto: chords
+210.106	bow_polyphony Auto: line
+213.658	double_hold_string_selection Strings 4-3: chords
+218.413	double_hold_string_selection Strings 2-1: chords
+223.167	auto_poly_detection_time 10.0: chords
+227.921	auto_poly_detection_time 31.0: chords
+232.676	mono_crossstring_muting 1 sem: line
+236.228	mono_crossstring_muting Exclude Harm: line
+239.781	mono_crossstring_muting All: line
+243.334	alternate_fingering Near the Bridge: range
+248.175	alternate_fingering Near the Bridge: line
+251.728	alternate_fingering Near the Nut + Open: range
+256.569	alternate_fingering Near the Nut + Open: line
+260.122	strings_model Virtual Adaptive Resizing (Mono): range
+264.963	strings_model Virtual Adaptive Resizing (Mono): line
+268.516	strings_model Virtual Adaptive Resizing (Mono): glides
+271.766	play_mode Pizzicato: single string plucks
+276.317	play_mode Col Legno: single string plucks
+280.869	bow_polyphony Double/Hold: single string range
+285.71	advanced_legato OFF: line
+289.263	advanced_legato OFF: glides
+292.513	advanced_legato From 5th: line
+296.066	advanced_legato From 5th: glides
+299.317	staccato_interval_time 31.0: note stack
+303.671	note_off_velocity_if_supported OFF: note stack
+308.024	expression_string_release_muting OFF: line
+311.577	wind_controller_release_mode ON: held
+314.932	breath_ctrl_mode ON: line
+318.485	random_finger 0.0: held
+321.84	random_finger 1.0: held
+325.195	portamento_max_time OFF: glides
+328.446	portamento_max_time 4.0: glides
+331.697	portamsplit_ratio 5.0: glides
+334.948	portamsplit_ratio 95.0: glides
+338.199	portamento_time 0.2: glides
+341.449	portamento_time 1.0: glides
+344.7	vibrato_rate_hz 3.0: vibrato
+348.555	vibrato_rate_hz 9.0: vibrato
+352.409	vibr_rand_rate 0.0: vibrato
+356.264	vibr_rand_rate 20.0: vibrato
+360.118	vibrato_fade_in_ms 100.0: vibrato
+363.973	vibrato_fade_in_ms 1000.0: vibrato
+367.827	harmonics 2: harmonics
+371.78	harmonics 3: harmonics
+375.734	harmonics 4 Control: harmonics
+379.687	harmonics_4_control 1.0: harmonics
+383.64	harmonics_4_control 5.0: harmonics
+387.593	tremolo Slow: Hz held
+390.949	tremolo Fast: Hz held
+394.304	tremolo Slow: Sync/Acc held
+397.659	tremolo Fast: Sync/Acc held
+401.014	tremolo Slow: Sync held
+404.37	tremolo Fast: Sync held
+407.725	tremolo_min_speed 5.0: held
+411.08	tremolo_min_speed 11.0: held
+414.436	sordino ON: line
+417.988	play_mode Pizzicato: plucks
+422.539	play_mode Pizzicato: line
+426.092	pizz_c_legno_poly Mono String Crossing: Pizzicato plucks
+430.643	pizz_c_legno_control Expression: Pizzicato plucks
+435.194	pizz_c_legno_tone 0.0: Pizzicato plucks
+439.745	pizz_c_legno_tone 1.0: Pizzicato plucks
+444.296	play_mode Col Legno: plucks
+448.848	play_mode Col Legno: line
+452.4	pizz_c_legno_poly Mono String Crossing: Col Legno plucks
+456.951	pizz_c_legno_control Expression: Col Legno plucks
+461.502	pizz_c_legno_tone 0.0: Col Legno plucks
+466.054	pizz_c_legno_tone 1.0: Col Legno plucks
+470.605	bow_pizz_position 0.04: plucks
+475.156	bow_pizz_position 0.16: plucks
+479.707	pizzicato_fingerboard_interference -1.0: plucks
+484.258	pizzicato_fingerboard_interference 1.0: plucks
+488.809	master_tune 415.0: held
+492.164	master_tune 466.0: held
+495.52	transpose -12.0: line
+499.072	transpose 12.0: line
+502.625	pitch bend range 12 up 7 down: wheel
+505.876	temperament -100.0: range
+510.717	temperament 100.0: range
+515.558	micro tuning C# -50 F +40: range
+520.4	micro tuning from the root D: range
+525.241	micro tuning under the maqam switch: range
+530.083	micro tuning transposed: range
+534.924	string_tuning D#2: range
+539.765	string_tuning B2: range
+544.607	strings_3_4_interval 4th: range
+549.448	strings_2_3_interval 4th: range
+554.289	strings_1_2_interval 4th: range
+559.131	timbral_correction ON: line
+562.683	harmonic gains A 2 +8 dB, B 3 -8 dB: line
+566.236	equaliser low +6 mid -6 at 2 kHz high +6: line
+569.789	early_reflection_gain 0.0: line
+573.341	early_reflection_gain 1.0: line
+576.894	reverb_mix 0.0: line
+580.447	reverb_mix 36.0: line
+583.999	reverb_time_s 0.3: line
+587.552	reverb_time_s 0.7: line
+591.105	main_volume_processing Post Room: line
+594.657	pan_pot -99.0: line
+598.21	pan_pot 99.0: line
+601.763	pan_pot_type Dyn 1: line
+605.315	pan_pot_type Dyn 2: line
+608.868	pan_pot_type Balance: line
+612.42	harmonic gains A 1 +8 dB, B 5 +8 dB: line
+615.973	breath_ctrl_attack_sens 4.0: line
+619.526	midi_channel 3: channels
+623.078	midi_channel 3: channels
+626.631	midi_profile MPE: line
+630.184	midi_profile MPE: wheel
+633.435	key switches: the next note's settings
+654.187	key switches: held keys
+668.34	key switches: the second page
+687.694	key switches: the bow key turns the bow
+692.349	key switches: the bow key changes the bow
+697.005	ks_velocity_remap 0.0: play mode at velocity 60
+701.556	ks_velocity_remap 1.0: play mode at velocity 60
+706.107	manual_bowing_sustain_note Tremolo: pedalled notes
+710.763	mapped controllers
+715.418	tail

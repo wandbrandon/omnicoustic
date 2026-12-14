@@ -1,0 +1,33 @@
+[package]
+name = "organ"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "The organ engine: the trial's modelled pipes, ported from the original machine code"
+
+[dependencies]
+dsp.workspace = true
+# The engine around the pipes (src/engine): the library's organ types, the
+# shared limiter and the error derive.
+effects.workspace = true
+# The worker pool the voices render on.
+threads.workspace = true
+library.workspace = true
+# The spatial diffuser's lattice design, shared with the piano (spatap).
+physics.workspace = true
+# The pipes' setups run in parallel (engine/pipes.rs).
+rayon.workspace = true
+thiserror.workspace = true
+# The reed bore's visco-thermal losses: J0 and J1 of a complex argument.
+complex-bessel.workspace = true
+# Dense linear algebra of the set-up solvers: the reed bore's eigenproblem
+# and its complex linear solve, the autotunes' products and Newton steps.
+faer.workspace = true
+# The reed's closure grain: an inverse real FFT.
+realfft.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

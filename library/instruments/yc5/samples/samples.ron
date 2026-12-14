@@ -1,0 +1,26 @@
+[(
+    kind: KeyRelease,
+    key: 0,
+    gain: 1.0,
+    file: "00-key-release-0.wav",
+), (
+    kind: Rattle,
+    key: 0,
+    gain: 1.0,
+    file: "01-rattle-0.wav",
+), (
+    kind: Head,
+    key: 0,
+    gain: 56508.38,
+    file: "02-head-0.wav",
+), (
+    kind: PressThump,
+    key: 1,
+    gain: 1.0,
+    file: "03-press-thump-1.wav",
+), (
+    kind: ReleaseThump,
+    key: 1,
+    gain: 1.0,
+    file: "04-release-thump-1.wav",
+)]

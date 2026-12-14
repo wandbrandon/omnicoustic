@@ -1,0 +1,18 @@
+[package]
+name = "params"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "The parameter table, curves, display formatting and a lock-free store"
+
+[dependencies]
+serde.workspace = true
+ron.workspace = true
+dsp.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

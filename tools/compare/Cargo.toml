@@ -1,0 +1,15 @@
+[package]
+name = "compare"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "Compares a render of ours with the 9.2.5 trial's: band levels, envelopes, verdict"
+
+[dependencies]
+hound = "3.5"
+omnicoustic.workspace = true
+rustfft.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

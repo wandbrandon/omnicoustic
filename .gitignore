@@ -1,0 +1,13 @@
+/target/
+/target-dev/
+__pycache__/
+*.wav
+# The instrument library's samples.
+!/library/**/*.wav
+.DS_Store
+# Local only: everything about the reference instruments (binaries,
+# decompiles, captures, readers, hooks) lives under research/; the script
+# that names the installed trials; machine-specific launch settings.
+/research/
+/scripts/measure/trial.py
+/.claude/

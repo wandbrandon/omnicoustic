@@ -1,0 +1,37 @@
+[package]
+name = "editor"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "Omnicoustic's window: the patch as a node graph, played live, for the app and the plugin alike"
+
+[dependencies]
+omnicoustic.workspace = true
+serde.workspace = true
+ron.workspace = true
+midir = "0.11"
+# GPUI is pre-1.0: GPUI Kit 0.9.1 pins the matching gpui-pre =0.3.12 snapshot
+# (runtime-compiled Metal shaders, so no full Xcode is needed). Only the
+# core facade is used.
+gpui-kit.workspace = true
+anyhow = "1"
+thiserror.workspace = true
+gpui-test-support = { package = "gpui-pre", version = "=0.3.12", optional = true, features = ["test-support"] }
+gpui-platform-test-support = { package = "gpui-pre-platform", version = "=0.3.12", optional = true, features = ["test-support"] }
+# Same major as GPUI's own `image`, for scaling and marking check pictures.
+image = { version = "0.25", default-features = false, features = ["png"], optional = true }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+# The fork in vendor/gpui, through the workspace's [patch.crates-io].
+gpui-pre-macos = "=0.3.12"
+raw-window-handle = "0.6"
+
+[features]
+# The self-check (`--check DIR`, scripts/ui/check.sh) and `--snapshot PATH`:
+# the window rendered offscreen through GPUI test-support's
+# `Window::render_to_image`, driven by real input events. Dev-only; the
+# app's `check` feature turns it on.
+check = ["dep:gpui-test-support", "dep:gpui-platform-test-support", "dep:image"]
+
+[lints]
+workspace = true

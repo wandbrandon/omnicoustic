@@ -1,0 +1,16 @@
+[package]
+name = "threads"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "Helper threads for an audio thread: a worker pool for an engine's parallel work, and the priority its helpers run at"
+
+[dependencies]
+crossbeam-queue.workspace = true
+audio_thread_priority = { version = "0.38", default-features = false }
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

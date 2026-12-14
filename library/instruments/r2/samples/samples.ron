@@ -1,0 +1,21 @@
+[(
+    kind: KeyRelease,
+    key: 0,
+    gain: 1.0,
+    file: "00-key-release-0.wav",
+), (
+    kind: PedalDown,
+    key: 0,
+    gain: 1.0,
+    file: "01-pedal-down-0.wav",
+), (
+    kind: PedalUp,
+    key: 0,
+    gain: 1.0,
+    file: "02-pedal-up-0.wav",
+), (
+    kind: Head,
+    key: 0,
+    gain: 56508.38,
+    file: "03-head-0.wav",
+)]

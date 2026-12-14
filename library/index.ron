@@ -1,0 +1,3838 @@
+(
+    instruments: [(
+        folder: "bechsteindg",
+        identity: (
+            name: "bechsteindg",
+            variant: "",
+        ),
+    ), (
+        folder: "bluethner",
+        identity: (
+            name: "bluethner",
+            variant: "",
+        ),
+    ), (
+        folder: "vc280boesendorfer",
+        identity: (
+            name: "vc280boesendorfer",
+            variant: "",
+        ),
+    ), (
+        folder: "celesta",
+        identity: (
+            name: "celesta",
+            variant: "",
+        ),
+    ), (
+        folder: "glocken",
+        identity: (
+            name: "glocken",
+            variant: "",
+        ),
+    ), (
+        folder: "toypiano",
+        identity: (
+            name: "toypiano",
+            variant: "",
+        ),
+    ), (
+        folder: "kalimba",
+        identity: (
+            name: "kalimba",
+            variant: "",
+        ),
+    ), (
+        folder: "cl1",
+        identity: (
+            name: "cl1",
+            variant: "",
+        ),
+    ), (
+        folder: "pianetn",
+        identity: (
+            name: "pianetn",
+            variant: "",
+        ),
+    ), (
+        folder: "pianett",
+        identity: (
+            name: "pianett",
+            variant: "",
+        ),
+    ), (
+        folder: "electra",
+        identity: (
+            name: "electra",
+            variant: "",
+        ),
+    ), (
+        folder: "steinwayny",
+        identity: (
+            name: "steinwayny",
+            variant: "",
+        ),
+    ), (
+        folder: "d4",
+        identity: (
+            name: "d4",
+            variant: "",
+        ),
+    ), (
+        folder: "mkii",
+        identity: (
+            name: "mkii",
+            variant: "",
+        ),
+    ), (
+        folder: "r2",
+        identity: (
+            name: "r2",
+            variant: "",
+        ),
+    ), (
+        folder: "w1",
+        identity: (
+            name: "w1",
+            variant: "",
+        ),
+    ), (
+        folder: "w1-w1",
+        identity: (
+            name: "w1",
+            variant: "w1",
+        ),
+    ), (
+        folder: "grotrian",
+        identity: (
+            name: "grotrian",
+            variant: "",
+        ),
+    ), (
+        folder: "alhambra",
+        identity: (
+            name: "alhambra",
+            variant: "",
+        ),
+    ), (
+        folder: "harp",
+        identity: (
+            name: "harp",
+            variant: "",
+        ),
+    ), (
+        folder: "celticharp",
+        identity: (
+            name: "celticharp",
+            variant: "",
+        ),
+    ), (
+        folder: "tripleharp",
+        identity: (
+            name: "tripleharp",
+            variant: "",
+        ),
+    ), (
+        folder: "ruckers-a",
+        identity: (
+            name: "ruckers",
+            variant: "a",
+        ),
+    ), (
+        folder: "ruckers-b",
+        identity: (
+            name: "ruckers",
+            variant: "b",
+        ),
+    ), (
+        folder: "ruckers-c",
+        identity: (
+            name: "ruckers",
+            variant: "c",
+        ),
+    ), (
+        folder: "k2",
+        identity: (
+            name: "k2",
+            variant: "",
+        ),
+    ), (
+        folder: "virginal",
+        identity: (
+            name: "virginal",
+            variant: "",
+        ),
+    ), (
+        folder: "giusti-a",
+        identity: (
+            name: "giusti",
+            variant: "a",
+        ),
+    ), (
+        folder: "giusti-b",
+        identity: (
+            name: "giusti",
+            variant: "b",
+        ),
+    ), (
+        folder: "pschmidt",
+        identity: (
+            name: "pschmidt",
+            variant: "",
+        ),
+    ), (
+        folder: "weimes",
+        identity: (
+            name: "weimes",
+            variant: "",
+        ),
+    ), (
+        folder: "steinwayq",
+        identity: (
+            name: "steinwayq",
+            variant: "",
+        ),
+    ), (
+        folder: "kawaisk-ex",
+        identity: (
+            name: "kawaisk-ex",
+            variant: "",
+        ),
+    ), (
+        folder: "dohnal",
+        identity: (
+            name: "dohnal",
+            variant: "",
+        ),
+    ), (
+        folder: "besendorfer",
+        identity: (
+            name: "besendorfer",
+            variant: "",
+        ),
+    ), (
+        folder: "serard",
+        identity: (
+            name: "serard",
+            variant: "",
+        ),
+    ), (
+        folder: "streicher",
+        identity: (
+            name: "streicher",
+            variant: "",
+        ),
+    ), (
+        folder: "broadwood",
+        identity: (
+            name: "broadwood",
+            variant: "",
+        ),
+    ), (
+        folder: "ipleyel",
+        identity: (
+            name: "ipleyel",
+            variant: "",
+        ),
+    ), (
+        folder: "frenzel",
+        identity: (
+            name: "frenzel",
+            variant: "",
+        ),
+    ), (
+        folder: "cbechstein",
+        identity: (
+            name: "cbechstein",
+            variant: "",
+        ),
+    ), (
+        folder: "modelb",
+        identity: (
+            name: "modelb",
+            variant: "",
+        ),
+    ), (
+        folder: "steeldrum",
+        identity: (
+            name: "steeldrum",
+            variant: "",
+        ),
+    ), (
+        folder: "space8-hands",
+        identity: (
+            name: "space8",
+            variant: "hands",
+        ),
+    ), (
+        folder: "space8-mallets",
+        identity: (
+            name: "space8",
+            variant: "mallets",
+        ),
+    ), (
+        folder: "hang-hands",
+        identity: (
+            name: "hang",
+            variant: "hands",
+        ),
+    ), (
+        folder: "hang-mallets",
+        identity: (
+            name: "hang",
+            variant: "mallets",
+        ),
+    ), (
+        folder: "hapi",
+        identity: (
+            name: "hapi",
+            variant: "",
+        ),
+    ), (
+        folder: "ant.petrof",
+        identity: (
+            name: "ant.petrof",
+            variant: "",
+        ),
+    ), (
+        folder: "mist.petrof",
+        identity: (
+            name: "mist.petrof",
+            variant: "",
+        ),
+    ), (
+        folder: "steingraeber",
+        identity: (
+            name: "steingraeber",
+            variant: "",
+        ),
+    ), (
+        folder: "sawtooth",
+        identity: (
+            name: "sawtooth",
+            variant: "",
+        ),
+    ), (
+        folder: "su118",
+        identity: (
+            name: "su118",
+            variant: "",
+        ),
+    ), (
+        folder: "v1",
+        identity: (
+            name: "v1",
+            variant: "",
+        ),
+    ), (
+        folder: "v2",
+        identity: (
+            name: "v2",
+            variant: "",
+        ),
+    ), (
+        folder: "marimba",
+        identity: (
+            name: "marimba",
+            variant: "",
+        ),
+    ), (
+        folder: "xylo",
+        identity: (
+            name: "xylo",
+            variant: "",
+        ),
+    ), (
+        folder: "yc5",
+        identity: (
+            name: "yc5",
+            variant: "",
+        ),
+    ), (
+        folder: "church-organ",
+        identity: (
+            name: "church-organ",
+            variant: "",
+        ),
+        model: Organ,
+    ), (
+        folder: "violin",
+        identity: (
+            name: "violin",
+            variant: "",
+        ),
+        model: Violin,
+    )],
+    presets: [(
+        name: "C. Bechstein DG Warm",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Warm.ron",
+    ), (
+        name: "C. Bechstein DG Prelude",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Prelude.ron",
+    ), (
+        name: "C. Bechstein DG Sweet",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Sweet.ron",
+    ), (
+        name: "C. Bechstein DG Sombre",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Sombre.ron",
+    ), (
+        name: "C. Bechstein DG Felt I",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Felt I.ron",
+    ), (
+        name: "C. Bechstein DG Felt II",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Felt II.ron",
+    ), (
+        name: "C. Bechstein DG D 282",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG D 282.ron",
+    ), (
+        name: "C. Bechstein DG Binaural",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Binaural.ron",
+    ), (
+        name: "C. Bechstein DG Recording 1",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Recording 1.ron",
+    ), (
+        name: "C. Bechstein DG Recording 2",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Recording 2.ron",
+    ), (
+        name: "C. Bechstein DG Recording 3",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Recording 3.ron",
+    ), (
+        name: "C. Bechstein DG Mono",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Mono.ron",
+    ), (
+        name: "C. Bechstein DG Cinematic",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Cinematic.ron",
+    ), (
+        name: "C. Bechstein DG Snappy",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Snappy.ron",
+    ), (
+        name: "C. Bechstein DG Bass & Piano split",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Bass & Piano split.ron",
+    ), (
+        name: "C. Bechstein DG Venue",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Venue.ron",
+    ), (
+        name: "C. Bechstein DG Player",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Player.ron",
+    ), (
+        name: "C. Bechstein DG Under Lid",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Under Lid.ron",
+    ), (
+        name: "C. Bechstein DG Cosmic",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Cosmic.ron",
+    ), (
+        name: "C. Bechstein DG Broken",
+        instrument: "bechsteindg",
+        file: "C. Bechstein DG Broken.ron",
+    ), (
+        name: "Blüthner Improv",
+        instrument: "bluethner",
+        file: "Blüthner Improv.ron",
+    ), (
+        name: "Blüthner Model One",
+        instrument: "bluethner",
+        file: "Blüthner Model One.ron",
+    ), (
+        name: "Blüthner Binaural",
+        instrument: "bluethner",
+        file: "Blüthner Binaural.ron",
+    ), (
+        name: "Blüthner Prelude",
+        instrument: "bluethner",
+        file: "Blüthner Prelude.ron",
+    ), (
+        name: "Blüthner Sombre",
+        instrument: "bluethner",
+        file: "Blüthner Sombre.ron",
+    ), (
+        name: "Blüthner Warm",
+        instrument: "bluethner",
+        file: "Blüthner Warm.ron",
+    ), (
+        name: "Blüthner Felt I",
+        instrument: "bluethner",
+        file: "Blüthner Felt I.ron",
+    ), (
+        name: "Blüthner Felt II",
+        instrument: "bluethner",
+        file: "Blüthner Felt II.ron",
+    ), (
+        name: "Blüthner Studio Recording",
+        instrument: "bluethner",
+        file: "Blüthner Studio Recording.ron",
+    ), (
+        name: "Blüthner Chamber Recording",
+        instrument: "bluethner",
+        file: "Blüthner Chamber Recording.ron",
+    ), (
+        name: "Blüthner Concert Recording",
+        instrument: "bluethner",
+        file: "Blüthner Concert Recording.ron",
+    ), (
+        name: "Blüthner Mono",
+        instrument: "bluethner",
+        file: "Blüthner Mono.ron",
+    ), (
+        name: "Blüthner Cinematic",
+        instrument: "bluethner",
+        file: "Blüthner Cinematic.ron",
+    ), (
+        name: "Blüthner Player",
+        instrument: "bluethner",
+        file: "Blüthner Player.ron",
+    ), (
+        name: "Blüthner Intimate",
+        instrument: "bluethner",
+        file: "Blüthner Intimate.ron",
+    ), (
+        name: "Bösendorfer VC Warm",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Warm.ron",
+    ), (
+        name: "Bösendorfer VC Classical Recording",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Classical Recording.ron",
+    ), (
+        name: "Bösendorfer VC Jazz Recording",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Jazz Recording.ron",
+    ), (
+        name: "Bösendorfer VC Sombre",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Sombre.ron",
+    ), (
+        name: "Bösendorfer VC Pop Mix",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Pop Mix.ron",
+    ), (
+        name: "Bösendorfer VC Mono",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Mono.ron",
+    ), (
+        name: "Bösendorfer VC New Age",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC New Age.ron",
+    ), (
+        name: "Bösendorfer VC Player",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Player.ron",
+    ), (
+        name: "Bösendorfer 280VC",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer 280VC.ron",
+    ), (
+        name: "Bösendorfer VC Binaural",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Binaural.ron",
+    ), (
+        name: "Bösendorfer VC Felt I",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Felt I.ron",
+    ), (
+        name: "Bösendorfer VC Felt II",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Felt II.ron",
+    ), (
+        name: "Bösendorfer VC Cinematic",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Cinematic.ron",
+    ), (
+        name: "Bösendorfer VC Bass & Piano split",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Bass & Piano split.ron",
+    ), (
+        name: "Bösendorfer VC Dreamy",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Dreamy.ron",
+    ), (
+        name: "Bösendorfer VC Bright",
+        instrument: "vc280boesendorfer",
+        file: "Bösendorfer VC Bright.ron",
+    ), (
+        name: "Celesta Tremo",
+        instrument: "celesta",
+        file: "Celesta Tremo.ron",
+    ), (
+        name: "Celesta Binaural",
+        instrument: "celesta",
+        file: "Celesta Binaural.ron",
+    ), (
+        name: "Celesta Original",
+        instrument: "celesta",
+        file: "Celesta Original.ron",
+    ), (
+        name: "Celesta Bright",
+        instrument: "celesta",
+        file: "Celesta Bright.ron",
+    ), (
+        name: "Celesta Sustain",
+        instrument: "celesta",
+        file: "Celesta Sustain.ron",
+    ), (
+        name: "Celesta Mute 1",
+        instrument: "celesta",
+        file: "Celesta Mute 1.ron",
+    ), (
+        name: "Celesta Mute 2",
+        instrument: "celesta",
+        file: "Celesta Mute 2.ron",
+    ), (
+        name: "Glockenspiel Humanized",
+        instrument: "glocken",
+        file: "Glockenspiel Humanized.ron",
+    ), (
+        name: "Glockenspiel Binaural",
+        instrument: "glocken",
+        file: "Glockenspiel Binaural.ron",
+    ), (
+        name: "Glockenspiel Soft",
+        instrument: "glocken",
+        file: "Glockenspiel Soft.ron",
+    ), (
+        name: "Glockenspiel Original",
+        instrument: "glocken",
+        file: "Glockenspiel Original.ron",
+    ), (
+        name: "Glockenspiel Sustain",
+        instrument: "glocken",
+        file: "Glockenspiel Sustain.ron",
+    ), (
+        name: "Glockenspiel Mute 1",
+        instrument: "glocken",
+        file: "Glockenspiel Mute 1.ron",
+    ), (
+        name: "Glockenspiel Mute 2",
+        instrument: "glocken",
+        file: "Glockenspiel Mute 2.ron",
+    ), (
+        name: "Glockenspiel a la piano",
+        instrument: "glocken",
+        file: "Glockenspiel a la piano.ron",
+    ), (
+        name: "Toy Piano for Amelie",
+        instrument: "toypiano",
+        file: "Toy Piano for Amelie.ron",
+    ), (
+        name: "Toy Piano Binaural",
+        instrument: "toypiano",
+        file: "Toy Piano Binaural.ron",
+    ), (
+        name: "Toy Piano Original",
+        instrument: "toypiano",
+        file: "Toy Piano Original.ron",
+    ), (
+        name: "Toy Piano Dry",
+        instrument: "toypiano",
+        file: "Toy Piano Dry.ron",
+    ), (
+        name: "Toy Piano a la piano",
+        instrument: "toypiano",
+        file: "Toy Piano a la piano.ron",
+    ), (
+        name: "Toy Piano Muted",
+        instrument: "toypiano",
+        file: "Toy Piano Muted.ron",
+    ), (
+        name: "Kalimba Original",
+        instrument: "kalimba",
+        file: "Kalimba Original.ron",
+    ), (
+        name: "Kalimba Binaural",
+        instrument: "kalimba",
+        file: "Kalimba Binaural.ron",
+    ), (
+        name: "Kalimba Spacey",
+        instrument: "kalimba",
+        file: "Kalimba Spacey.ron",
+    ), (
+        name: "Clavinet D6 Basic",
+        instrument: "cl1",
+        file: "Clavinet D6 Basic.ron",
+    ), (
+        name: "Clavinet D6 Stage",
+        instrument: "cl1",
+        file: "Clavinet D6 Stage.ron",
+    ), (
+        name: "Clavinet D6 Mono",
+        instrument: "cl1",
+        file: "Clavinet D6 Mono.ron",
+    ), (
+        name: "Clavinet D6 Dirty",
+        instrument: "cl1",
+        file: "Clavinet D6 Dirty.ron",
+    ), (
+        name: "Clavinet D6 Auto-Wah",
+        instrument: "cl1",
+        file: "Clavinet D6 Auto-Wah.ron",
+    ), (
+        name: "Clavinet D6 Envelope-Wah",
+        instrument: "cl1",
+        file: "Clavinet D6 Envelope-Wah.ron",
+    ), (
+        name: "Clavinet D6 Warm Amp",
+        instrument: "cl1",
+        file: "Clavinet D6 Warm Amp.ron",
+    ), (
+        name: "Clavinet D6 Comp",
+        instrument: "cl1",
+        file: "Clavinet D6 Comp.ron",
+    ), (
+        name: "Clavinet D6 Overdriven",
+        instrument: "cl1",
+        file: "Clavinet D6 Overdriven.ron",
+    ), (
+        name: "Clavinet D6 Growl",
+        instrument: "cl1",
+        file: "Clavinet D6 Growl.ron",
+    ), (
+        name: "Clavinet D6 Roomy",
+        instrument: "cl1",
+        file: "Clavinet D6 Roomy.ron",
+    ), (
+        name: "Clavinet D6 Binaural",
+        instrument: "cl1",
+        file: "Clavinet D6 Binaural.ron",
+    ), (
+        name: "Clavinet D6 BD",
+        instrument: "cl1",
+        file: "Clavinet D6 BD.ron",
+    ), (
+        name: "Pianet N Basic",
+        instrument: "pianetn",
+        file: "Pianet N Basic.ron",
+    ), (
+        name: "Pianet N 80s Band",
+        instrument: "pianetn",
+        file: "Pianet N 80s Band.ron",
+    ), (
+        name: "Pianet N Jazz Trio",
+        instrument: "pianetn",
+        file: "Pianet N Jazz Trio.ron",
+    ), (
+        name: "Pianet N Comp",
+        instrument: "pianetn",
+        file: "Pianet N Comp.ron",
+    ), (
+        name: "Pianet N Roomy",
+        instrument: "pianetn",
+        file: "Pianet N Roomy.ron",
+    ), (
+        name: "Pianet N Binaural",
+        instrument: "pianetn",
+        file: "Pianet N Binaural.ron",
+    ), (
+        name: "Pianet N Funky",
+        instrument: "pianetn",
+        file: "Pianet N Funky.ron",
+    ), (
+        name: "Pianet N Little Fuzzy",
+        instrument: "pianetn",
+        file: "Pianet N Little Fuzzy.ron",
+    ), (
+        name: "Pianet N Metalizer",
+        instrument: "pianetn",
+        file: "Pianet N Metalizer.ron",
+    ), (
+        name: "Pianet N Orion Echo",
+        instrument: "pianetn",
+        file: "Pianet N Orion Echo.ron",
+    ), (
+        name: "Pianet N Psychedelics",
+        instrument: "pianetn",
+        file: "Pianet N Psychedelics.ron",
+    ), (
+        name: "Pianet N Studio",
+        instrument: "pianetn",
+        file: "Pianet N Studio.ron",
+    ), (
+        name: "Pianet N The 60s Beat",
+        instrument: "pianetn",
+        file: "Pianet N The 60s Beat.ron",
+    ), (
+        name: "Pianet N Wired",
+        instrument: "pianetn",
+        file: "Pianet N Wired.ron",
+    ), (
+        name: "Pianet N Mono",
+        instrument: "pianetn",
+        file: "Pianet N Mono.ron",
+    ), (
+        name: "Pianet T Basic",
+        instrument: "pianett",
+        file: "Pianet T Basic.ron",
+    ), (
+        name: "Pianet T Mono",
+        instrument: "pianett",
+        file: "Pianet T Mono.ron",
+    ), (
+        name: "Pianet T Bamboo",
+        instrument: "pianett",
+        file: "Pianet T Bamboo.ron",
+    ), (
+        name: "Pianet T Bright",
+        instrument: "pianett",
+        file: "Pianet T Bright.ron",
+    ), (
+        name: "Pianet T Concrete",
+        instrument: "pianett",
+        file: "Pianet T Concrete.ron",
+    ), (
+        name: "Pianet T Cosmic",
+        instrument: "pianett",
+        file: "Pianet T Cosmic.ron",
+    ), (
+        name: "Pianet T Jazzy",
+        instrument: "pianett",
+        file: "Pianet T Jazzy.ron",
+    ), (
+        name: "Pianet T Regular",
+        instrument: "pianett",
+        file: "Pianet T Regular.ron",
+    ), (
+        name: "Pianet T Roomy",
+        instrument: "pianett",
+        file: "Pianet T Roomy.ron",
+    ), (
+        name: "Pianet T Binaural",
+        instrument: "pianett",
+        file: "Pianet T Binaural.ron",
+    ), (
+        name: "Pianet T Roomy 2",
+        instrument: "pianett",
+        file: "Pianet T Roomy 2.ron",
+    ), (
+        name: "Pianet T Soft Pan Tremolo",
+        instrument: "pianett",
+        file: "Pianet T Soft Pan Tremolo.ron",
+    ), (
+        name: "Pianet T Wooden",
+        instrument: "pianett",
+        file: "Pianet T Wooden.ron",
+    ), (
+        name: "Electra Basic",
+        instrument: "electra",
+        file: "Electra Basic.ron",
+    ), (
+        name: "Electra Mono",
+        instrument: "electra",
+        file: "Electra Mono.ron",
+    ), (
+        name: "Electra Calma Pacifica",
+        instrument: "electra",
+        file: "Electra Calma Pacifica.ron",
+    ), (
+        name: "Electra Danseuse",
+        instrument: "electra",
+        file: "Electra Danseuse.ron",
+    ), (
+        name: "Electra Dyna 1",
+        instrument: "electra",
+        file: "Electra Dyna 1.ron",
+    ), (
+        name: "Electra Dyna 2",
+        instrument: "electra",
+        file: "Electra Dyna 2.ron",
+    ), (
+        name: "Electra Fatty",
+        instrument: "electra",
+        file: "Electra Fatty.ron",
+    ), (
+        name: "Electra Overdrive Lead",
+        instrument: "electra",
+        file: "Electra Overdrive Lead.ron",
+    ), (
+        name: "Electra Overdrive Lead 2",
+        instrument: "electra",
+        file: "Electra Overdrive Lead 2.ron",
+    ), (
+        name: "Electra Roomy",
+        instrument: "electra",
+        file: "Electra Roomy.ron",
+    ), (
+        name: "Electra Binaural",
+        instrument: "electra",
+        file: "Electra Binaural.ron",
+    ), (
+        name: "Electra RubberChorus",
+        instrument: "electra",
+        file: "Electra RubberChorus.ron",
+    ), (
+        name: "Electra Soft Rock",
+        instrument: "electra",
+        file: "Electra Soft Rock.ron",
+    ), (
+        name: "Electra Spacy",
+        instrument: "electra",
+        file: "Electra Spacy.ron",
+    ), (
+        name: "Electra Stacc",
+        instrument: "electra",
+        file: "Electra Stacc.ron",
+    ), (
+        name: "Electra Strong",
+        instrument: "electra",
+        file: "Electra Strong.ron",
+    ), (
+        name: "NY Steinway D Classical",
+        instrument: "steinwayny",
+        file: "NY Steinway D Classical.ron",
+    ), (
+        name: "NY Steinway D Jazz",
+        instrument: "steinwayny",
+        file: "NY Steinway D Jazz.ron",
+    ), (
+        name: "NY Steinway Model D",
+        instrument: "steinwayny",
+        file: "NY Steinway Model D.ron",
+    ), (
+        name: "NY Steinway D Binaural",
+        instrument: "steinwayny",
+        file: "NY Steinway D Binaural.ron",
+    ), (
+        name: "NY Steinway D Sombre",
+        instrument: "steinwayny",
+        file: "NY Steinway D Sombre.ron",
+    ), (
+        name: "NY Steinway D Classical Recording",
+        instrument: "steinwayny",
+        file: "NY Steinway D Classical Recording.ron",
+    ), (
+        name: "NY Steinway D Jazz Recording",
+        instrument: "steinwayny",
+        file: "NY Steinway D Jazz Recording.ron",
+    ), (
+        name: "NY Steinway D Chamber Recording",
+        instrument: "steinwayny",
+        file: "NY Steinway D Chamber Recording.ron",
+    ), (
+        name: "NY Steinway D Mix",
+        instrument: "steinwayny",
+        file: "NY Steinway D Mix.ron",
+    ), (
+        name: "NY Steinway D Mono",
+        instrument: "steinwayny",
+        file: "NY Steinway D Mono.ron",
+    ), (
+        name: "NY Steinway D New Age",
+        instrument: "steinwayny",
+        file: "NY Steinway D New Age.ron",
+    ), (
+        name: "NY Steinway D Player",
+        instrument: "steinwayny",
+        file: "NY Steinway D Player.ron",
+    ), (
+        name: "NY Steinway D Under Lid",
+        instrument: "steinwayny",
+        file: "NY Steinway D Under Lid.ron",
+    ), (
+        name: "NY Steinway D Prelude",
+        instrument: "steinwayny",
+        file: "NY Steinway D Prelude.ron",
+    ), (
+        name: "NY Steinway D Felt I",
+        instrument: "steinwayny",
+        file: "NY Steinway D Felt I.ron",
+    ), (
+        name: "NY Steinway D Felt II",
+        instrument: "steinwayny",
+        file: "NY Steinway D Felt II.ron",
+    ), (
+        name: "NY Steinway D Bass & Piano split",
+        instrument: "steinwayny",
+        file: "NY Steinway D Bass & Piano split.ron",
+    ), (
+        name: "NY Steinway D Gentle",
+        instrument: "steinwayny",
+        file: "NY Steinway D Gentle.ron",
+    ), (
+        name: "NY Steinway D Warm",
+        instrument: "steinwayny",
+        file: "NY Steinway D Warm.ron",
+    ), (
+        name: "NY Steinway D Cinematic",
+        instrument: "steinwayny",
+        file: "NY Steinway D Cinematic.ron",
+    ), (
+        name: "NY Steinway D Prepared",
+        instrument: "steinwayny",
+        file: "NY Steinway D Prepared.ron",
+    ), (
+        name: "NY Steinway D Honky Tonk",
+        instrument: "steinwayny",
+        file: "NY Steinway D Honky Tonk.ron",
+    ), (
+        name: "NY Steinway D Worn Out",
+        instrument: "steinwayny",
+        file: "NY Steinway D Worn Out.ron",
+    ), (
+        name: "NY Steinway D Ruined",
+        instrument: "steinwayny",
+        file: "NY Steinway D Ruined.ron",
+    ), (
+        name: "NY Steinway D Hybrid",
+        instrument: "steinwayny",
+        file: "NY Steinway D Hybrid.ron",
+    ), (
+        name: "NY Steinway D Bowed",
+        instrument: "steinwayny",
+        file: "NY Steinway D Bowed.ron",
+    ), (
+        name: "HB Steinway D Classical",
+        instrument: "d4",
+        file: "HB Steinway D Classical.ron",
+    ), (
+        name: "HB Steinway D Jazz",
+        instrument: "d4",
+        file: "HB Steinway D Jazz.ron",
+    ), (
+        name: "HB Steinway D Mix",
+        instrument: "d4",
+        file: "HB Steinway D Mix.ron",
+    ), (
+        name: "HB Steinway D Sombre",
+        instrument: "d4",
+        file: "HB Steinway D Sombre.ron",
+    ), (
+        name: "HB Steinway D New Age",
+        instrument: "d4",
+        file: "HB Steinway D New Age.ron",
+    ), (
+        name: "HB Steinway D Prelude",
+        instrument: "d4",
+        file: "HB Steinway D Prelude.ron",
+    ), (
+        name: "HB Steinway D Felt I",
+        instrument: "d4",
+        file: "HB Steinway D Felt I.ron",
+    ), (
+        name: "HB Steinway D Felt II",
+        instrument: "d4",
+        file: "HB Steinway D Felt II.ron",
+    ), (
+        name: "HB Steinway Model D",
+        instrument: "d4",
+        file: "HB Steinway Model D.ron",
+    ), (
+        name: "HB Steinway D Binaural",
+        instrument: "d4",
+        file: "HB Steinway D Binaural.ron",
+    ), (
+        name: "HB Steinway D Classical Recording",
+        instrument: "d4",
+        file: "HB Steinway D Classical Recording.ron",
+    ), (
+        name: "HB Steinway D Jazz Recording",
+        instrument: "d4",
+        file: "HB Steinway D Jazz Recording.ron",
+    ), (
+        name: "HB Steinway D Mono",
+        instrument: "d4",
+        file: "HB Steinway D Mono.ron",
+    ), (
+        name: "HB Steinway D Bass & Piano split",
+        instrument: "d4",
+        file: "HB Steinway D Bass & Piano split.ron",
+    ), (
+        name: "HB Steinway D Intimate",
+        instrument: "d4",
+        file: "HB Steinway D Intimate.ron",
+    ), (
+        name: "HB Steinway D Warm",
+        instrument: "d4",
+        file: "HB Steinway D Warm.ron",
+    ), (
+        name: "HB Steinway D Cinematic",
+        instrument: "d4",
+        file: "HB Steinway D Cinematic.ron",
+    ), (
+        name: "HB Steinway D Player",
+        instrument: "d4",
+        file: "HB Steinway D Player.ron",
+    ), (
+        name: "HB Steinway D Under Lid",
+        instrument: "d4",
+        file: "HB Steinway D Under Lid.ron",
+    ), (
+        name: "HB Steinway D Bright",
+        instrument: "d4",
+        file: "HB Steinway D Bright.ron",
+    ), (
+        name: "HB Steinway D Prepared",
+        instrument: "d4",
+        file: "HB Steinway D Prepared.ron",
+    ), (
+        name: "HB Steinway D Honky Tonk",
+        instrument: "d4",
+        file: "HB Steinway D Honky Tonk.ron",
+    ), (
+        name: "HB Steinway D Worn Out",
+        instrument: "d4",
+        file: "HB Steinway D Worn Out.ron",
+    ), (
+        name: "HB Steinway D Hybrid",
+        instrument: "d4",
+        file: "HB Steinway D Hybrid.ron",
+    ), (
+        name: "MKII Spark",
+        instrument: "mkii",
+        file: "MKII Spark.ron",
+    ), (
+        name: "MKII Room Close Mic",
+        instrument: "mkii",
+        file: "MKII Room Close Mic.ron",
+    ), (
+        name: "MKII Room Distant Mic",
+        instrument: "mkii",
+        file: "MKII Room Distant Mic.ron",
+    ), (
+        name: "MKII Jazzy",
+        instrument: "mkii",
+        file: "MKII Jazzy.ron",
+    ), (
+        name: "MKII Soft",
+        instrument: "mkii",
+        file: "MKII Soft.ron",
+    ), (
+        name: "MKII Bark",
+        instrument: "mkii",
+        file: "MKII Bark.ron",
+    ), (
+        name: "MKII Super Bark",
+        instrument: "mkii",
+        file: "MKII Super Bark.ron",
+    ), (
+        name: "MKII Basic Stereo",
+        instrument: "mkii",
+        file: "MKII Basic Stereo.ron",
+    ), (
+        name: "MKII Basic Mono",
+        instrument: "mkii",
+        file: "MKII Basic Mono.ron",
+    ), (
+        name: "MKII Binaural",
+        instrument: "mkii",
+        file: "MKII Binaural.ron",
+    ), (
+        name: "MKII Piano Bass Gritty",
+        instrument: "mkii",
+        file: "MKII Piano Bass Gritty.ron",
+    ), (
+        name: "MKII Piano Bass Snappy",
+        instrument: "mkii",
+        file: "MKII Piano Bass Snappy.ron",
+    ), (
+        name: "MKII Bass & Piano split",
+        instrument: "mkii",
+        file: "MKII Bass & Piano split.ron",
+    ), (
+        name: "MKII Dirty Bass",
+        instrument: "mkii",
+        file: "MKII Dirty Bass.ron",
+    ), (
+        name: "MKII 60s Beat",
+        instrument: "mkii",
+        file: "MKII 60s Beat.ron",
+    ), (
+        name: "MKII 70s Fusion",
+        instrument: "mkii",
+        file: "MKII 70s Fusion.ron",
+    ), (
+        name: "MKII Dogs EP",
+        instrument: "mkii",
+        file: "MKII Dogs EP.ron",
+    ), (
+        name: "MKII DynaComp EP",
+        instrument: "mkii",
+        file: "MKII DynaComp EP.ron",
+    ), (
+        name: "MKII EAP Piano",
+        instrument: "mkii",
+        file: "MKII EAP Piano.ron",
+    ), (
+        name: "MKII FM alike",
+        instrument: "mkii",
+        file: "MKII FM alike.ron",
+    ), (
+        name: "MKII Flower Power",
+        instrument: "mkii",
+        file: "MKII Flower Power.ron",
+    ), (
+        name: "MKII Jazzrocker",
+        instrument: "mkii",
+        file: "MKII Jazzrocker.ron",
+    ), (
+        name: "MKII New Age Dreams",
+        instrument: "mkii",
+        file: "MKII New Age Dreams.ron",
+    ), (
+        name: "MKII Paddy",
+        instrument: "mkii",
+        file: "MKII Paddy.ron",
+    ), (
+        name: "MKII Pinhead EP",
+        instrument: "mkii",
+        file: "MKII Pinhead EP.ron",
+    ), (
+        name: "MKII RMI Clone",
+        instrument: "mkii",
+        file: "MKII RMI Clone.ron",
+    ), (
+        name: "MKII Rocks",
+        instrument: "mkii",
+        file: "MKII Rocks.ron",
+    ), (
+        name: "MKII Smooth",
+        instrument: "mkii",
+        file: "MKII Smooth.ron",
+    ), (
+        name: "MKII Songwriter",
+        instrument: "mkii",
+        file: "MKII Songwriter.ron",
+    ), (
+        name: "MKII Split Manual",
+        instrument: "mkii",
+        file: "MKII Split Manual.ron",
+    ), (
+        name: "MKII Stage EP",
+        instrument: "mkii",
+        file: "MKII Stage EP.ron",
+    ), (
+        name: "MKII Sweet n Dyna",
+        instrument: "mkii",
+        file: "MKII Sweet n Dyna.ron",
+    ), (
+        name: "MKII Tremolo EP",
+        instrument: "mkii",
+        file: "MKII Tremolo EP.ron",
+    ), (
+        name: "MKII Vibrant",
+        instrument: "mkii",
+        file: "MKII Vibrant.ron",
+    ), (
+        name: "MKII Wurhds",
+        instrument: "mkii",
+        file: "MKII Wurhds.ron",
+    ), (
+        name: "MKII Broken",
+        instrument: "mkii",
+        file: "MKII Broken.ron",
+    ), (
+        name: "MKII Bowed",
+        instrument: "mkii",
+        file: "MKII Bowed.ron",
+    ), (
+        name: "MKI Tremo",
+        instrument: "r2",
+        file: "MKI Tremo.ron",
+    ), (
+        name: "MKI Basic",
+        instrument: "r2",
+        file: "MKI Basic.ron",
+    ), (
+        name: "MKI Basic Mono",
+        instrument: "r2",
+        file: "MKI Basic Mono.ron",
+    ), (
+        name: "MKI Binaural",
+        instrument: "r2",
+        file: "MKI Binaural.ron",
+    ), (
+        name: "MKI Bark",
+        instrument: "r2",
+        file: "MKI Bark.ron",
+    ), (
+        name: "MKI Soft",
+        instrument: "r2",
+        file: "MKI Soft.ron",
+    ), (
+        name: "MKI Bright",
+        instrument: "r2",
+        file: "MKI Bright.ron",
+    ), (
+        name: "MKI Low Dyn",
+        instrument: "r2",
+        file: "MKI Low Dyn.ron",
+    ), (
+        name: "MKI Wet EP",
+        instrument: "r2",
+        file: "MKI Wet EP.ron",
+    ), (
+        name: "MKI Cinematic",
+        instrument: "r2",
+        file: "MKI Cinematic.ron",
+    ), (
+        name: "MKI Gentle Chorus 1",
+        instrument: "r2",
+        file: "MKI Gentle Chorus 1.ron",
+    ), (
+        name: "MKI Gentle Chorus 2",
+        instrument: "r2",
+        file: "MKI Gentle Chorus 2.ron",
+    ), (
+        name: "MKI Soft Chorus",
+        instrument: "r2",
+        file: "MKI Soft Chorus.ron",
+    ), (
+        name: "MKI Punchy Chorus",
+        instrument: "r2",
+        file: "MKI Punchy Chorus.ron",
+    ), (
+        name: "MKI Groovy Chorus",
+        instrument: "r2",
+        file: "MKI Groovy Chorus.ron",
+    ), (
+        name: "MKI Sweet Flanger",
+        instrument: "r2",
+        file: "MKI Sweet Flanger.ron",
+    ), (
+        name: "MKI Leslie",
+        instrument: "r2",
+        file: "MKI Leslie.ron",
+    ), (
+        name: "MKI Comp 1",
+        instrument: "r2",
+        file: "MKI Comp 1.ron",
+    ), (
+        name: "MKI Comp 2",
+        instrument: "r2",
+        file: "MKI Comp 2.ron",
+    ), (
+        name: "MKI Gritty 1",
+        instrument: "r2",
+        file: "MKI Gritty 1.ron",
+    ), (
+        name: "MKI Gritty 2",
+        instrument: "r2",
+        file: "MKI Gritty 2.ron",
+    ), (
+        name: "MKI Amped",
+        instrument: "r2",
+        file: "MKI Amped.ron",
+    ), (
+        name: "MKI Overdriven",
+        instrument: "r2",
+        file: "MKI Overdriven.ron",
+    ), (
+        name: "MKI Octave",
+        instrument: "r2",
+        file: "MKI Octave.ron",
+    ), (
+        name: "MKI Roomy",
+        instrument: "r2",
+        file: "MKI Roomy.ron",
+    ), (
+        name: "MKI Bamboo",
+        instrument: "r2",
+        file: "MKI Bamboo.ron",
+    ), (
+        name: "MKI Rain Stick",
+        instrument: "r2",
+        file: "MKI Rain Stick.ron",
+    ), (
+        name: "MKI Thick Pad",
+        instrument: "r2",
+        file: "MKI Thick Pad.ron",
+    ), (
+        name: "MKI Warm Lead 1",
+        instrument: "r2",
+        file: "MKI Warm Lead 1.ron",
+    ), (
+        name: "MKI Warm Lead 2",
+        instrument: "r2",
+        file: "MKI Warm Lead 2.ron",
+    ), (
+        name: "MKI Wailing Overdrive",
+        instrument: "r2",
+        file: "MKI Wailing Overdrive.ron",
+    ), (
+        name: "MKI Blooming Grit",
+        instrument: "r2",
+        file: "MKI Blooming Grit.ron",
+    ), (
+        name: "MKI Organish 1",
+        instrument: "r2",
+        file: "MKI Organish 1.ron",
+    ), (
+        name: "MKI Organish 2",
+        instrument: "r2",
+        file: "MKI Organish 2.ron",
+    ), (
+        name: "W2 Basic Mono",
+        instrument: "w1",
+        file: "W2 Basic Mono.ron",
+    ), (
+        name: "W2 Basic Stereo",
+        instrument: "w1",
+        file: "W2 Basic Stereo.ron",
+    ), (
+        name: "W2 Binaural",
+        instrument: "w1",
+        file: "W2 Binaural.ron",
+    ), (
+        name: "W2 Bright",
+        instrument: "w1",
+        file: "W2 Bright.ron",
+    ), (
+        name: "W2 Soft",
+        instrument: "w1",
+        file: "W2 Soft.ron",
+    ), (
+        name: "W2 Roomy",
+        instrument: "w1",
+        file: "W2 Roomy.ron",
+    ), (
+        name: "W2 Logical",
+        instrument: "w1",
+        file: "W2 Logical.ron",
+    ), (
+        name: "W2 You\'re my best friend",
+        instrument: "w1",
+        file: "W2 You\'re my best friend.ron",
+    ), (
+        name: "W2 Where it\'s at",
+        instrument: "w1",
+        file: "W2 Where it\'s at.ron",
+    ), (
+        name: "W2 Warm",
+        instrument: "w1",
+        file: "W2 Warm.ron",
+    ), (
+        name: "W2 Flange",
+        instrument: "w1",
+        file: "W2 Flange.ron",
+    ), (
+        name: "W2 Wah",
+        instrument: "w1",
+        file: "W2 Wah.ron",
+    ), (
+        name: "W2 Tremo",
+        instrument: "w1",
+        file: "W2 Tremo.ron",
+    ), (
+        name: "W2 Comp",
+        instrument: "w1",
+        file: "W2 Comp.ron",
+    ), (
+        name: "W2 Overdriven",
+        instrument: "w1",
+        file: "W2 Overdriven.ron",
+    ), (
+        name: "W2 Octave",
+        instrument: "w1",
+        file: "W2 Octave.ron",
+    ), (
+        name: "W2 60s Pop Soft",
+        instrument: "w1",
+        file: "W2 60s Pop Soft.ron",
+    ), (
+        name: "W2 AmericanPop Soft",
+        instrument: "w1",
+        file: "W2 AmericanPop Soft.ron",
+    ), (
+        name: "W2 AmericanRock Backing",
+        instrument: "w1",
+        file: "W2 AmericanRock Backing.ron",
+    ), (
+        name: "W2 AmericanRock Trem",
+        instrument: "w1",
+        file: "W2 AmericanRock Trem.ron",
+    ), (
+        name: "W2 BritPop Power",
+        instrument: "w1",
+        file: "W2 BritPop Power.ron",
+    ), (
+        name: "W2 BritRock Decay Trem",
+        instrument: "w1",
+        file: "W2 BritRock Decay Trem.ron",
+    ), (
+        name: "W2 BritRock Dyna",
+        instrument: "w1",
+        file: "W2 BritRock Dyna.ron",
+    ), (
+        name: "W2 BritRock Power",
+        instrument: "w1",
+        file: "W2 BritRock Power.ron",
+    ), (
+        name: "W2 BritRock Room",
+        instrument: "w1",
+        file: "W2 BritRock Room.ron",
+    ), (
+        name: "W2 BritRock Stage Twin",
+        instrument: "w1",
+        file: "W2 BritRock Stage Twin.ron",
+    ), (
+        name: "W2 ClassicRock 60s Crunch",
+        instrument: "w1",
+        file: "W2 ClassicRock 60s Crunch.ron",
+    ), (
+        name: "W2 JazzRock General",
+        instrument: "w1",
+        file: "W2 JazzRock General.ron",
+    ), (
+        name: "W2 JazzRock Mechanical",
+        instrument: "w1",
+        file: "W2 JazzRock Mechanical.ron",
+    ), (
+        name: "W2 JazzRock Warm",
+        instrument: "w1",
+        file: "W2 JazzRock Warm.ron",
+    ), (
+        name: "W2 Pop EP",
+        instrument: "w1",
+        file: "W2 Pop EP.ron",
+    ), (
+        name: "W2 ReedTines",
+        instrument: "w1",
+        file: "W2 ReedTines.ron",
+    ), (
+        name: "W2 Rock wet",
+        instrument: "w1",
+        file: "W2 Rock wet.ron",
+    ), (
+        name: "W2 RockPop Wet",
+        instrument: "w1",
+        file: "W2 RockPop Wet.ron",
+    ), (
+        name: "W2 Roomy Knocker",
+        instrument: "w1",
+        file: "W2 Roomy Knocker.ron",
+    ), (
+        name: "W2 Songwriter",
+        instrument: "w1",
+        file: "W2 Songwriter.ron",
+    ), (
+        name: "W2 Bowed",
+        instrument: "w1",
+        file: "W2 Bowed.ron",
+    ), (
+        name: "W1 Basic Mono",
+        instrument: "w1-w1",
+        file: "W1 Basic Mono.ron",
+    ), (
+        name: "W1 Basic Stereo",
+        instrument: "w1-w1",
+        file: "W1 Basic Stereo.ron",
+    ), (
+        name: "W1 Binaural",
+        instrument: "w1-w1",
+        file: "W1 Binaural.ron",
+    ), (
+        name: "W1 Bright",
+        instrument: "w1-w1",
+        file: "W1 Bright.ron",
+    ), (
+        name: "W1 Soft",
+        instrument: "w1-w1",
+        file: "W1 Soft.ron",
+    ), (
+        name: "W1 Roomy",
+        instrument: "w1-w1",
+        file: "W1 Roomy.ron",
+    ), (
+        name: "W1 Logical",
+        instrument: "w1-w1",
+        file: "W1 Logical.ron",
+    ), (
+        name: "W1 You\'re my best friend",
+        instrument: "w1-w1",
+        file: "W1 You\'re my best friend.ron",
+    ), (
+        name: "W1 Where it\'s at",
+        instrument: "w1-w1",
+        file: "W1 Where it\'s at.ron",
+    ), (
+        name: "W1 Warm",
+        instrument: "w1-w1",
+        file: "W1 Warm.ron",
+    ), (
+        name: "W1 Flange",
+        instrument: "w1-w1",
+        file: "W1 Flange.ron",
+    ), (
+        name: "W1 Wah",
+        instrument: "w1-w1",
+        file: "W1 Wah.ron",
+    ), (
+        name: "W1 Tremo",
+        instrument: "w1-w1",
+        file: "W1 Tremo.ron",
+    ), (
+        name: "W1 Comp",
+        instrument: "w1-w1",
+        file: "W1 Comp.ron",
+    ), (
+        name: "W1 Overdriven",
+        instrument: "w1-w1",
+        file: "W1 Overdriven.ron",
+    ), (
+        name: "W1 Octave",
+        instrument: "w1-w1",
+        file: "W1 Octave.ron",
+    ), (
+        name: "Grotrian Warm",
+        instrument: "grotrian",
+        file: "Grotrian Warm.ron",
+    ), (
+        name: "Grotrian Prelude",
+        instrument: "grotrian",
+        file: "Grotrian Prelude.ron",
+    ), (
+        name: "Grotrian Sombre",
+        instrument: "grotrian",
+        file: "Grotrian Sombre.ron",
+    ), (
+        name: "Grotrian Felt I",
+        instrument: "grotrian",
+        file: "Grotrian Felt I.ron",
+    ), (
+        name: "Grotrian Felt II",
+        instrument: "grotrian",
+        file: "Grotrian Felt II.ron",
+    ), (
+        name: "Grotrian Concert Royal",
+        instrument: "grotrian",
+        file: "Grotrian Concert Royal.ron",
+    ), (
+        name: "Grotrian Binaural",
+        instrument: "grotrian",
+        file: "Grotrian Binaural.ron",
+    ), (
+        name: "Grotrian Recording 1",
+        instrument: "grotrian",
+        file: "Grotrian Recording 1.ron",
+    ), (
+        name: "Grotrian Recording 2",
+        instrument: "grotrian",
+        file: "Grotrian Recording 2.ron",
+    ), (
+        name: "Grotrian Recording 3",
+        instrument: "grotrian",
+        file: "Grotrian Recording 3.ron",
+    ), (
+        name: "Grotrian Mono",
+        instrument: "grotrian",
+        file: "Grotrian Mono.ron",
+    ), (
+        name: "Grotrian Intimate",
+        instrument: "grotrian",
+        file: "Grotrian Intimate.ron",
+    ), (
+        name: "Grotrian Cabaret",
+        instrument: "grotrian",
+        file: "Grotrian Cabaret.ron",
+    ), (
+        name: "Grotrian Player",
+        instrument: "grotrian",
+        file: "Grotrian Player.ron",
+    ), (
+        name: "Grotrian Player Wide",
+        instrument: "grotrian",
+        file: "Grotrian Player Wide.ron",
+    ), (
+        name: "Grotrian Under Lid",
+        instrument: "grotrian",
+        file: "Grotrian Under Lid.ron",
+    ), (
+        name: "Classical Guitar Warm",
+        instrument: "alhambra",
+        file: "Classical Guitar Warm.ron",
+    ), (
+        name: "Classical Guitar Arpeggio",
+        instrument: "alhambra",
+        file: "Classical Guitar Arpeggio.ron",
+    ), (
+        name: "Classical Guitar a la piano",
+        instrument: "alhambra",
+        file: "Classical Guitar a la piano.ron",
+    ), (
+        name: "Classical Guitar Prelude",
+        instrument: "alhambra",
+        file: "Classical Guitar Prelude.ron",
+    ), (
+        name: "Classical Guitar",
+        instrument: "alhambra",
+        file: "Classical Guitar.ron",
+    ), (
+        name: "Classical Guitar Binaural",
+        instrument: "alhambra",
+        file: "Classical Guitar Binaural.ron",
+    ), (
+        name: "Classical Guitar Gentle",
+        instrument: "alhambra",
+        file: "Classical Guitar Gentle.ron",
+    ), (
+        name: "Classical Guitar Triple",
+        instrument: "alhambra",
+        file: "Classical Guitar Triple.ron",
+    ), (
+        name: "Classical Guitar 12 Strings",
+        instrument: "alhambra",
+        file: "Classical Guitar 12 Strings.ron",
+    ), (
+        name: "Classical Guitar Bouzoukish Dream",
+        instrument: "alhambra",
+        file: "Classical Guitar Bouzoukish Dream.ron",
+    ), (
+        name: "Classical Guitar Electrified",
+        instrument: "alhambra",
+        file: "Classical Guitar Electrified.ron",
+    ), (
+        name: "Classical Guitar Electric Jazz",
+        instrument: "alhambra",
+        file: "Classical Guitar Electric Jazz.ron",
+    ), (
+        name: "Classical Guitar Purists",
+        instrument: "alhambra",
+        file: "Classical Guitar Purists.ron",
+    ), (
+        name: "Classical Guitar Dirty",
+        instrument: "alhambra",
+        file: "Classical Guitar Dirty.ron",
+    ), (
+        name: "Classical Guitar Cosmic Bow",
+        instrument: "alhambra",
+        file: "Classical Guitar Cosmic Bow.ron",
+    ), (
+        name: "Classical Guitar Stacatissimo",
+        instrument: "alhambra",
+        file: "Classical Guitar Stacatissimo.ron",
+    ), (
+        name: "Classical Guitar Melodic Vibrato",
+        instrument: "alhambra",
+        file: "Classical Guitar Melodic Vibrato.ron",
+    ), (
+        name: "Classical Guitar Tapping",
+        instrument: "alhambra",
+        file: "Classical Guitar Tapping.ron",
+    ), (
+        name: "Classical Guitar Microtuned",
+        instrument: "alhambra",
+        file: "Classical Guitar Microtuned.ron",
+    ), (
+        name: "Concert Harp Daily",
+        instrument: "harp",
+        file: "Concert Harp Daily.ron",
+    ), (
+        name: "Concert Harp Binaural",
+        instrument: "harp",
+        file: "Concert Harp Binaural.ron",
+    ), (
+        name: "Concert Harp Recording",
+        instrument: "harp",
+        file: "Concert Harp Recording.ron",
+    ), (
+        name: "Concert Harp Lyrical",
+        instrument: "harp",
+        file: "Concert Harp Lyrical.ron",
+    ), (
+        name: "Concert Harp Diatonic",
+        instrument: "harp",
+        file: "Concert Harp Diatonic.ron",
+    ), (
+        name: "Concert Harp Player",
+        instrument: "harp",
+        file: "Concert Harp Player.ron",
+    ), (
+        name: "Concert Harp Brighter",
+        instrument: "harp",
+        file: "Concert Harp Brighter.ron",
+    ), (
+        name: "Concert Harp a la piano",
+        instrument: "harp",
+        file: "Concert Harp a la piano.ron",
+    ), (
+        name: "Concert Harp Dreamy",
+        instrument: "harp",
+        file: "Concert Harp Dreamy.ron",
+    ), (
+        name: "Concert Harp Bowed",
+        instrument: "harp",
+        file: "Concert Harp Bowed.ron",
+    ), (
+        name: "Celtic Harp Daily",
+        instrument: "celticharp",
+        file: "Celtic Harp Daily.ron",
+    ), (
+        name: "Celtic Harp Binaural",
+        instrument: "celticharp",
+        file: "Celtic Harp Binaural.ron",
+    ), (
+        name: "Celtic Harp Delicate",
+        instrument: "celticharp",
+        file: "Celtic Harp Delicate.ron",
+    ), (
+        name: "Celtic Harp Recording",
+        instrument: "celticharp",
+        file: "Celtic Harp Recording.ron",
+    ), (
+        name: "Celtic Harp Sweet",
+        instrument: "celticharp",
+        file: "Celtic Harp Sweet.ron",
+    ), (
+        name: "Celtic Harp Bright",
+        instrument: "celticharp",
+        file: "Celtic Harp Bright.ron",
+    ), (
+        name: "Celtic Harp Diatonic",
+        instrument: "celticharp",
+        file: "Celtic Harp Diatonic.ron",
+    ), (
+        name: "Celtic Harp Player",
+        instrument: "celticharp",
+        file: "Celtic Harp Player.ron",
+    ), (
+        name: "Celtic Harp a la piano",
+        instrument: "celticharp",
+        file: "Celtic Harp a la piano.ron",
+    ), (
+        name: "Celtic Harp Dreamy",
+        instrument: "celticharp",
+        file: "Celtic Harp Dreamy.ron",
+    ), (
+        name: "Triple Harp",
+        instrument: "tripleharp",
+        file: "Triple Harp.ron",
+    ), (
+        name: "Triple Harp Daily",
+        instrument: "tripleharp",
+        file: "Triple Harp Daily.ron",
+    ), (
+        name: "Triple Harp Binaural",
+        instrument: "tripleharp",
+        file: "Triple Harp Binaural.ron",
+    ), (
+        name: "Triple Harp Recording",
+        instrument: "tripleharp",
+        file: "Triple Harp Recording.ron",
+    ), (
+        name: "Triple Harp a la piano",
+        instrument: "tripleharp",
+        file: "Triple Harp a la piano.ron",
+    ), (
+        name: "Triple Harp Spacious",
+        instrument: "tripleharp",
+        file: "Triple Harp Spacious.ron",
+    ), (
+        name: "Triple Harp Chorused",
+        instrument: "tripleharp",
+        file: "Triple Harp Chorused.ron",
+    ), (
+        name: "Triple Harp Steel",
+        instrument: "tripleharp",
+        file: "Triple Harp Steel.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord L8\'",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord L8\'.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord U8\'",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord U8\'.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord 4\'",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord 4\'.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord L8\' + U8\'",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord L8\' + U8\'.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord L8\' + 4\'",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord L8\' + 4\'.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord U8\' + 4\'",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord U8\' + 4\'.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord L8\' + U8\' + 4\'",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord L8\' + U8\' + 4\'.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord Player",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord Player.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord Binaural",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord Binaural.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord Recording",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord Recording.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord Dynamic",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord Dynamic.ron",
+    ), (
+        name: "H. Ruckers II Harpsichord L8\' Bowed",
+        instrument: "ruckers-a",
+        file: "H. Ruckers II Harpsichord L8\' Bowed.ron",
+    ), (
+        name: "K2 Warm",
+        instrument: "k2",
+        file: "K2 Warm.ron",
+    ), (
+        name: "K2 Focus",
+        instrument: "k2",
+        file: "K2 Focus.ron",
+    ), (
+        name: "K2 Improv",
+        instrument: "k2",
+        file: "K2 Improv.ron",
+    ), (
+        name: "K2 a la Flanagan",
+        instrument: "k2",
+        file: "K2 a la Flanagan.ron",
+    ), (
+        name: "K2 Basic",
+        instrument: "k2",
+        file: "K2 Basic.ron",
+    ), (
+        name: "K2 Binaural",
+        instrument: "k2",
+        file: "K2 Binaural.ron",
+    ), (
+        name: "K2 Sweet",
+        instrument: "k2",
+        file: "K2 Sweet.ron",
+    ), (
+        name: "K2 Sombre",
+        instrument: "k2",
+        file: "K2 Sombre.ron",
+    ), (
+        name: "K2 Felt I",
+        instrument: "k2",
+        file: "K2 Felt I.ron",
+    ), (
+        name: "K2 Felt II",
+        instrument: "k2",
+        file: "K2 Felt II.ron",
+    ), (
+        name: "K2 Studio Recording",
+        instrument: "k2",
+        file: "K2 Studio Recording.ron",
+    ), (
+        name: "K2 Concert Recording",
+        instrument: "k2",
+        file: "K2 Concert Recording.ron",
+    ), (
+        name: "K2 Mix Recording",
+        instrument: "k2",
+        file: "K2 Mix Recording.ron",
+    ), (
+        name: "K2 Mono",
+        instrument: "k2",
+        file: "K2 Mono.ron",
+    ), (
+        name: "K2 Prelude",
+        instrument: "k2",
+        file: "K2 Prelude.ron",
+    ), (
+        name: "K2 Dreamy",
+        instrument: "k2",
+        file: "K2 Dreamy.ron",
+    ), (
+        name: "K2 Player Jazz",
+        instrument: "k2",
+        file: "K2 Player Jazz.ron",
+    ), (
+        name: "K2 Player Clean",
+        instrument: "k2",
+        file: "K2 Player Clean.ron",
+    ), (
+        name: "K2 Close Mic fig8",
+        instrument: "k2",
+        file: "K2 Close Mic fig8.ron",
+    ), (
+        name: "K2 Under Lid",
+        instrument: "k2",
+        file: "K2 Under Lid.ron",
+    ), (
+        name: "K2 Bass & Piano split",
+        instrument: "k2",
+        file: "K2 Bass & Piano split.ron",
+    ), (
+        name: "K2 Mono Compatible",
+        instrument: "k2",
+        file: "K2 Mono Compatible.ron",
+    ), (
+        name: "K2 Duophonic",
+        instrument: "k2",
+        file: "K2 Duophonic.ron",
+    ), (
+        name: "J. Salodiensis Virginal Original",
+        instrument: "virginal",
+        file: "J. Salodiensis Virginal Original.ron",
+    ), (
+        name: "J. Salodiensis Virginal Recording",
+        instrument: "virginal",
+        file: "J. Salodiensis Virginal Recording.ron",
+    ), (
+        name: "J. Salodiensis Virginal Equal temp",
+        instrument: "virginal",
+        file: "J. Salodiensis Virginal Equal temp.ron",
+    ), (
+        name: "J. Salodiensis Virginal Binaural",
+        instrument: "virginal",
+        file: "J. Salodiensis Virginal Binaural.ron",
+    ), (
+        name: "J. Salodiensis Virginal Werckmeister III",
+        instrument: "virginal",
+        file: "J. Salodiensis Virginal Werckmeister III.ron",
+    ), (
+        name: "J. Salodiensis Virginal Neidhardt III",
+        instrument: "virginal",
+        file: "J. Salodiensis Virginal Neidhardt III.ron",
+    ), (
+        name: "J. Salodiensis Virginal Mesotonic",
+        instrument: "virginal",
+        file: "J. Salodiensis Virginal Mesotonic.ron",
+    ), (
+        name: "J. Salodiensis Virginal Well temp",
+        instrument: "virginal",
+        file: "J. Salodiensis Virginal Well temp.ron",
+    ), (
+        name: "G. Giusti Harpsichord Original",
+        instrument: "giusti-a",
+        file: "G. Giusti Harpsichord Original.ron",
+    ), (
+        name: "G. Giusti Harpsichord Recording",
+        instrument: "giusti-a",
+        file: "G. Giusti Harpsichord Recording.ron",
+    ), (
+        name: "G. Giusti Harpsichord Equal temp",
+        instrument: "giusti-a",
+        file: "G. Giusti Harpsichord Equal temp.ron",
+    ), (
+        name: "G. Giusti Harpsichord Binaural",
+        instrument: "giusti-a",
+        file: "G. Giusti Harpsichord Binaural.ron",
+    ), (
+        name: "G. Giusti Harpsichord Werckmeister III",
+        instrument: "giusti-a",
+        file: "G. Giusti Harpsichord Werckmeister III.ron",
+    ), (
+        name: "G. Giusti Harpsichord Neidhardt III",
+        instrument: "giusti-a",
+        file: "G. Giusti Harpsichord Neidhardt III.ron",
+    ), (
+        name: "G. Giusti Harpsichord Mesotonic",
+        instrument: "giusti-a",
+        file: "G. Giusti Harpsichord Mesotonic.ron",
+    ), (
+        name: "G. Giusti Harpsichord Well temp",
+        instrument: "giusti-a",
+        file: "G. Giusti Harpsichord Well temp.ron",
+    ), (
+        name: "Ph. Schmidt Square Original",
+        instrument: "pschmidt",
+        file: "Ph. Schmidt Square Original.ron",
+    ), (
+        name: "Ph. Schmidt Square Recording",
+        instrument: "pschmidt",
+        file: "Ph. Schmidt Square Recording.ron",
+    ), (
+        name: "Ph. Schmidt Square Felt",
+        instrument: "pschmidt",
+        file: "Ph. Schmidt Square Felt.ron",
+    ), (
+        name: "Ph. Schmidt Square Equal temp",
+        instrument: "pschmidt",
+        file: "Ph. Schmidt Square Equal temp.ron",
+    ), (
+        name: "Ph. Schmidt Square Binaural",
+        instrument: "pschmidt",
+        file: "Ph. Schmidt Square Binaural.ron",
+    ), (
+        name: "Ph. Schmidt Square Werckmeister III",
+        instrument: "pschmidt",
+        file: "Ph. Schmidt Square Werckmeister III.ron",
+    ), (
+        name: "Ph. Schmidt Square Neidhardt III",
+        instrument: "pschmidt",
+        file: "Ph. Schmidt Square Neidhardt III.ron",
+    ), (
+        name: "Ph. Schmidt Square Mesotonic",
+        instrument: "pschmidt",
+        file: "Ph. Schmidt Square Mesotonic.ron",
+    ), (
+        name: "Ph. Schmidt Square Well temp",
+        instrument: "pschmidt",
+        file: "Ph. Schmidt Square Well temp.ron",
+    ), (
+        name: "J. Weimes Pianoforte Original",
+        instrument: "weimes",
+        file: "J. Weimes Pianoforte Original.ron",
+    ), (
+        name: "J. Weimes Pianoforte Recording",
+        instrument: "weimes",
+        file: "J. Weimes Pianoforte Recording.ron",
+    ), (
+        name: "J. Weimes Pianoforte Felt",
+        instrument: "weimes",
+        file: "J. Weimes Pianoforte Felt.ron",
+    ), (
+        name: "J. Weimes Pianoforte Equal temp",
+        instrument: "weimes",
+        file: "J. Weimes Pianoforte Equal temp.ron",
+    ), (
+        name: "J. Weimes Pianoforte Binaural",
+        instrument: "weimes",
+        file: "J. Weimes Pianoforte Binaural.ron",
+    ), (
+        name: "J. Weimes Pianoforte Werckmeister III",
+        instrument: "weimes",
+        file: "J. Weimes Pianoforte Werckmeister III.ron",
+    ), (
+        name: "J. Weimes Pianoforte Neidhardt III",
+        instrument: "weimes",
+        file: "J. Weimes Pianoforte Neidhardt III.ron",
+    ), (
+        name: "J. Weimes Pianoforte Mesotonic",
+        instrument: "weimes",
+        file: "J. Weimes Pianoforte Mesotonic.ron",
+    ), (
+        name: "J. Weimes Pianoforte Well temp",
+        instrument: "weimes",
+        file: "J. Weimes Pianoforte Well temp.ron",
+    ), (
+        name: "NY Steinway Square Original",
+        instrument: "steinwayq",
+        file: "NY Steinway Square Original.ron",
+    ), (
+        name: "NY Steinway Square Recording",
+        instrument: "steinwayq",
+        file: "NY Steinway Square Recording.ron",
+    ), (
+        name: "NY Steinway Square Felt",
+        instrument: "steinwayq",
+        file: "NY Steinway Square Felt.ron",
+    ), (
+        name: "NY Steinway Square Equal temp",
+        instrument: "steinwayq",
+        file: "NY Steinway Square Equal temp.ron",
+    ), (
+        name: "NY Steinway Square Binaural",
+        instrument: "steinwayq",
+        file: "NY Steinway Square Binaural.ron",
+    ), (
+        name: "NY Steinway Square Werckmeister III",
+        instrument: "steinwayq",
+        file: "NY Steinway Square Werckmeister III.ron",
+    ), (
+        name: "NY Steinway Square Neidhardt III",
+        instrument: "steinwayq",
+        file: "NY Steinway Square Neidhardt III.ron",
+    ), (
+        name: "NY Steinway Square Mesotonic",
+        instrument: "steinwayq",
+        file: "NY Steinway Square Mesotonic.ron",
+    ), (
+        name: "NY Steinway Square Well temp",
+        instrument: "steinwayq",
+        file: "NY Steinway Square Well temp.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Warm",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Warm.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Ryuyo",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Ryuyo.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Binaural",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Binaural.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Classical Recording",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Classical Recording.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Sombre",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Sombre.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Jazz Recording",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Jazz Recording.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Chamber Recording",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Chamber Recording.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Mix",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Mix.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Mono",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Mono.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX New Age",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX New Age.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Player",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Player.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Prelude",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Prelude.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Felt I",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Felt I.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Felt II",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Felt II.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Bass & Piano split",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Bass & Piano split.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Heroic",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Heroic.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX Cosmic",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX Cosmic.ron",
+    ), (
+        name: "Shigeru Kawai SK-EX with Strings Pad",
+        instrument: "kawaisk-ex",
+        file: "Shigeru Kawai SK-EX with Strings Pad.ron",
+    ), (
+        name: "J. Dohnal",
+        instrument: "dohnal",
+        file: "J. Dohnal.ron",
+    ), (
+        name: "J. Dohnal Close Mic",
+        instrument: "dohnal",
+        file: "J. Dohnal Close Mic.ron",
+    ), (
+        name: "J. Dohnal 440",
+        instrument: "dohnal",
+        file: "J. Dohnal 440.ron",
+    ), (
+        name: "J. Dohnal Binaural",
+        instrument: "dohnal",
+        file: "J. Dohnal Binaural.ron",
+    ), (
+        name: "J. Dohnal Recording",
+        instrument: "dohnal",
+        file: "J. Dohnal Recording.ron",
+    ), (
+        name: "J. Dohnal Felt",
+        instrument: "dohnal",
+        file: "J. Dohnal Felt.ron",
+    ), (
+        name: "J. Dohnal Werckmeister III",
+        instrument: "dohnal",
+        file: "J. Dohnal Werckmeister III.ron",
+    ), (
+        name: "J. Dohnal Neidhardt III",
+        instrument: "dohnal",
+        file: "J. Dohnal Neidhardt III.ron",
+    ), (
+        name: "J. Dohnal mesotonic",
+        instrument: "dohnal",
+        file: "J. Dohnal mesotonic.ron",
+    ), (
+        name: "J. Dohnal well tempered",
+        instrument: "dohnal",
+        file: "J. Dohnal well tempered.ron",
+    ), (
+        name: "I. Besendorfer",
+        instrument: "besendorfer",
+        file: "I. Besendorfer.ron",
+    ), (
+        name: "I. Besendorfer Close Mic",
+        instrument: "besendorfer",
+        file: "I. Besendorfer Close Mic.ron",
+    ), (
+        name: "I. Besendorfer 440",
+        instrument: "besendorfer",
+        file: "I. Besendorfer 440.ron",
+    ), (
+        name: "I. Besendorfer Binaural",
+        instrument: "besendorfer",
+        file: "I. Besendorfer Binaural.ron",
+    ), (
+        name: "I. Besendorfer Recording",
+        instrument: "besendorfer",
+        file: "I. Besendorfer Recording.ron",
+    ), (
+        name: "I. Besendorfer Felt",
+        instrument: "besendorfer",
+        file: "I. Besendorfer Felt.ron",
+    ), (
+        name: "I. Besendorfer Werckmeister III",
+        instrument: "besendorfer",
+        file: "I. Besendorfer Werckmeister III.ron",
+    ), (
+        name: "I. Besendorfer Neidhardt III",
+        instrument: "besendorfer",
+        file: "I. Besendorfer Neidhardt III.ron",
+    ), (
+        name: "I. Besendorfer mesotonic",
+        instrument: "besendorfer",
+        file: "I. Besendorfer mesotonic.ron",
+    ), (
+        name: "I. Besendorfer well tempered",
+        instrument: "besendorfer",
+        file: "I. Besendorfer well tempered.ron",
+    ), (
+        name: "S. Erard",
+        instrument: "serard",
+        file: "S. Erard.ron",
+    ), (
+        name: "S. Erard Close Mic",
+        instrument: "serard",
+        file: "S. Erard Close Mic.ron",
+    ), (
+        name: "S. Erard 440",
+        instrument: "serard",
+        file: "S. Erard 440.ron",
+    ), (
+        name: "S. Erard Binaural",
+        instrument: "serard",
+        file: "S. Erard Binaural.ron",
+    ), (
+        name: "S. Erard Recording",
+        instrument: "serard",
+        file: "S. Erard Recording.ron",
+    ), (
+        name: "S. Erard Felt",
+        instrument: "serard",
+        file: "S. Erard Felt.ron",
+    ), (
+        name: "S. Erard Werckmeister III",
+        instrument: "serard",
+        file: "S. Erard Werckmeister III.ron",
+    ), (
+        name: "S. Erard Neidhardt III",
+        instrument: "serard",
+        file: "S. Erard Neidhardt III.ron",
+    ), (
+        name: "S. Erard mesotonic",
+        instrument: "serard",
+        file: "S. Erard mesotonic.ron",
+    ), (
+        name: "S. Erard well tempered",
+        instrument: "serard",
+        file: "S. Erard well tempered.ron",
+    ), (
+        name: "J.B. Streicher",
+        instrument: "streicher",
+        file: "J.B. Streicher.ron",
+    ), (
+        name: "J.B. Streicher Close Mic",
+        instrument: "streicher",
+        file: "J.B. Streicher Close Mic.ron",
+    ), (
+        name: "J.B. Streicher 440",
+        instrument: "streicher",
+        file: "J.B. Streicher 440.ron",
+    ), (
+        name: "J.B. Streicher Binaural",
+        instrument: "streicher",
+        file: "J.B. Streicher Binaural.ron",
+    ), (
+        name: "J.B. Streicher Recording",
+        instrument: "streicher",
+        file: "J.B. Streicher Recording.ron",
+    ), (
+        name: "J.B. Streicher Felt",
+        instrument: "streicher",
+        file: "J.B. Streicher Felt.ron",
+    ), (
+        name: "J.B. Streicher Werckmeister III",
+        instrument: "streicher",
+        file: "J.B. Streicher Werckmeister III.ron",
+    ), (
+        name: "J.B. Streicher Neidhardt III",
+        instrument: "streicher",
+        file: "J.B. Streicher Neidhardt III.ron",
+    ), (
+        name: "J.B. Streicher mesotonic",
+        instrument: "streicher",
+        file: "J.B. Streicher mesotonic.ron",
+    ), (
+        name: "J.B. Streicher well tempered",
+        instrument: "streicher",
+        file: "J.B. Streicher well tempered.ron",
+    ), (
+        name: "J. Broadwood",
+        instrument: "broadwood",
+        file: "J. Broadwood.ron",
+    ), (
+        name: "J. Broadwood Close Mic",
+        instrument: "broadwood",
+        file: "J. Broadwood Close Mic.ron",
+    ), (
+        name: "J. Broadwood 440",
+        instrument: "broadwood",
+        file: "J. Broadwood 440.ron",
+    ), (
+        name: "J. Broadwood Binaural",
+        instrument: "broadwood",
+        file: "J. Broadwood Binaural.ron",
+    ), (
+        name: "J. Broadwood Recording",
+        instrument: "broadwood",
+        file: "J. Broadwood Recording.ron",
+    ), (
+        name: "J. Broadwood Felt",
+        instrument: "broadwood",
+        file: "J. Broadwood Felt.ron",
+    ), (
+        name: "J. Broadwood Werckmeister III",
+        instrument: "broadwood",
+        file: "J. Broadwood Werckmeister III.ron",
+    ), (
+        name: "J. Broadwood Neidhardt III",
+        instrument: "broadwood",
+        file: "J. Broadwood Neidhardt III.ron",
+    ), (
+        name: "J. Broadwood mesotonic",
+        instrument: "broadwood",
+        file: "J. Broadwood mesotonic.ron",
+    ), (
+        name: "J. Broadwood well tempered",
+        instrument: "broadwood",
+        file: "J. Broadwood well tempered.ron",
+    ), (
+        name: "I. Pleyel",
+        instrument: "ipleyel",
+        file: "I. Pleyel.ron",
+    ), (
+        name: "I. Pleyel Close Mic",
+        instrument: "ipleyel",
+        file: "I. Pleyel Close Mic.ron",
+    ), (
+        name: "I. Pleyel 440",
+        instrument: "ipleyel",
+        file: "I. Pleyel 440.ron",
+    ), (
+        name: "I. Pleyel Binaural",
+        instrument: "ipleyel",
+        file: "I. Pleyel Binaural.ron",
+    ), (
+        name: "I. Pleyel Revoiced",
+        instrument: "ipleyel",
+        file: "I. Pleyel Revoiced.ron",
+    ), (
+        name: "I. Pleyel Recording",
+        instrument: "ipleyel",
+        file: "I. Pleyel Recording.ron",
+    ), (
+        name: "I. Pleyel Felt",
+        instrument: "ipleyel",
+        file: "I. Pleyel Felt.ron",
+    ), (
+        name: "I. Pleyel Werckmeister III",
+        instrument: "ipleyel",
+        file: "I. Pleyel Werckmeister III.ron",
+    ), (
+        name: "I. Pleyel Neidhardt III",
+        instrument: "ipleyel",
+        file: "I. Pleyel Neidhardt III.ron",
+    ), (
+        name: "I. Pleyel mesotonic",
+        instrument: "ipleyel",
+        file: "I. Pleyel mesotonic.ron",
+    ), (
+        name: "I. Pleyel well tempered",
+        instrument: "ipleyel",
+        file: "I. Pleyel well tempered.ron",
+    ), (
+        name: "J. Frenzel",
+        instrument: "frenzel",
+        file: "J. Frenzel.ron",
+    ), (
+        name: "J. Frenzel Close Mic",
+        instrument: "frenzel",
+        file: "J. Frenzel Close Mic.ron",
+    ), (
+        name: "J. Frenzel 440",
+        instrument: "frenzel",
+        file: "J. Frenzel 440.ron",
+    ), (
+        name: "J. Frenzel Binaural",
+        instrument: "frenzel",
+        file: "J. Frenzel Binaural.ron",
+    ), (
+        name: "J. Frenzel Recording",
+        instrument: "frenzel",
+        file: "J. Frenzel Recording.ron",
+    ), (
+        name: "J. Frenzel Felt",
+        instrument: "frenzel",
+        file: "J. Frenzel Felt.ron",
+    ), (
+        name: "J. Frenzel Werckmeister III",
+        instrument: "frenzel",
+        file: "J. Frenzel Werckmeister III.ron",
+    ), (
+        name: "J. Frenzel Neidhardt III",
+        instrument: "frenzel",
+        file: "J. Frenzel Neidhardt III.ron",
+    ), (
+        name: "J. Frenzel mesotonic",
+        instrument: "frenzel",
+        file: "J. Frenzel mesotonic.ron",
+    ), (
+        name: "J. Frenzel well tempered",
+        instrument: "frenzel",
+        file: "J. Frenzel well tempered.ron",
+    ), (
+        name: "C. Bechstein",
+        instrument: "cbechstein",
+        file: "C. Bechstein.ron",
+    ), (
+        name: "C. Bechstein Close Mic",
+        instrument: "cbechstein",
+        file: "C. Bechstein Close Mic.ron",
+    ), (
+        name: "C. Bechstein Under Lid",
+        instrument: "cbechstein",
+        file: "C. Bechstein Under Lid.ron",
+    ), (
+        name: "C. Bechstein 440",
+        instrument: "cbechstein",
+        file: "C. Bechstein 440.ron",
+    ), (
+        name: "C. Bechstein Binaural",
+        instrument: "cbechstein",
+        file: "C. Bechstein Binaural.ron",
+    ), (
+        name: "C. Bechstein Recording",
+        instrument: "cbechstein",
+        file: "C. Bechstein Recording.ron",
+    ), (
+        name: "C. Bechstein Felt",
+        instrument: "cbechstein",
+        file: "C. Bechstein Felt.ron",
+    ), (
+        name: "C. Bechstein Werckmeister III",
+        instrument: "cbechstein",
+        file: "C. Bechstein Werckmeister III.ron",
+    ), (
+        name: "C. Bechstein Neidhardt III",
+        instrument: "cbechstein",
+        file: "C. Bechstein Neidhardt III.ron",
+    ), (
+        name: "C. Bechstein mesotonic",
+        instrument: "cbechstein",
+        file: "C. Bechstein mesotonic.ron",
+    ), (
+        name: "C. Bechstein well tempered",
+        instrument: "cbechstein",
+        file: "C. Bechstein well tempered.ron",
+    ), (
+        name: "Steinway B Warm",
+        instrument: "modelb",
+        file: "Steinway B Warm.ron",
+    ), (
+        name: "Steinway B Improv",
+        instrument: "modelb",
+        file: "Steinway B Improv.ron",
+    ), (
+        name: "Steinway B Prelude",
+        instrument: "modelb",
+        file: "Steinway B Prelude.ron",
+    ), (
+        name: "Steinway Model B",
+        instrument: "modelb",
+        file: "Steinway Model B.ron",
+    ), (
+        name: "Steinway B Binaural",
+        instrument: "modelb",
+        file: "Steinway B Binaural.ron",
+    ), (
+        name: "Steinway B Bright",
+        instrument: "modelb",
+        file: "Steinway B Bright.ron",
+    ), (
+        name: "Steinway B Sombre",
+        instrument: "modelb",
+        file: "Steinway B Sombre.ron",
+    ), (
+        name: "Steinway B Gentle",
+        instrument: "modelb",
+        file: "Steinway B Gentle.ron",
+    ), (
+        name: "Steinway B Felt I",
+        instrument: "modelb",
+        file: "Steinway B Felt I.ron",
+    ), (
+        name: "Steinway B Felt II",
+        instrument: "modelb",
+        file: "Steinway B Felt II.ron",
+    ), (
+        name: "Steinway B Wide",
+        instrument: "modelb",
+        file: "Steinway B Wide.ron",
+    ), (
+        name: "Steinway B Recording 1",
+        instrument: "modelb",
+        file: "Steinway B Recording 1.ron",
+    ), (
+        name: "Steinway B Recording 2",
+        instrument: "modelb",
+        file: "Steinway B Recording 2.ron",
+    ), (
+        name: "Steinway B Recording 3",
+        instrument: "modelb",
+        file: "Steinway B Recording 3.ron",
+    ), (
+        name: "Steinway B Mono",
+        instrument: "modelb",
+        file: "Steinway B Mono.ron",
+    ), (
+        name: "Steinway B Intimate",
+        instrument: "modelb",
+        file: "Steinway B Intimate.ron",
+    ), (
+        name: "Steinway B Player",
+        instrument: "modelb",
+        file: "Steinway B Player.ron",
+    ), (
+        name: "Steinway B Under Lid",
+        instrument: "modelb",
+        file: "Steinway B Under Lid.ron",
+    ), (
+        name: "Steinway B Close Mic",
+        instrument: "modelb",
+        file: "Steinway B Close Mic.ron",
+    ), (
+        name: "Steinway B Distant Mic",
+        instrument: "modelb",
+        file: "Steinway B Distant Mic.ron",
+    ), (
+        name: "Steinway B Late Evening",
+        instrument: "modelb",
+        file: "Steinway B Late Evening.ron",
+    ), (
+        name: "Steinway B Cinematic",
+        instrument: "modelb",
+        file: "Steinway B Cinematic.ron",
+    ), (
+        name: "Steinway B Dreamy",
+        instrument: "modelb",
+        file: "Steinway B Dreamy.ron",
+    ), (
+        name: "Steinway B Cosmic",
+        instrument: "modelb",
+        file: "Steinway B Cosmic.ron",
+    ), (
+        name: "Steel Drum - natural",
+        instrument: "steeldrum",
+        file: "Steel Drum - natural.ron",
+    ), (
+        name: "Steel Drum - Binaural",
+        instrument: "steeldrum",
+        file: "Steel Drum - Binaural.ron",
+    ), (
+        name: "Steel Drum - sustain",
+        instrument: "steeldrum",
+        file: "Steel Drum - sustain.ron",
+    ), (
+        name: "Steel Drum - dampers",
+        instrument: "steeldrum",
+        file: "Steel Drum - dampers.ron",
+    ), (
+        name: "Steel Drum Spacious",
+        instrument: "steeldrum",
+        file: "Steel Drum Spacious.ron",
+    ), (
+        name: "Steel Drum Dreamy",
+        instrument: "steeldrum",
+        file: "Steel Drum Dreamy.ron",
+    ), (
+        name: "Steel Drum Cinematic",
+        instrument: "steeldrum",
+        file: "Steel Drum Cinematic.ron",
+    ), (
+        name: "Steel Drum Bowed",
+        instrument: "steeldrum",
+        file: "Steel Drum Bowed.ron",
+    ), (
+        name: "Spacedrum - natural, hand played",
+        instrument: "space8-hands",
+        file: "Spacedrum - natural, hand played.ron",
+    ), (
+        name: "Spacedrum Binaural",
+        instrument: "space8-hands",
+        file: "Spacedrum Binaural.ron",
+    ), (
+        name: "Spacedrum - sustain, hand played",
+        instrument: "space8-hands",
+        file: "Spacedrum - sustain, hand played.ron",
+    ), (
+        name: "Spacedrum - dampers, hand played",
+        instrument: "space8-hands",
+        file: "Spacedrum - dampers, hand played.ron",
+    ), (
+        name: "Spacedrum - dreamy, hand played",
+        instrument: "space8-hands",
+        file: "Spacedrum - dreamy, hand played.ron",
+    ), (
+        name: "Spacedrum - natural, mallets",
+        instrument: "space8-mallets",
+        file: "Spacedrum - natural, mallets.ron",
+    ), (
+        name: "Spacedrum - sustain, mallets",
+        instrument: "space8-mallets",
+        file: "Spacedrum - sustain, mallets.ron",
+    ), (
+        name: "Spacedrum - dampers, mallets",
+        instrument: "space8-mallets",
+        file: "Spacedrum - dampers, mallets.ron",
+    ), (
+        name: "Spacedrum - dreamy, mallets",
+        instrument: "space8-mallets",
+        file: "Spacedrum - dreamy, mallets.ron",
+    ), (
+        name: "Hand Pan - natural, hand played",
+        instrument: "hang-hands",
+        file: "Hand Pan - natural, hand played.ron",
+    ), (
+        name: "Hand Pan Binaural",
+        instrument: "hang-hands",
+        file: "Hand Pan Binaural.ron",
+    ), (
+        name: "Hand Pan - sustain, hand played",
+        instrument: "hang-hands",
+        file: "Hand Pan - sustain, hand played.ron",
+    ), (
+        name: "Hand Pan - dampers, hand played",
+        instrument: "hang-hands",
+        file: "Hand Pan - dampers, hand played.ron",
+    ), (
+        name: "Hand Pan - dreamy, hand played",
+        instrument: "hang-hands",
+        file: "Hand Pan - dreamy, hand played.ron",
+    ), (
+        name: "Hand Pan - natural, mallets",
+        instrument: "hang-mallets",
+        file: "Hand Pan - natural, mallets.ron",
+    ), (
+        name: "Hand Pan - sustain, mallets",
+        instrument: "hang-mallets",
+        file: "Hand Pan - sustain, mallets.ron",
+    ), (
+        name: "Hand Pan - dampers, mallets",
+        instrument: "hang-mallets",
+        file: "Hand Pan - dampers, mallets.ron",
+    ), (
+        name: "Hand Pan - dreamy, mallets",
+        instrument: "hang-mallets",
+        file: "Hand Pan - dreamy, mallets.ron",
+    ), (
+        name: "Tank Drum - natural",
+        instrument: "hapi",
+        file: "Tank Drum - natural.ron",
+    ), (
+        name: "Tank Drum Binaural",
+        instrument: "hapi",
+        file: "Tank Drum Binaural.ron",
+    ), (
+        name: "Tank Drum - thin metal",
+        instrument: "hapi",
+        file: "Tank Drum - thin metal.ron",
+    ), (
+        name: "Tank Drum - dampers",
+        instrument: "hapi",
+        file: "Tank Drum - dampers.ron",
+    ), (
+        name: "Tank Drum - thin metal, dampers",
+        instrument: "hapi",
+        file: "Tank Drum - thin metal, dampers.ron",
+    ), (
+        name: "Tank Drum - dreamy I",
+        instrument: "hapi",
+        file: "Tank Drum - dreamy I.ron",
+    ), (
+        name: "Tank Drum - dreamy II",
+        instrument: "hapi",
+        file: "Tank Drum - dreamy II.ron",
+    ), (
+        name: "Ant. Petrof Warm",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Warm.ron",
+    ), (
+        name: "Ant. Petrof Prelude",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Prelude.ron",
+    ), (
+        name: "Ant. Petrof Sombre",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Sombre.ron",
+    ), (
+        name: "Ant. Petrof Felt I",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Felt I.ron",
+    ), (
+        name: "Ant. Petrof Felt II",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Felt II.ron",
+    ), (
+        name: "Ant. Petrof Venue",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Venue.ron",
+    ), (
+        name: "Ant. Petrof 275",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof 275.ron",
+    ), (
+        name: "Ant. Petrof Binaural",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Binaural.ron",
+    ), (
+        name: "Ant. Petrof Recording 1",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Recording 1.ron",
+    ), (
+        name: "Ant. Petrof Recording 2",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Recording 2.ron",
+    ), (
+        name: "Ant. Petrof Recording 3",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Recording 3.ron",
+    ), (
+        name: "Ant. Petrof Mono",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Mono.ron",
+    ), (
+        name: "Ant. Petrof Cinematic",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Cinematic.ron",
+    ), (
+        name: "Ant. Petrof Bass & Piano split",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Bass & Piano split.ron",
+    ), (
+        name: "Ant. Petrof Intimate",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Intimate.ron",
+    ), (
+        name: "Ant. Petrof Player",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Player.ron",
+    ), (
+        name: "Ant. Petrof Under Lid",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Under Lid.ron",
+    ), (
+        name: "Ant. Petrof Duo",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Duo.ron",
+    ), (
+        name: "Ant. Petrof Dreamy",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Dreamy.ron",
+    ), (
+        name: "Ant. Petrof Cosmic",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Cosmic.ron",
+    ), (
+        name: "Ant. Petrof Broken",
+        instrument: "ant.petrof",
+        file: "Ant. Petrof Broken.ron",
+    ), (
+        name: "Petrof Mistral Warm",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Warm.ron",
+    ), (
+        name: "Petrof Mistral Prelude",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Prelude.ron",
+    ), (
+        name: "Petrof Mistral Sombre",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Sombre.ron",
+    ), (
+        name: "Petrof Mistral Felt I",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Felt I.ron",
+    ), (
+        name: "Petrof Mistral Felt II",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Felt II.ron",
+    ), (
+        name: "Petrof Mistral Venue",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Venue.ron",
+    ), (
+        name: "Petrof 284 Mistral",
+        instrument: "mist.petrof",
+        file: "Petrof 284 Mistral.ron",
+    ), (
+        name: "Petrof Mistral Binaural",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Binaural.ron",
+    ), (
+        name: "Petrof Mistral Classical Recording",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Classical Recording.ron",
+    ), (
+        name: "Petrof Mistral Jazz Recording",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Jazz Recording.ron",
+    ), (
+        name: "Petrof Mistral Mono",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Mono.ron",
+    ), (
+        name: "Petrof Mistral Cinematic",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Cinematic.ron",
+    ), (
+        name: "Petrof Mistral Bass & Piano split",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Bass & Piano split.ron",
+    ), (
+        name: "Petrof Mistral Intimate",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Intimate.ron",
+    ), (
+        name: "Petrof Mistral Player",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Player.ron",
+    ), (
+        name: "Petrof Mistral Under Lid",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Under Lid.ron",
+    ), (
+        name: "Petrof Mistral Gentle",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Gentle.ron",
+    ), (
+        name: "Petrof Mistral Dreamy",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Dreamy.ron",
+    ), (
+        name: "Petrof Mistral Cosmic",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Cosmic.ron",
+    ), (
+        name: "Petrof Mistral Broken",
+        instrument: "mist.petrof",
+        file: "Petrof Mistral Broken.ron",
+    ), (
+        name: "Steingraeber Warm",
+        instrument: "steingraeber",
+        file: "Steingraeber Warm.ron",
+    ), (
+        name: "Steingraeber Prelude",
+        instrument: "steingraeber",
+        file: "Steingraeber Prelude.ron",
+    ), (
+        name: "Steingraeber Bright",
+        instrument: "steingraeber",
+        file: "Steingraeber Bright.ron",
+    ), (
+        name: "Steingraeber Sombre",
+        instrument: "steingraeber",
+        file: "Steingraeber Sombre.ron",
+    ), (
+        name: "Steingraeber Felt I",
+        instrument: "steingraeber",
+        file: "Steingraeber Felt I.ron",
+    ), (
+        name: "Steingraeber Felt II",
+        instrument: "steingraeber",
+        file: "Steingraeber Felt II.ron",
+    ), (
+        name: "Steingraeber E-272",
+        instrument: "steingraeber",
+        file: "Steingraeber E-272.ron",
+    ), (
+        name: "Steingraeber Binaural",
+        instrument: "steingraeber",
+        file: "Steingraeber Binaural.ron",
+    ), (
+        name: "Steingraeber Recording 1",
+        instrument: "steingraeber",
+        file: "Steingraeber Recording 1.ron",
+    ), (
+        name: "Steingraeber Recording 2",
+        instrument: "steingraeber",
+        file: "Steingraeber Recording 2.ron",
+    ), (
+        name: "Steingraeber Recording 3",
+        instrument: "steingraeber",
+        file: "Steingraeber Recording 3.ron",
+    ), (
+        name: "Steingraeber Mono",
+        instrument: "steingraeber",
+        file: "Steingraeber Mono.ron",
+    ), (
+        name: "Steingraeber Cinematic",
+        instrument: "steingraeber",
+        file: "Steingraeber Cinematic.ron",
+    ), (
+        name: "Steingraeber Bass & Piano split",
+        instrument: "steingraeber",
+        file: "Steingraeber Bass & Piano split.ron",
+    ), (
+        name: "Steingraeber Player",
+        instrument: "steingraeber",
+        file: "Steingraeber Player.ron",
+    ), (
+        name: "Steingraeber Intimate",
+        instrument: "steingraeber",
+        file: "Steingraeber Intimate.ron",
+    ), (
+        name: "Steingraeber Under Lid",
+        instrument: "steingraeber",
+        file: "Steingraeber Under Lid.ron",
+    ), (
+        name: "Steingraeber Dreamy",
+        instrument: "steingraeber",
+        file: "Steingraeber Dreamy.ron",
+    ), (
+        name: "Steingraeber Cosmic",
+        instrument: "steingraeber",
+        file: "Steingraeber Cosmic.ron",
+    ), (
+        name: "Steingraeber Prepared",
+        instrument: "steingraeber",
+        file: "Steingraeber Prepared.ron",
+    ), (
+        name: "Steingraeber Broken",
+        instrument: "steingraeber",
+        file: "Steingraeber Broken.ron",
+    ), (
+        name: "Syngular Keys Flash of Wisdom",
+        instrument: "sawtooth",
+        file: "Syngular Keys Flash of Wisdom.ron",
+    ), (
+        name: "Syngular Keys Fractal Pulse",
+        instrument: "sawtooth",
+        file: "Syngular Keys Fractal Pulse.ron",
+    ), (
+        name: "Syngular Keys Harmonic Convergence",
+        instrument: "sawtooth",
+        file: "Syngular Keys Harmonic Convergence.ron",
+    ), (
+        name: "Syngular Keys Lonely Pallas",
+        instrument: "sawtooth",
+        file: "Syngular Keys Lonely Pallas.ron",
+    ), (
+        name: "Syngular Keys Magnetic Flux",
+        instrument: "sawtooth",
+        file: "Syngular Keys Magnetic Flux.ron",
+    ), (
+        name: "Syngular Keys Nightcall",
+        instrument: "sawtooth",
+        file: "Syngular Keys Nightcall.ron",
+    ), (
+        name: "Syngular Keys Phase Collapse",
+        instrument: "sawtooth",
+        file: "Syngular Keys Phase Collapse.ron",
+    ), (
+        name: "Syngular Keys Replicant Dream",
+        instrument: "sawtooth",
+        file: "Syngular Keys Replicant Dream.ron",
+    ), (
+        name: "Syngular Keys Sun Chariot",
+        instrument: "sawtooth",
+        file: "Syngular Keys Sun Chariot.ron",
+    ), (
+        name: "Syngular Keys Sweep",
+        instrument: "sawtooth",
+        file: "Syngular Keys Sweep.ron",
+    ), (
+        name: "Syngular Pad Ancient Tree",
+        instrument: "sawtooth",
+        file: "Syngular Pad Ancient Tree.ron",
+    ), (
+        name: "Syngular Pad Evolving Overtones",
+        instrument: "sawtooth",
+        file: "Syngular Pad Evolving Overtones.ron",
+    ), (
+        name: "Syngular Pad Inner Beat",
+        instrument: "sawtooth",
+        file: "Syngular Pad Inner Beat.ron",
+    ), (
+        name: "Syngular Pad Mixed Choir",
+        instrument: "sawtooth",
+        file: "Syngular Pad Mixed Choir.ron",
+    ), (
+        name: "Syngular Pad Muted Background",
+        instrument: "sawtooth",
+        file: "Syngular Pad Muted Background.ron",
+    ), (
+        name: "Syngular Pad Outer Rim",
+        instrument: "sawtooth",
+        file: "Syngular Pad Outer Rim.ron",
+    ), (
+        name: "Syngular Pad Phase Transition",
+        instrument: "sawtooth",
+        file: "Syngular Pad Phase Transition.ron",
+    ), (
+        name: "Syngular Pad Smooth",
+        instrument: "sawtooth",
+        file: "Syngular Pad Smooth.ron",
+    ), (
+        name: "Syngular Pad Strings Ensemble",
+        instrument: "sawtooth",
+        file: "Syngular Pad Strings Ensemble.ron",
+    ), (
+        name: "Syngular Pad Quantum Drift",
+        instrument: "sawtooth",
+        file: "Syngular Pad Quantum Drift.ron",
+    ), (
+        name: "Syngular Pad Quantum Drift 2",
+        instrument: "sawtooth",
+        file: "Syngular Pad Quantum Drift 2.ron",
+    ), (
+        name: "Syngular Pad Rusty Gears",
+        instrument: "sawtooth",
+        file: "Syngular Pad Rusty Gears.ron",
+    ), (
+        name: "Syngular Pad Vibrational Field",
+        instrument: "sawtooth",
+        file: "Syngular Pad Vibrational Field.ron",
+    ), (
+        name: "Syngular Init",
+        instrument: "sawtooth",
+        file: "Syngular Init.ron",
+    ), (
+        name: "Syngular Core Sine",
+        instrument: "sawtooth",
+        file: "Syngular Core Sine.ron",
+    ), (
+        name: "Syngular Core Saw",
+        instrument: "sawtooth",
+        file: "Syngular Core Saw.ron",
+    ), (
+        name: "Syngular Core Square",
+        instrument: "sawtooth",
+        file: "Syngular Core Square.ron",
+    ), (
+        name: "Syngular Core Triangle",
+        instrument: "sawtooth",
+        file: "Syngular Core Triangle.ron",
+    ), (
+        name: "Syngular Bass City",
+        instrument: "sawtooth",
+        file: "Syngular Bass City.ron",
+    ), (
+        name: "Syngular Bass Clockwork Heartbeat",
+        instrument: "sawtooth",
+        file: "Syngular Bass Clockwork Heartbeat.ron",
+    ), (
+        name: "Syngular Bass Critical Mass",
+        instrument: "sawtooth",
+        file: "Syngular Bass Critical Mass.ron",
+    ), (
+        name: "Syngular Bass Supercritical Mass",
+        instrument: "sawtooth",
+        file: "Syngular Bass Supercritical Mass.ron",
+    ), (
+        name: "Syngular Bass Geodesic Pulse",
+        instrument: "sawtooth",
+        file: "Syngular Bass Geodesic Pulse.ron",
+    ), (
+        name: "Syngular Bass Gravity Well",
+        instrument: "sawtooth",
+        file: "Syngular Bass Gravity Well.ron",
+    ), (
+        name: "Syngular Bass Quack",
+        instrument: "sawtooth",
+        file: "Syngular Bass Quack.ron",
+    ), (
+        name: "Syngular Bass Saw",
+        instrument: "sawtooth",
+        file: "Syngular Bass Saw.ron",
+    ), (
+        name: "Syngular Bass Saw Flat",
+        instrument: "sawtooth",
+        file: "Syngular Bass Saw Flat.ron",
+    ), (
+        name: "Syngular Bass Saw Funky",
+        instrument: "sawtooth",
+        file: "Syngular Bass Saw Funky.ron",
+    ), (
+        name: "Syngular Bass Slapping Saw",
+        instrument: "sawtooth",
+        file: "Syngular Bass Slapping Saw.ron",
+    ), (
+        name: "Syngular Bass Static Displacement",
+        instrument: "sawtooth",
+        file: "Syngular Bass Static Displacement.ron",
+    ), (
+        name: "Syngular Bass Wide Unison",
+        instrument: "sawtooth",
+        file: "Syngular Bass Wide Unison.ron",
+    ), (
+        name: "Syngular Brass 1",
+        instrument: "sawtooth",
+        file: "Syngular Brass 1.ron",
+    ), (
+        name: "Syngular Brass 2",
+        instrument: "sawtooth",
+        file: "Syngular Brass 2.ron",
+    ), (
+        name: "Syngular Brass Section 1",
+        instrument: "sawtooth",
+        file: "Syngular Brass Section 1.ron",
+    ), (
+        name: "Syngular Brass Section 2",
+        instrument: "sawtooth",
+        file: "Syngular Brass Section 2.ron",
+    ), (
+        name: "Syngular Lead Deserted Caravan",
+        instrument: "sawtooth",
+        file: "Syngular Lead Deserted Caravan.ron",
+    ), (
+        name: "Syngular Lead Electric Fairy",
+        instrument: "sawtooth",
+        file: "Syngular Lead Electric Fairy.ron",
+    ), (
+        name: "Syngular Lead Factory Whistle",
+        instrument: "sawtooth",
+        file: "Syngular Lead Factory Whistle.ron",
+    ), (
+        name: "Syngular Lead Melancholic Pluck",
+        instrument: "sawtooth",
+        file: "Syngular Lead Melancholic Pluck.ron",
+    ), (
+        name: "Syngular Lead Panflute",
+        instrument: "sawtooth",
+        file: "Syngular Lead Panflute.ron",
+    ), (
+        name: "Syngular Perc Helmholtz Drops",
+        instrument: "sawtooth",
+        file: "Syngular Perc Helmholtz Drops.ron",
+    ), (
+        name: "Syngular Perc Thin Square",
+        instrument: "sawtooth",
+        file: "Syngular Perc Thin Square.ron",
+    ), (
+        name: "Syngular Seq Bass",
+        instrument: "sawtooth",
+        file: "Syngular Seq Bass.ron",
+    ), (
+        name: "Syngular Seq Gate",
+        instrument: "sawtooth",
+        file: "Syngular Seq Gate.ron",
+    ), (
+        name: "Syngular Seq Polaris",
+        instrument: "sawtooth",
+        file: "Syngular Seq Polaris.ron",
+    ), (
+        name: "Syngular Seq Rain Stick",
+        instrument: "sawtooth",
+        file: "Syngular Seq Rain Stick.ron",
+    ), (
+        name: "U4 Tall",
+        instrument: "su118",
+        file: "U4 Tall.ron",
+    ), (
+        name: "U4 Felt I",
+        instrument: "su118",
+        file: "U4 Felt I.ron",
+    ), (
+        name: "U4 Felt II",
+        instrument: "su118",
+        file: "U4 Felt II.ron",
+    ), (
+        name: "U4 Binaural",
+        instrument: "su118",
+        file: "U4 Binaural.ron",
+    ), (
+        name: "U4 Recording",
+        instrument: "su118",
+        file: "U4 Recording.ron",
+    ), (
+        name: "U4 Tall Concert",
+        instrument: "su118",
+        file: "U4 Tall Concert.ron",
+    ), (
+        name: "U4 a la Monk",
+        instrument: "su118",
+        file: "U4 a la Monk.ron",
+    ), (
+        name: "U4 Player Open",
+        instrument: "su118",
+        file: "U4 Player Open.ron",
+    ), (
+        name: "U4 Player Closed",
+        instrument: "su118",
+        file: "U4 Player Closed.ron",
+    ), (
+        name: "U4 Player Dry",
+        instrument: "su118",
+        file: "U4 Player Dry.ron",
+    ), (
+        name: "U4 Back",
+        instrument: "su118",
+        file: "U4 Back.ron",
+    ), (
+        name: "U4 Small",
+        instrument: "su118",
+        file: "U4 Small.ron",
+    ), (
+        name: "U4 Midnight",
+        instrument: "su118",
+        file: "U4 Midnight.ron",
+    ), (
+        name: "U4 Americana",
+        instrument: "su118",
+        file: "U4 Americana.ron",
+    ), (
+        name: "U4 Jazz",
+        instrument: "su118",
+        file: "U4 Jazz.ron",
+    ), (
+        name: "U4 Pop",
+        instrument: "su118",
+        file: "U4 Pop.ron",
+    ), (
+        name: "U4 Vintage",
+        instrument: "su118",
+        file: "U4 Vintage.ron",
+    ), (
+        name: "U4 Living Room",
+        instrument: "su118",
+        file: "U4 Living Room.ron",
+    ), (
+        name: "U4 Club",
+        instrument: "su118",
+        file: "U4 Club.ron",
+    ), (
+        name: "U4 in Hall",
+        instrument: "su118",
+        file: "U4 in Hall.ron",
+    ), (
+        name: "U4 Bierkeller",
+        instrument: "su118",
+        file: "U4 Bierkeller.ron",
+    ), (
+        name: "U4 Weathered",
+        instrument: "su118",
+        file: "U4 Weathered.ron",
+    ), (
+        name: "U4 Tacky",
+        instrument: "su118",
+        file: "U4 Tacky.ron",
+    ), (
+        name: "U4 Honky Tonk",
+        instrument: "su118",
+        file: "U4 Honky Tonk.ron",
+    ), (
+        name: "U4 Ruined",
+        instrument: "su118",
+        file: "U4 Ruined.ron",
+    ), (
+        name: "U4 Bowed",
+        instrument: "su118",
+        file: "U4 Bowed.ron",
+    ), (
+        name: "Vibraphone V-B Tremo",
+        instrument: "v1",
+        file: "Vibraphone V-B Tremo.ron",
+    ), (
+        name: "Vibraphone V-B Binaural",
+        instrument: "v1",
+        file: "Vibraphone V-B Binaural.ron",
+    ), (
+        name: "Vibraphone V-B Humanized",
+        instrument: "v1",
+        file: "Vibraphone V-B Humanized.ron",
+    ), (
+        name: "Vibraphone V-B Original",
+        instrument: "v1",
+        file: "Vibraphone V-B Original.ron",
+    ), (
+        name: "Vibraphone V-B Soft",
+        instrument: "v1",
+        file: "Vibraphone V-B Soft.ron",
+    ), (
+        name: "Vibraphone V-B Bright",
+        instrument: "v1",
+        file: "Vibraphone V-B Bright.ron",
+    ), (
+        name: "Vibraphone V-B Mute 1",
+        instrument: "v1",
+        file: "Vibraphone V-B Mute 1.ron",
+    ), (
+        name: "Vibraphone V-B Mute 2",
+        instrument: "v1",
+        file: "Vibraphone V-B Mute 2.ron",
+    ), (
+        name: "Vibraphone V-B Bowed",
+        instrument: "v1",
+        file: "Vibraphone V-B Bowed.ron",
+    ), (
+        name: "Vibraphone V-M Tremo",
+        instrument: "v2",
+        file: "Vibraphone V-M Tremo.ron",
+    ), (
+        name: "Vibraphone V-M Binaural",
+        instrument: "v2",
+        file: "Vibraphone V-M Binaural.ron",
+    ), (
+        name: "Vibraphone V-M Humanized",
+        instrument: "v2",
+        file: "Vibraphone V-M Humanized.ron",
+    ), (
+        name: "Vibraphone V-M Original",
+        instrument: "v2",
+        file: "Vibraphone V-M Original.ron",
+    ), (
+        name: "Vibraphone V-M Soft",
+        instrument: "v2",
+        file: "Vibraphone V-M Soft.ron",
+    ), (
+        name: "Vibraphone V-M Bright",
+        instrument: "v2",
+        file: "Vibraphone V-M Bright.ron",
+    ), (
+        name: "Vibraphone V-M Mute 1",
+        instrument: "v2",
+        file: "Vibraphone V-M Mute 1.ron",
+    ), (
+        name: "Vibraphone V-M Mute 2",
+        instrument: "v2",
+        file: "Vibraphone V-M Mute 2.ron",
+    ), (
+        name: "Vibraphone V-M Bowed",
+        instrument: "v2",
+        file: "Vibraphone V-M Bowed.ron",
+    ), (
+        name: "Marimba Humanized",
+        instrument: "marimba",
+        file: "Marimba Humanized.ron",
+    ), (
+        name: "Marimba Binaural",
+        instrument: "marimba",
+        file: "Marimba Binaural.ron",
+    ), (
+        name: "Marimba Original",
+        instrument: "marimba",
+        file: "Marimba Original.ron",
+    ), (
+        name: "Marimba Soft",
+        instrument: "marimba",
+        file: "Marimba Soft.ron",
+    ), (
+        name: "Marimba Bright",
+        instrument: "marimba",
+        file: "Marimba Bright.ron",
+    ), (
+        name: "Marimba Edge",
+        instrument: "marimba",
+        file: "Marimba Edge.ron",
+    ), (
+        name: "Marimba Muted",
+        instrument: "marimba",
+        file: "Marimba Muted.ron",
+    ), (
+        name: "Marimba a la piano",
+        instrument: "marimba",
+        file: "Marimba a la piano.ron",
+    ), (
+        name: "Xylophone Humanized",
+        instrument: "xylo",
+        file: "Xylophone Humanized.ron",
+    ), (
+        name: "Xylophone Binaural",
+        instrument: "xylo",
+        file: "Xylophone Binaural.ron",
+    ), (
+        name: "Xylophone Original",
+        instrument: "xylo",
+        file: "Xylophone Original.ron",
+    ), (
+        name: "Xylophone Soft",
+        instrument: "xylo",
+        file: "Xylophone Soft.ron",
+    ), (
+        name: "Xylophone Bright",
+        instrument: "xylo",
+        file: "Xylophone Bright.ron",
+    ), (
+        name: "Xylophone Edge",
+        instrument: "xylo",
+        file: "Xylophone Edge.ron",
+    ), (
+        name: "Xylophone a la piano",
+        instrument: "xylo",
+        file: "Xylophone a la piano.ron",
+    ), (
+        name: "Xylophone Bowed",
+        instrument: "xylo",
+        file: "Xylophone Bowed.ron",
+    ), (
+        name: "YC5 Focus",
+        instrument: "yc5",
+        file: "YC5 Focus.ron",
+    ), (
+        name: "YC5 Improv",
+        instrument: "yc5",
+        file: "YC5 Improv.ron",
+    ), (
+        name: "YC5 Bright",
+        instrument: "yc5",
+        file: "YC5 Bright.ron",
+    ), (
+        name: "YC5 Sombre",
+        instrument: "yc5",
+        file: "YC5 Sombre.ron",
+    ), (
+        name: "YC5 Warm",
+        instrument: "yc5",
+        file: "YC5 Warm.ron",
+    ), (
+        name: "YC5 Felt I",
+        instrument: "yc5",
+        file: "YC5 Felt I.ron",
+    ), (
+        name: "YC5 Felt II",
+        instrument: "yc5",
+        file: "YC5 Felt II.ron",
+    ), (
+        name: "YC5 Basic",
+        instrument: "yc5",
+        file: "YC5 Basic.ron",
+    ), (
+        name: "YC5 Binaural",
+        instrument: "yc5",
+        file: "YC5 Binaural.ron",
+    ), (
+        name: "YC5 Solo Recording",
+        instrument: "yc5",
+        file: "YC5 Solo Recording.ron",
+    ), (
+        name: "YC5 Jazz Recording",
+        instrument: "yc5",
+        file: "YC5 Jazz Recording.ron",
+    ), (
+        name: "YC5 Mix Recording",
+        instrument: "yc5",
+        file: "YC5 Mix Recording.ron",
+    ), (
+        name: "YC5 Mono",
+        instrument: "yc5",
+        file: "YC5 Mono.ron",
+    ), (
+        name: "YC5 Close Mic",
+        instrument: "yc5",
+        file: "YC5 Close Mic.ron",
+    ), (
+        name: "YC5 Vintage",
+        instrument: "yc5",
+        file: "YC5 Vintage.ron",
+    ), (
+        name: "YC5 Pop",
+        instrument: "yc5",
+        file: "YC5 Pop.ron",
+    ), (
+        name: "YC5 Player",
+        instrument: "yc5",
+        file: "YC5 Player.ron",
+    ), (
+        name: "YC5 Worn Out",
+        instrument: "yc5",
+        file: "YC5 Worn Out.ron",
+    ), (
+        name: "Baroque Cathedral I",
+        instrument: "church-organ",
+        file: "Baroque Cathedral I.ron",
+    ), (
+        name: "Baroque Cathedral I - Console",
+        instrument: "church-organ",
+        file: "Baroque Cathedral I - Console.ron",
+    ), (
+        name: "Baroque Cathedral I - Solo",
+        instrument: "church-organ",
+        file: "Baroque Cathedral I - Solo.ron",
+    ), (
+        name: "Baroque Cathedral I - Crescendo",
+        instrument: "church-organ",
+        file: "Baroque Cathedral I - Crescendo.ron",
+    ), (
+        name: "Baroque Cathedral II",
+        instrument: "church-organ",
+        file: "Baroque Cathedral II.ron",
+    ), (
+        name: "Baroque Cathedral II - Console",
+        instrument: "church-organ",
+        file: "Baroque Cathedral II - Console.ron",
+    ), (
+        name: "Baroque Cathedral II - Out of Tune",
+        instrument: "church-organ",
+        file: "Baroque Cathedral II - Out of Tune.ron",
+    ), (
+        name: "Baroque Cathedral II - Worn Out",
+        instrument: "church-organ",
+        file: "Baroque Cathedral II - Worn Out.ron",
+    ), (
+        name: "Baroque Church",
+        instrument: "church-organ",
+        file: "Baroque Church.ron",
+    ), (
+        name: "Baroque Church - Solo",
+        instrument: "church-organ",
+        file: "Baroque Church - Solo.ron",
+    ), (
+        name: "Baroque Church - Crescendo",
+        instrument: "church-organ",
+        file: "Baroque Church - Crescendo.ron",
+    ), (
+        name: "Baroque Choir - Solo",
+        instrument: "church-organ",
+        file: "Baroque Choir - Solo.ron",
+    ), (
+        name: "Baroque Choir - Crescendo",
+        instrument: "church-organ",
+        file: "Baroque Choir - Crescendo.ron",
+    ), (
+        name: "Baroque Chapel",
+        instrument: "church-organ",
+        file: "Baroque Chapel.ron",
+    ), (
+        name: "Romantic Cathedral",
+        instrument: "church-organ",
+        file: "Romantic Cathedral.ron",
+    ), (
+        name: "Romantic Cathedral - Solo",
+        instrument: "church-organ",
+        file: "Romantic Cathedral - Solo.ron",
+    ), (
+        name: "Romantic Cathedral - Crescendo",
+        instrument: "church-organ",
+        file: "Romantic Cathedral - Crescendo.ron",
+    ), (
+        name: "Romantic Cathedral - Expressive mutations",
+        instrument: "church-organ",
+        file: "Romantic Cathedral - Expressive mutations.ron",
+    ), (
+        name: "Romantic Church",
+        instrument: "church-organ",
+        file: "Romantic Church.ron",
+    ), (
+        name: "Romantic Church - Solo",
+        instrument: "church-organ",
+        file: "Romantic Church - Solo.ron",
+    ), (
+        name: "Romantic Church - Crescendo",
+        instrument: "church-organ",
+        file: "Romantic Church - Crescendo.ron",
+    ), (
+        name: "Romantic Abbey",
+        instrument: "church-organ",
+        file: "Romantic Abbey.ron",
+    ), (
+        name: "Romantic Abbey - Console",
+        instrument: "church-organ",
+        file: "Romantic Abbey - Console.ron",
+    ), (
+        name: "Romantic Abbey - Out of Tune",
+        instrument: "church-organ",
+        file: "Romantic Abbey - Out of Tune.ron",
+    ), (
+        name: "Romantic Abbey - Worn out",
+        instrument: "church-organ",
+        file: "Romantic Abbey - Worn out.ron",
+    ), (
+        name: "Romantic Choir - Solo",
+        instrument: "church-organ",
+        file: "Romantic Choir - Solo.ron",
+    ), (
+        name: "Romantic Choir - Crescendo",
+        instrument: "church-organ",
+        file: "Romantic Choir - Crescendo.ron",
+    ), (
+        name: "Romantic Chapel",
+        instrument: "church-organ",
+        file: "Romantic Chapel.ron",
+    ), (
+        name: "Alsacian Organ I (Strasbourg, St-Thomas - 1741)",
+        instrument: "church-organ",
+        file: "Alsacian Organ I (Strasbourg, St-Thomas - 1741).ron",
+    ), (
+        name: "Alsacian Organ II (Marmoutier - 1746)",
+        instrument: "church-organ",
+        file: "Alsacian Organ II (Marmoutier - 1746).ron",
+    ), (
+        name: "Baroque Cathedral (Freiberg - 1710-1714)",
+        instrument: "church-organ",
+        file: "Baroque Cathedral (Freiberg - 1710-1714).ron",
+    ), (
+        name: "Baroque Two-Manual I (Steinkirchen - 1687)",
+        instrument: "church-organ",
+        file: "Baroque Two-Manual I (Steinkirchen - 1687).ron",
+    ), (
+        name: "Baroque Two-Manual II (Arnstadt - 1703)",
+        instrument: "church-organ",
+        file: "Baroque Two-Manual II (Arnstadt - 1703).ron",
+    ), (
+        name: "Baroque Two-Manual III (Rötha - 1721)",
+        instrument: "church-organ",
+        file: "Baroque Two-Manual III (Rötha - 1721).ron",
+    ), (
+        name: "Classical French Organ I (Souvigny - 1783)",
+        instrument: "church-organ",
+        file: "Classical French Organ I (Souvigny - 1783).ron",
+    ), (
+        name: "Classical French Organ II (Poitiers - 1791)",
+        instrument: "church-organ",
+        file: "Classical French Organ II (Poitiers - 1791).ron",
+    ), (
+        name: "Royal Chapel (Versailles - 1711)",
+        instrument: "church-organ",
+        file: "Royal Chapel (Versailles - 1711).ron",
+    ), (
+        name: "French Puget I - Taur (Toulouse - 1880)",
+        instrument: "church-organ",
+        file: "French Puget I - Taur (Toulouse - 1880).ron",
+    ), (
+        name: "French Puget II - St Exupere (Toulouse - 1842-1903)",
+        instrument: "church-organ",
+        file: "French Puget II - St Exupere (Toulouse - 1842-1903).ron",
+    ), (
+        name: "French Baroque Cathedral (Auch - 1694)",
+        instrument: "church-organ",
+        file: "French Baroque Cathedral (Auch - 1694).ron",
+    ), (
+        name: "French Hybrid - (Montpellier - 1754-1934)",
+        instrument: "church-organ",
+        file: "French Hybrid - (Montpellier - 1754-1934).ron",
+    ), (
+        name: "French Romantic Church (Menilmontant - 1872)",
+        instrument: "church-organ",
+        file: "French Romantic Church (Menilmontant - 1872).ron",
+    ), (
+        name: "Baroque Schnitger I (St Johannis - Hamburg - 1680)",
+        instrument: "church-organ",
+        file: "Baroque Schnitger I (St Johannis - Hamburg - 1680).ron",
+    ), (
+        name: "Baroque Schnitger II (St Gertrud - Hamburg - 1699)",
+        instrument: "church-organ",
+        file: "Baroque Schnitger II (St Gertrud - Hamburg - 1699).ron",
+    ), (
+        name: "German Classical Abbey (Neresheim - 1798)",
+        instrument: "church-organ",
+        file: "German Classical Abbey (Neresheim - 1798).ron",
+    ), (
+        name: "Baroque Peculiar (Dorstadt)",
+        instrument: "church-organ",
+        file: "Baroque Peculiar (Dorstadt).ron",
+    ), (
+        name: "Neo-Baroque",
+        instrument: "church-organ",
+        file: "Neo-Baroque.ron",
+    ), (
+        name: "Transept (Lyon - 1974)",
+        instrument: "church-organ",
+        file: "Transept (Lyon - 1974).ron",
+    ), (
+        name: "Neo-Baroque Choir (Castres - 1998)",
+        instrument: "church-organ",
+        file: "Neo-Baroque Choir (Castres - 1998).ron",
+    ), (
+        name: "Two-manual Church (Waltrop - 1984)",
+        instrument: "church-organ",
+        file: "Two-manual Church (Waltrop - 1984).ron",
+    ), (
+        name: "Neo-Classical Cathedral (St-Dié - 2006)",
+        instrument: "church-organ",
+        file: "Neo-Classical Cathedral (St-Dié - 2006).ron",
+    ), (
+        name: "Neo-Classical Church (L\'Alpe d\'Huez - 1978)",
+        instrument: "church-organ",
+        file: "Neo-Classical Church (L\'Alpe d\'Huez - 1978).ron",
+    ), (
+        name: "Progressive",
+        instrument: "church-organ",
+        file: "Progressive.ron",
+    ), (
+        name: "Tweaked",
+        instrument: "church-organ",
+        file: "Tweaked.ron",
+    ), (
+        name: "A Clockwork Organ",
+        instrument: "church-organ",
+        file: "A Clockwork Organ.ron",
+    ), (
+        name: "Is That A Synth ?!",
+        instrument: "church-organ",
+        file: "Is That A Synth _!.ron",
+    ), (
+        name: "Violin",
+        instrument: "violin",
+        file: "Violin.ron",
+    ), (
+        name: "Violin Studio",
+        instrument: "violin",
+        file: "Violin Studio.ron",
+    ), (
+        name: "Violin Soloist",
+        instrument: "violin",
+        file: "Violin Soloist.ron",
+    ), (
+        name: "Violin Chamber",
+        instrument: "violin",
+        file: "Violin Chamber.ron",
+    ), (
+        name: "Violin Con Sordino",
+        instrument: "violin",
+        file: "Violin Con Sordino.ron",
+    ), (
+        name: "Violin Sul Ponticello",
+        instrument: "violin",
+        file: "Violin Sul Ponticello.ron",
+    ), (
+        name: "Violin Pizzicato",
+        instrument: "violin",
+        file: "Violin Pizzicato.ron",
+    ), (
+        name: "Violin Col Legno",
+        instrument: "violin",
+        file: "Violin Col Legno.ron",
+    ), (
+        name: "Fiddle",
+        instrument: "violin",
+        file: "Fiddle.ron",
+    ), (
+        name: "Violin Breath",
+        instrument: "violin",
+        file: "Violin Breath.ron",
+    ), (
+        name: "Violin MPE",
+        instrument: "violin",
+        file: "Violin MPE.ron",
+    ), (
+        name: "Violin Plain",
+        instrument: "violin",
+        file: "Violin Plain.ron",
+    )],
+)

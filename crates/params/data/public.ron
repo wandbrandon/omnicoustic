@@ -1,0 +1,1076 @@
+[(
+    flags: 1,
+    path: (40, 0, 0, 0, 0, 0),
+    group: "main",
+    name: "",
+), (
+    flags: 1,
+    path: (96, 0, 0, 0, 0, 0),
+    group: "main",
+    name: "",
+), (
+    flags: 1,
+    path: (20, 0, 0, 0, 0, 0),
+    group: "tuning",
+    name: "",
+), (
+    flags: 1,
+    path: (33, 0, 0, 0, 0, 0),
+    group: "tuning",
+    name: "",
+), (
+    flags: 1,
+    path: (27, 0, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (53, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (7, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (8, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (9, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (11, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (12, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (13, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (14, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (17, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (10, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (15, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (16, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (18, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (118, 4096, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (118, 4097, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (118, 4098, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (19, 0, 0, 0, 0, 0),
+    group: "pedals",
+    name: "",
+), (
+    flags: 1,
+    path: (24, 0, 0, 0, 0, 0),
+    group: "main",
+    name: "",
+), (
+    flags: 1,
+    path: (309, 0, 0, 0, 0, 0),
+    group: "main",
+    name: "",
+), (
+    flags: 1,
+    path: (26, 0, 0, 0, 0, 0),
+    group: "main",
+    name: "",
+), (
+    flags: 1,
+    path: (321, 0, 0, 0, 0, 0),
+    group: "main",
+    name: "",
+), (
+    flags: 1,
+    path: (305, 0, 0, 0, 0, 0),
+    group: "main",
+    name: "",
+), (
+    flags: 1,
+    path: (21, 0, 0, 0, 0, 0),
+    group: "main",
+    name: "",
+), (
+    flags: 1,
+    path: (28, 0, 0, 0, 0, 0),
+    group: "main",
+    name: "",
+), (
+    flags: 1,
+    path: (30, 0, 0, 0, 0, 0),
+    group: "tuning",
+    name: "",
+), (
+    flags: 1,
+    path: (35, 0, 0, 0, 0, 0),
+    group: "tuning",
+    name: "",
+), (
+    flags: 1,
+    path: (38, 0, 0, 0, 0, 0),
+    group: "tuning",
+    name: "",
+), (
+    flags: 1,
+    path: (49, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (43, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (45, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (47, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (51, 4096, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (51, 4097, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (51, 4098, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (51, 4099, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (51, 4100, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (51, 4101, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (51, 4102, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (51, 4103, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (57, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (55, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (59, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (67, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (69, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (79, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (71, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (72, 0, 0, 0, 0, 0),
+    group: "voicing",
+    name: "",
+), (
+    flags: 1,
+    path: (80, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 1,
+    path: (82, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 1,
+    path: (84, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 1,
+    path: (86, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 1,
+    path: (88, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 1,
+    path: (90, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 1,
+    path: (94, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 1,
+    path: (102, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 1,
+    path: (63, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 1,
+    path: (65, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 2,
+    path: (92, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 2,
+    path: (93, 0, 0, 0, 0, 0),
+    group: "design",
+    name: "",
+), (
+    flags: 1,
+    path: (142, 0, 0, 0, 0, 0),
+    group: "bounce",
+    name: "",
+), (
+    flags: 1,
+    path: (143, 0, 0, 0, 0, 0),
+    group: "bounce",
+    name: "",
+), (
+    flags: 1,
+    path: (144, 0, 0, 0, 0, 0),
+    group: "bounce",
+    name: "",
+), (
+    flags: 1,
+    path: (145, 0, 0, 0, 0, 0),
+    group: "bounce",
+    name: "",
+), (
+    flags: 1,
+    path: (146, 0, 0, 0, 0, 0),
+    group: "bounce",
+    name: "",
+), (
+    flags: 1,
+    path: (147, 0, 0, 0, 0, 0),
+    group: "bounce",
+    name: "",
+), (
+    flags: 1,
+    path: (148, 0, 0, 0, 0, 0),
+    group: "bounce",
+    name: "",
+), (
+    flags: 1,
+    path: (149, 0, 0, 0, 0, 0),
+    group: "bounce",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4096, 163, 0, 0, 0),
+    group: "fx1",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4096, 166, 4096, 0, 0),
+    group: "fx1",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4096, 166, 4097, 0, 0),
+    group: "fx1",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4096, 166, 4098, 0, 0),
+    group: "fx1",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4096, 166, 4099, 0, 0),
+    group: "fx1",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4096, 166, 4100, 0, 0),
+    group: "fx1",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4096, 166, 4101, 0, 0),
+    group: "fx1",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4096, 166, 4102, 0, 0),
+    group: "fx1",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4096, 166, 4103, 0, 0),
+    group: "fx1",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4097, 163, 0, 0, 0),
+    group: "fx2",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4097, 166, 4096, 0, 0),
+    group: "fx2",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4097, 166, 4097, 0, 0),
+    group: "fx2",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4097, 166, 4098, 0, 0),
+    group: "fx2",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4097, 166, 4099, 0, 0),
+    group: "fx2",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4097, 166, 4100, 0, 0),
+    group: "fx2",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4097, 166, 4101, 0, 0),
+    group: "fx2",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4097, 166, 4102, 0, 0),
+    group: "fx2",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4097, 166, 4103, 0, 0),
+    group: "fx2",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4098, 163, 0, 0, 0),
+    group: "fx3",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4098, 166, 4096, 0, 0),
+    group: "fx3",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4098, 166, 4097, 0, 0),
+    group: "fx3",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4098, 166, 4098, 0, 0),
+    group: "fx3",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4098, 166, 4099, 0, 0),
+    group: "fx3",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4098, 166, 4100, 0, 0),
+    group: "fx3",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4098, 166, 4101, 0, 0),
+    group: "fx3",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4098, 166, 4102, 0, 0),
+    group: "fx3",
+    name: "",
+), (
+    flags: 1,
+    path: (150, 4098, 166, 4103, 0, 0),
+    group: "fx3",
+    name: "",
+), (
+    flags: 1,
+    path: (132, 0, 0, 0, 0, 0),
+    group: "reverb",
+    name: "",
+), (
+    flags: 1,
+    path: (133, 0, 0, 0, 0, 0),
+    group: "reverb",
+    name: "",
+), (
+    flags: 1,
+    path: (134, 0, 0, 0, 0, 0),
+    group: "reverb",
+    name: "",
+), (
+    flags: 1,
+    path: (135, 0, 0, 0, 0, 0),
+    group: "reverb",
+    name: "",
+), (
+    flags: 1,
+    path: (136, 0, 0, 0, 0, 0),
+    group: "reverb",
+    name: "",
+), (
+    flags: 1,
+    path: (137, 0, 0, 0, 0, 0),
+    group: "reverb",
+    name: "",
+), (
+    flags: 1,
+    path: (138, 0, 0, 0, 0, 0),
+    group: "reverb",
+    name: "",
+), (
+    flags: 1,
+    path: (140, 0, 0, 0, 0, 0),
+    group: "reverb",
+    name: "",
+), (
+    flags: 1,
+    path: (141, 0, 0, 0, 0, 0),
+    group: "reverb",
+    name: "",
+), (
+    flags: 1,
+    path: (139, 0, 0, 0, 0, 0),
+    group: "reverb",
+    name: "",
+), (
+    flags: 1,
+    path: (252, 0, 0, 0, 0, 0),
+    group: "limiter",
+    name: "",
+), (
+    flags: 1,
+    path: (253, 0, 0, 0, 0, 0),
+    group: "limiter",
+    name: "",
+), (
+    flags: 1,
+    path: (254, 0, 0, 0, 0, 0),
+    group: "limiter",
+    name: "",
+), (
+    flags: 1,
+    path: (255, 0, 0, 0, 0, 0),
+    group: "limiter",
+    name: "",
+), (
+    flags: 1,
+    path: (112, 0, 0, 0, 0, 0),
+    group: "action",
+    name: "",
+), (
+    flags: 1,
+    path: (106, 0, 0, 0, 0, 0),
+    group: "action",
+    name: "",
+), (
+    flags: 1,
+    path: (109, 0, 0, 0, 0, 0),
+    group: "action",
+    name: "",
+), (
+    flags: 1,
+    path: (111, 0, 0, 0, 0, 0),
+    group: "action",
+    name: "",
+), (
+    flags: 1,
+    path: (122, 0, 0, 0, 0, 0),
+    group: "action",
+    name: "",
+), (
+    flags: 1,
+    path: (123, 0, 0, 0, 0, 0),
+    group: "action",
+    name: "",
+), (
+    flags: 1,
+    path: (125, 0, 0, 0, 0, 0),
+    group: "action",
+    name: "",
+), (
+    flags: 1,
+    path: (128, 0, 0, 0, 0, 0),
+    group: "action",
+    name: "",
+), (
+    flags: 3,
+    path: (280, 4096, 299, 0, 0, 0),
+    group: "output",
+    name: "bus_1_volume",
+), (
+    flags: 3,
+    path: (280, 4096, 300, 0, 0, 0),
+    group: "output",
+    name: "bus_1_pan",
+), (
+    flags: 1,
+    path: (99, 0, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (281, 0, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (282, 0, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (301, 285, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (301, 286, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (301, 287, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (302, 0, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (303, 0, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4096, 283, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4096, 285, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4096, 286, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4096, 287, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4096, 288, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4096, 289, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4096, 290, 4096, 291, 0),
+    group: "output",
+    name: "mic_1_bus_1_volume",
+), (
+    flags: 1,
+    path: (279, 4096, 290, 4096, 292, 0),
+    group: "output",
+    name: "mic_1_bus_1_pan",
+), (
+    flags: 1,
+    path: (279, 4097, 283, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4097, 285, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4097, 286, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4097, 287, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4097, 288, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4097, 289, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4097, 290, 4096, 291, 0),
+    group: "output",
+    name: "mic_2_bus_1_volume",
+), (
+    flags: 1,
+    path: (279, 4097, 290, 4096, 292, 0),
+    group: "output",
+    name: "mic_2_bus_1_pan",
+), (
+    flags: 1,
+    path: (279, 4098, 283, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4098, 285, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4098, 286, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4098, 287, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4098, 288, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4098, 289, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4098, 290, 4096, 291, 0),
+    group: "output",
+    name: "mic_3_bus_1_volume",
+), (
+    flags: 1,
+    path: (279, 4098, 290, 4096, 292, 0),
+    group: "output",
+    name: "mic_3_bus_1_pan",
+), (
+    flags: 1,
+    path: (279, 4099, 283, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4099, 285, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4099, 286, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4099, 287, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4099, 288, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4099, 289, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4099, 290, 4096, 291, 0),
+    group: "output",
+    name: "mic_4_bus_1_volume",
+), (
+    flags: 1,
+    path: (279, 4099, 290, 4096, 292, 0),
+    group: "output",
+    name: "mic_4_bus_1_pan",
+), (
+    flags: 1,
+    path: (279, 4100, 283, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4100, 285, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4100, 286, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4100, 287, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4100, 288, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4100, 289, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4100, 290, 4096, 291, 0),
+    group: "output",
+    name: "mic_5_bus_1_volume",
+), (
+    flags: 1,
+    path: (279, 4100, 290, 4096, 292, 0),
+    group: "output",
+    name: "mic_5_bus_1_pan",
+), (
+    flags: 1,
+    path: (279, 4101, 283, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4101, 285, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4101, 286, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4101, 287, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4101, 288, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4101, 289, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4101, 290, 4096, 291, 0),
+    group: "output",
+    name: "mic_6_bus_1_volume",
+), (
+    flags: 1,
+    path: (279, 4101, 290, 4096, 292, 0),
+    group: "output",
+    name: "mic_6_bus_1_pan",
+), (
+    flags: 1,
+    path: (279, 4102, 283, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4102, 285, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4102, 286, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4102, 287, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4102, 288, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4102, 289, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4102, 290, 4096, 291, 0),
+    group: "output",
+    name: "mic_7_bus_1_volume",
+), (
+    flags: 1,
+    path: (279, 4102, 290, 4096, 292, 0),
+    group: "output",
+    name: "mic_7_bus_1_pan",
+), (
+    flags: 1,
+    path: (279, 4103, 283, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4103, 285, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4103, 286, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4103, 287, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4103, 288, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4103, 289, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (279, 4103, 290, 4096, 291, 0),
+    group: "output",
+    name: "mic_8_bus_1_volume",
+), (
+    flags: 1,
+    path: (279, 4103, 290, 4096, 292, 0),
+    group: "output",
+    name: "mic_8_bus_1_pan",
+), (
+    flags: 1,
+    path: (98, 0, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (277, 0, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (100, 0, 0, 0, 0, 0),
+    group: "output",
+    name: "",
+), (
+    flags: 1,
+    path: (256, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (257, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (258, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (259, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (260, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (261, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (263, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (265, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (266, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (268, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (114, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (37, 0, 0, 0, 0, 0),
+    group: "notefx",
+    name: "",
+), (
+    flags: 1,
+    path: (42, 0, 0, 0, 0, 0),
+    group: "guitar",
+    name: "",
+), (
+    flags: 1,
+    path: (23, 0, 0, 0, 0, 0),
+    group: "guitar",
+    name: "",
+), (
+    flags: 1,
+    path: (130, 0, 0, 0, 0, 0),
+    group: "guitar",
+    name: "",
+), (
+    flags: 1,
+    path: (129, 0, 0, 0, 0, 0),
+    group: "guitar",
+    name: "",
+), (
+    flags: 1,
+    path: (131, 0, 0, 0, 0, 0),
+    group: "guitar",
+    name: "",
+)]

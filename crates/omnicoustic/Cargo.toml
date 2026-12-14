@@ -1,0 +1,30 @@
+[package]
+name = "omnicoustic"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "Small API over the recovered synthesis: open the instrument library, pick a preset, play or render notes"
+
+[dependencies]
+engine.workspace = true
+prepare.workspace = true
+effects.workspace = true
+library.workspace = true
+# The organ, as an instrument of the API (src/organ.rs).
+organ.workspace = true
+# The violin, as an instrument of the API (src/violin.rs), and the
+# resampler that brings it to the host's rate.
+violin.workspace = true
+dsp.workspace = true
+serde.workspace = true
+dirs = "7"
+process_path = "0.1"
+ron.workspace = true
+crossbeam-queue.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,18 @@
+[package]
+name = "library"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "Omnicoustic's instruments and presets: typed descriptions stored as RON"
+
+[dependencies]
+params.workspace = true
+serde.workspace = true
+ron.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

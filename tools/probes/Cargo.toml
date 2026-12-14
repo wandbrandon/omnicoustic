@@ -1,0 +1,14 @@
+[package]
+name = "probes"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "Read-only diagnostics over the instrument library: stage values, key preparation, preset features, the live MIDI path"
+
+# The library is empty: every probe is an example.
+[dev-dependencies]
+prepare.workspace = true
+omnicoustic.workspace = true
+
+[lints]
+workspace = true

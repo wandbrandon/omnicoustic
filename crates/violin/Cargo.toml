@@ -1,0 +1,25 @@
+[package]
+name = "violin"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "The violin engine: a bowed waveguide string with stick-slip friction, read from the reference violin's machine code"
+
+[dependencies]
+# One-pole and second-order sections, the equaliser design, the ring buffer
+# and the random generator.
+dsp.workspace = true
+# A violin's model and presets are files of the instrument library, and a
+# preset's room is one of its rooms.
+library.workspace = true
+serde.workspace = true
+ron.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+# The probe example writes its render as a WAV file.
+hound = "3.5"
+
+[lints]
+workspace = true

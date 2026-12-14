@@ -1,0 +1,170 @@
+0.37151927437641724
+5.2128798185941045
+10.6637641723356
+14.21641723356009
+17.57170068027211
+20.82249433106576
+24.67700680272109
+27.927800453514738
+32.28154195011338
+36.03156462585034
+40.78585034013606	gesture_mode=Bipolar
+44.43718820861678	gesture_mode=Bipolar
+47.98984126984127	gesture_mode=Bowing
+53.643900226757374	gesture_mode=Bowing
+59.199274376417236	gesture_mode=Bowing	bowing_sensitivity=0.0
+64.85333333333334	gesture_mode=Bowing	bowing_sensitivity=1.0
+70.50739229024943	bow_lift=On String
+74.06004535147393	bow_lift=On String
+78.81433106575965	bow_start=Up Bow
+82.36698412698414	keep_bow_direction=ON
+85.91963718820863	attack_control=Vel. Hard
+91.37052154195011	attack_control=Expression
+96.82140589569161	attack_control=Mix Vel. Expr.
+102.27229024943311	bow_pressure=0.0
+105.8249433106576	bow_pressure=1.0
+109.37759637188209	bow_pressure_accent=0.0
+112.93024943310658	bow_pressure_accent=1.0
+116.48290249433107	attack_ramp_speed=4.0
+120.03555555555556	attack_ramp_speed=10.0
+123.58820861678005	bow_pizz_position=0.04
+127.14086167800454	bow_pizz_position=0.16
+130.69351473922902	rosin=0.0
+134.24616780045352	rosin=1.0
+137.798820861678	bow_noise=0.0
+141.3514739229025	bow_noise=1.0
+144.90412698412698	dynamic_transitions=0.0
+148.45678004535148	dynamic_transitions=1.0
+152.00943310657595	interactive_bow_compensation=0.0
+155.56208616780046	interactive_bow_compensation=1.0
+159.11473922902493	random_bow_amount=0.0
+162.66739229024944	random_bow_amount=1.0
+166.2200453514739	string_resonance=0.0
+169.77269841269842	string_resonance=1.0
+173.3253514739229	open_strings=0.0
+176.8780045351474	open_strings=1.0
+180.43065759637187	bow_polyphony=Mono Poly Release
+185.1849433106576	bow_polyphony=Mono Poly Release
+188.7375963718821	bow_polyphony=Double
+193.4918820861678	bow_polyphony=Double
+197.04453514739228	bow_polyphony=Double/Hold
+201.798820861678	bow_polyphony=Double/Hold
+205.3514739229025	bow_polyphony=Auto
+210.1057596371882	bow_polyphony=Auto
+213.6584126984127	bow_polyphony=Double/Hold	double_hold_string_selection=Strings 4-3
+218.4126984126984	bow_polyphony=Double/Hold	double_hold_string_selection=Strings 2-1
+223.16698412698412	bow_polyphony=Auto	auto_poly_detection_time=10.0
+227.92126984126983	bow_polyphony=Auto	auto_poly_detection_time=31.0
+232.67555555555555	mono_crossstring_muting=1 sem
+236.22820861678005	mono_crossstring_muting=Exclude Harm
+239.78086167800453	mono_crossstring_muting=All
+243.33351473922903	alternate_fingering=Near the Bridge
+248.1748752834467	alternate_fingering=Near the Bridge
+251.7275283446712	alternate_fingering=Near the Nut + Open
+256.5688888888889	alternate_fingering=Near the Nut + Open
+260.1215419501134	strings_model=Virtual Adaptive Resizing (Mono)
+264.96290249433105	strings_model=Virtual Adaptive Resizing (Mono)
+268.5155555555556	strings_model=Virtual Adaptive Resizing (Mono)
+271.7663492063492	strings_model=Virtual Adaptive Resizing (Mono)	play_mode=Pizzicato
+276.3174603174603	strings_model=Virtual Adaptive Resizing (Mono)	play_mode=Col Legno
+280.86857142857144	strings_model=Virtual Adaptive Resizing (Mono)	bow_polyphony=Double/Hold
+285.70993197278915	advanced_legato=OFF
+289.2625850340136	advanced_legato=OFF
+292.51337868480726	advanced_legato=From 5th
+296.06603174603174	advanced_legato=From 5th
+299.3168253968254	staccato_interval_time=31.0
+303.67056689342405	note_off_velocity_if_supported=OFF
+308.02430839002267	expression_string_release_muting=OFF
+311.5769614512472	wind_controller_release_mode=ON
+314.9322448979592	breath_ctrl_mode=ON
+318.4848979591837	random_finger=0.0
+321.8401814058957	random_finger=1.0
+325.1954648526077	portamento_max_time=OFF
+328.4462585034014	portamento_max_time=4.0
+331.69705215419503	portamsplit_ratio=5.0
+334.9478458049887	portamsplit_ratio=95.0
+338.1986394557823	portamento_control=CC	portamento_time=0.2
+341.44943310657595	portamento_control=CC	portamento_time=1.0
+344.70022675736965	vibrato_rate_hz=3.0
+348.55473922902496	vibrato_rate_hz=9.0
+352.4092517006803	vibr_rand_rate=0.0
+356.2637641723356	vibr_rand_rate=20.0
+360.11827664399095	vibrato_fade_in_ms=100.0
+363.97278911564626	vibrato_fade_in_ms=1000.0
+367.8273015873016	harmonics=2
+371.7804988662132	harmonics=3
+375.7336961451247	harmonics=4 Control
+379.68689342403627	harmonics=4 Control	harmonics_4_control=1.0
+383.6400907029479	harmonics=4 Control	harmonics_4_control=5.0
+387.5932879818594	tremolo_mode=Hz	tremolo=Slow
+390.9485714285714	tremolo_mode=Hz	tremolo=Fast
+394.30385487528343	tremolo_mode=Sync/Acc	tremolo=Slow
+397.6591383219955	tremolo_mode=Sync/Acc	tremolo=Fast
+401.0144217687075	tremolo_mode=Sync	tremolo=Slow
+404.3697052154195	tremolo_mode=Sync	tremolo=Fast
+407.7249886621315	tremolo=Fast	tremolo_mode=Hz	tremolo_min_speed=5.0
+411.08027210884353	tremolo=Fast	tremolo_mode=Hz	tremolo_min_speed=11.0
+414.43555555555554	sordino=ON
+417.98820861678007	play_mode=Pizzicato
+422.53931972789115	play_mode=Pizzicato
+426.09197278911563	play_mode=Pizzicato	pizz_c_legno_poly=Mono String Crossing
+430.64308390022677	play_mode=Pizzicato	pizz_c_legno_control=Expression
+435.19419501133785	play_mode=Pizzicato	pizz_c_legno_tone=0.0
+439.745306122449	play_mode=Pizzicato	pizz_c_legno_tone=1.0
+444.2964172335601	play_mode=Col Legno
+448.8475283446712	play_mode=Col Legno
+452.4001814058957	play_mode=Col Legno	pizz_c_legno_poly=Mono String Crossing
+456.95129251700683	play_mode=Col Legno	pizz_c_legno_control=Expression
+461.5024036281179	play_mode=Col Legno	pizz_c_legno_tone=0.0
+466.05351473922906	play_mode=Col Legno	pizz_c_legno_tone=1.0
+470.60462585034014	play_mode=Pizzicato	bow_pizz_position=0.04
+475.1557369614513	play_mode=Pizzicato	bow_pizz_position=0.16
+479.70684807256237	play_mode=Pizzicato	pizzicato_fingerboard_interference=-1.0
+484.2579591836735	play_mode=Pizzicato	pizzicato_fingerboard_interference=1.0
+488.8090702947846	master_tune=415.0
+492.1643537414966	master_tune=466.0
+495.5196371882086	transpose=-12.0
+499.07229024943314	transpose=12.0
+502.6249433106576	pitch_bend_up=12.0	pitch_bend_down=7.0
+505.87573696145125	temperament=-100.0
+510.71709750566896	temperament=100.0
+515.5584580498867	micro_tuning_c_sharp=ON	micro_tuning_c_sharp_value=-50.0	micro_tuning_f=ON	micro_tuning_f_value=40.0
+520.3998185941043	root=D	micro_tuning_c=ON	micro_tuning_c_value=50.0	micro_tuning_g=ON	micro_tuning_g_value=-30.0
+525.241179138322	maqam=ON	root=D	micro_tuning_d=ON	micro_tuning_d_value=50.0	micro_tuning_a=ON	micro_tuning_a_value=-30.0
+530.0825396825397	transpose=2.0	micro_tuning_c=ON	micro_tuning_c_value=50.0	micro_tuning_g=ON	micro_tuning_g_value=-30.0
+534.9239002267574	string_tuning=D#2
+539.765260770975	string_tuning=B2
+544.6066213151928	strings_3_4_interval=4th
+549.4479818594104	strings_2_3_interval=4th
+554.2893424036281	strings_1_2_interval=4th
+559.1307029478459	timbral_correction=ON
+562.6833560090703	timbral_correction=ON	harmonic_a_gain_db=8.0	harmonic_b_gain_db=-8.0
+566.2360090702948	eq_enabled=ON	eq_low_gain_db=6.0	eq_mid_gain_db=-6.0	eq_mid_freq_hz=2000.0	eq_high_gain_db=6.0
+569.7886621315192	early_reflection_gain=0.0
+573.3413151927438	early_reflection_gain=1.0
+576.8939682539683	reverb_mix=0.0
+580.4466213151927	reverb_mix=36.0
+583.9992743764172	reverb_mix=36.0	reverb_time_s=0.3
+587.5519274376418	reverb_mix=36.0	reverb_time_s=0.7
+591.1045804988662	main_volume_processing=Post Room
+594.6572335600907	pan_pot=-99.0
+598.2098866213151	pan_pot=99.0
+601.7625396825397	pan_pot=60.0	pan_pot_type=Dyn 1
+605.3151927437642	pan_pot=60.0	pan_pot_type=Dyn 2
+608.8678458049886	pan_pot=60.0	pan_pot_type=Balance
+612.4204988662132	timbral_correction=ON	harm_a=1.0	harm_b=5.0	harmonic_a_gain_db=8.0	harmonic_b_gain_db=8.0
+615.9731519274377	breath_ctrl_mode=ON	breath_ctrl_attack_sens=4.0
+619.5258049886621	midi_channel=3
+623.0784580498866	midi_profile=MPE	midi_channel=3
+626.6311111111111	midi_profile=MPE
+630.1837641723356	midi_profile=MPE
+633.4345578231292	ks_octave=C 1
+654.1873922902495	ks_octave=C 1
+668.3399546485261	ks_octave=C 1
+687.6937868480726	ks_octave=C 1
+692.349387755102	ks_octave=C 1	manual_bowing_keyswitch=Bow Change
+697.0049886621315	ks_octave=C 1	ks_velocity_remap=0.0
+701.5560997732426	ks_octave=C 1	ks_velocity_remap=1.0
+706.1072108843538	manual_bowing_sustain_note=Tremolo
+710.7628117913832
+715.4184126984127

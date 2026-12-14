@@ -1,0 +1,91 @@
+[(
+    kind: KeyRelease,
+    key: 0,
+    gain: 1.0,
+    file: "00-key-release-0.wav",
+), (
+    kind: PedalDown,
+    key: 0,
+    gain: 1.0,
+    file: "01-pedal-down-0.wav",
+), (
+    kind: PedalUp,
+    key: 0,
+    gain: 1.0,
+    file: "02-pedal-up-0.wav",
+), (
+    kind: Rattle,
+    key: 0,
+    gain: 1.0,
+    file: "03-rattle-0.wav",
+), (
+    kind: Head,
+    key: 0,
+    gain: 56508.38,
+    file: "04-head-0.wav",
+), (
+    kind: Onset,
+    key: 38,
+    gain: 1.0,
+    file: "05-onset-38.wav",
+), (
+    kind: Onset,
+    key: 41,
+    gain: 1.0,
+    file: "06-onset-41.wav",
+), (
+    kind: Onset,
+    key: 45,
+    gain: 1.0,
+    file: "07-onset-45.wav",
+), (
+    kind: Onset,
+    key: 48,
+    gain: 1.0,
+    file: "08-onset-48.wav",
+), (
+    kind: Onset,
+    key: 53,
+    gain: 1.0,
+    file: "09-onset-53.wav",
+), (
+    kind: Onset,
+    key: 55,
+    gain: 1.0,
+    file: "10-onset-55.wav",
+), (
+    kind: Onset,
+    key: 60,
+    gain: 1.0,
+    file: "11-onset-60.wav",
+), (
+    kind: Onset,
+    key: 65,
+    gain: 1.0,
+    file: "12-onset-65.wav",
+), (
+    kind: Onset,
+    key: 71,
+    gain: 1.0,
+    file: "13-onset-71.wav",
+), (
+    kind: Onset,
+    key: 76,
+    gain: 1.0,
+    file: "14-onset-76.wav",
+), (
+    kind: Onset,
+    key: 83,
+    gain: 1.0,
+    file: "15-onset-83.wav",
+), (
+    kind: Onset,
+    key: 86,
+    gain: 1.0,
+    file: "16-onset-86.wav",
+), (
+    kind: Onset,
+    key: 91,
+    gain: 1.0,
+    file: "17-onset-91.wav",
+)]

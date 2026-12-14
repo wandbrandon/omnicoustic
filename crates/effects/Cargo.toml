@@ -1,0 +1,28 @@
+[package]
+name = "effects"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "The audio effects, and the three-slot rack that runs them"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+dsp.workspace = true
+library.workspace = true
+smallvec.workspace = true
+physics.workspace = true
+realfft.workspace = true
+rustfft.workspace = true
+# The priority of the convolver's helper thread.
+threads.workspace = true
+thiserror.workspace = true
+fearless_simd.workspace = true
+fearless_simd_macros.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,46 @@
+[package]
+name = "omnicoustic-plugin"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "Omnicoustic as a CLAP instrument plugin, wrapped as VST3 and Audio Unit v2"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = ["gpui-editor"]
+gpui-editor = ["dep:editor", "dep:gpui-kit"]
+
+[dependencies]
+omnicoustic.workspace = true
+# The window, the standalone app's too (macOS).
+editor = { workspace = true, optional = true }
+gpui-kit = { workspace = true, optional = true }
+# The plugin is CLAP (clack: safe wrappers over the CLAP API, no framework).
+clack-plugin = "0.2"
+clack-extensions = { version = "0.2", features = ["clack-plugin", "audio-ports", "gui", "note-ports", "params", "raw-window-handle_06", "state"] }
+# free-audio's clap-wrapper, compiled with `cc`: the same binary also exports
+# the VST3 and Audio Unit v2 entry points, both wrapping the CLAP plugin.
+clap-wrapper = "0.3.1"
+crossbeam-queue.workspace = true
+ron.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+# The plugin loaded through the CLAP interface, as hosts load it (tests/host.rs).
+clack-host = { version = "0.2", features = ["clack-plugin"] }
+clack-extensions = { version = "0.2", features = ["clack-host", "audio-ports", "gui", "note-ports", "params", "raw-window-handle_06", "state"] }
+
+[target.'cfg(target_os = "macos")'.dev-dependencies]
+# AppKit for examples/embed_host.rs, a host window for the GPUI editor.
+cocoa = "0.27"
+objc = "0.2"
+
+[[example]]
+name = "embed_host"
+required-features = ["gpui-editor"]
+
+[lints]
+workspace = true
