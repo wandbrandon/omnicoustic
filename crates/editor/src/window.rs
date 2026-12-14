@@ -12,7 +12,12 @@ use crate::model::{self, Model, Pedal};
 use crate::paint::{self, hex};
 use crate::sound::{Chosen, Sound, Status};
 use crate::stage::{self, Angle, Camera, Fit, Look, Mic, Orbit, Pedals, Prim, Rings, Shot, View};
-use crate::{GROUND, MUTED, TEXT, YELLOW as YELLOW_HEX, glass, loudness};
+use crate::{GROUND, MUTED, PANEL, TEXT, YELLOW as YELLOW_HEX, glass, loudness};
+use gpui_kit::component::Selectable;
+use gpui_kit::component::input::{Input, InputEvent, InputState};
+use gpui_kit::component::popover::Popover as KitPopover;
+use gpui_kit::component::scroll::Scrollbar;
+use gpui_kit::component::{VirtualListScrollHandle, v_virtual_list};
 use gpui_kit::prelude::FluentBuilder;
 use gpui_kit::*;
 use omnicoustic::parameters::Kind;
@@ -44,6 +49,29 @@ const WIDE_EFFECT: f32 = 236.;
 /// The space between nodes along the chain.
 const NODE_GAP: f32 = 28.;
 const ADD_MENU_WIDTH: f32 = 300.;
+/// The library's instruments: a card's size, the gap around them, a family's heading and the room above it.
+const CARD_WIDTH: f32 = 190.;
+const CARD_HEIGHT: f32 = 64.;
+const CARD_GAP: f32 = 4.;
+const HEADING: f32 = 22.;
+const FAMILY_GAP: f32 = 16.;
+/// The library's presets: the column's width, a row's height with the gap under it, and a heading's.
+const PRESET_LIST: f32 = 240.;
+const PRESET_ROW: f32 = 32.;
+const PRESET_HEADING: f32 = 20.;
+const PRESET_GAP: f32 = 12.;
+
+/// A row of the library's instruments: a family's heading (the first has nothing above it), or cards.
+enum Shelf {
+    Heading(crate::catalog::Family, bool),
+    Cards(Vec<usize>),
+}
+
+/// A row of the library's presets: a heading (with room above it if something is), or a preset and its label.
+enum PresetRow {
+    Heading(&'static str, bool),
+    Preset(Chosen, String),
+}
 /// The instruments' case, new and worn.
 const BODY: [f32; 3] = [62., 58., 54.];
 const WORN: [f32; 3] = [74., 64., 54.];
@@ -139,12 +167,20 @@ pub(crate) enum Popover {
 }
 
 impl Popover {
-    /// Whether `other` is this one (the same strip's, for a model menu).
-    fn is(&self, other: &Popover) -> bool {
-        match (self, other) {
-            (Popover::MicModels(a), Popover::MicModels(b)) => a == b,
-            _ => std::mem::discriminant(self) == std::mem::discriminant(other),
-        }
+    fn is_library(&self) -> bool {
+        matches!(self, Popover::Library)
+    }
+
+    fn is_help(&self) -> bool {
+        matches!(self, Popover::Help)
+    }
+
+    fn is_add_menu(&self) -> bool {
+        matches!(self, Popover::AddMenu(_))
+    }
+
+    fn is_mic_models(&self) -> bool {
+        matches!(self, Popover::MicModels(_))
     }
 }
 
@@ -794,6 +830,11 @@ pub struct Omni {
     pub(crate) registers: Vec<bool>,
     pub(crate) octave: i32,
     pub(crate) popover: Popover,
+    /// The add menu's search field, made when it is first opened, and what it tells the menu.
+    add_input: Option<(Entity<InputState>, Subscription)>,
+    /// How far the library's instruments and presets are scrolled.
+    library_scroll: VirtualListScrollHandle,
+    preset_scroll: VirtualListScrollHandle,
     pub(crate) shown: Shown,
     /// Where the chain last put each node, so moving it along keeps the hand's moves.
     chain_x: [f32; NODES],
@@ -903,6 +944,9 @@ impl Omni {
             registers: vec![true, true, false],
             octave: 0,
             popover: Popover::None,
+            add_input: None,
+            library_scroll: VirtualListScrollHandle::new(),
+            preset_scroll: VirtualListScrollHandle::new(),
             shown: Shown { generation: sound.loaded(), ..Shown::default() },
             chain_x: [0.; NODES],
             width: 1440.,
@@ -1059,16 +1103,30 @@ impl Omni {
         self.mics_now.clear();
     }
 
-    /// Opens a popover, or closes it if it is the one open.
-    fn toggle_popover(&mut self, popover: Popover) {
-        self.popover = if self.popover.is(&popover) { Popover::None } else { popover };
-    }
-
     /// The add menu, if it is open.
     pub(crate) fn add_menu(&self) -> Option<&AddMenu> {
         match &self.popover {
             Popover::AddMenu(menu) => Some(menu),
             _ => None,
+        }
+    }
+
+    /// The add menu's search field, made when the menu is first open, and set to
+    /// what the menu says is typed: what it says follows what is typed.
+    fn make_add_input(&mut self, window: &mut Window, cx: &mut Context<Self>) {
+        let Some(typed) = self.add_menu().map(|menu| menu.query.clone()) else { return };
+        let (input, _) = self.add_input.get_or_insert_with(|| {
+            let input = cx.new(|cx| InputState::new(window, cx).placeholder("Type to search"));
+            let follow = cx.subscribe(&input, |this, input, event: &InputEvent, cx| {
+                if let (InputEvent::Change, Popover::AddMenu(menu)) = (event, &mut this.popover) {
+                    menu.query = input.read(cx).value().to_string();
+                    cx.notify();
+                }
+            });
+            (input, follow)
+        });
+        if input.read(cx).value() != typed {
+            input.update(cx, |input, cx| input.set_value(typed, window, cx));
         }
     }
 
@@ -1700,27 +1758,11 @@ impl Omni {
             return;
         }
         let key = ks.key.as_str();
-        if let Popover::AddMenu(menu) = &mut self.popover {
-            // What the add menu takes stays from a host, if there is one.
-            cx.stop_propagation();
-            // Typing narrows it.
-            if key != "escape" {
-                match key {
-                    "backspace" => {
-                        menu.query.pop();
-                    }
-                    _ => {
-                        if let Some(typed) = &ks.key_char {
-                            menu.query.push_str(typed);
-                        }
-                    }
-                }
-                cx.notify();
-                return;
-            }
+        // The add menu's search field takes what is typed.
+        if self.add_menu().is_some() {
+            return;
         }
         match key {
-            "escape" => self.popover = Popover::None,
             "delete" | "backspace" => {
                 if let Some(node) =
                     self.graph.selected.filter(|n| self.graph.nodes[*n].present && self.graph.nodes[*n].removable)
@@ -1780,7 +1822,36 @@ pub(crate) fn label(s: &str, size: f32, c: u32) -> Div {
 }
 
 fn popover_panel(d: Div) -> Div {
-    glass(d, 16.).bg(hex(0x35312D, 0.97))
+    glass(d, 16.).bg(hex(PANEL, 0.97))
+}
+
+/// A point of the window a Kit popover hangs from: it takes no room.
+#[derive(IntoElement)]
+struct Spot;
+
+impl Selectable for Spot {
+    fn selected(self, _: bool) -> Self {
+        self
+    }
+
+    fn is_selected(&self) -> bool {
+        false
+    }
+}
+
+impl RenderOnce for Spot {
+    fn render(self, _: &mut Window, _: &mut App) -> impl IntoElement {
+        div()
+    }
+}
+
+/// A handler that changes the window, for what the Kit draws outside of it.
+fn act<E: 'static>(
+    me: &Entity<Omni>,
+    change: impl Fn(&mut Omni, &mut Context<Omni>) + 'static,
+) -> impl Fn(&E, &mut Window, &mut App) + 'static {
+    let me = me.clone();
+    move |_, _, cx| me.update(cx, |this, cx| change(this, cx))
 }
 
 /// A soft button that is on or off.
@@ -1854,6 +1925,58 @@ impl Omni {
         tag(&self.layout, name.into())
     }
 
+    /// A Kit popover over the window, hanging from `at` by its `anchor` corner,
+    /// open while `is` says the window's popover is this kind. A press outside it
+    /// or Escape closes it, and the window's popover with it.
+    fn popover_at(
+        &self,
+        id: &'static str,
+        at: Point<Pixels>,
+        anchor: Anchor,
+        is: fn(&Popover) -> bool,
+        cx: &mut Context<Self>,
+    ) -> KitPopover {
+        let me = cx.entity();
+        KitPopover::new(id)
+            .anchor(anchor)
+            .offset(px(0.))
+            .appearance(false)
+            .open(is(&self.popover))
+            .trigger(Spot)
+            .trigger_style(StyleRefinement::default().absolute().left(at.x).top(at.y))
+            .on_open_change(move |open, _, cx| {
+                if !open {
+                    me.update(cx, |this, cx| {
+                        if is(&this.popover) {
+                            this.popover = Popover::None;
+                            cx.notify();
+                        }
+                    });
+                }
+            })
+    }
+
+    /// A press on the button of a popover: opens it. When it was open the press
+    /// has already closed it, as one outside it, and stays that.
+    fn opens(
+        &self,
+        is: impl Fn(&Popover) -> bool,
+        cx: &mut Context<Self>,
+        make: impl Fn(&MouseDownEvent) -> Popover + 'static,
+    ) -> impl Fn(&MouseDownEvent, &mut Window, &mut App) + 'static {
+        let was_open = is(&self.popover);
+        let me = cx.entity();
+        move |e, _, cx| {
+            if !was_open {
+                me.update(cx, |this, cx| {
+                    this.popover = make(e);
+                    cx.notify();
+                });
+            }
+            cx.stop_propagation();
+        }
+    }
+
     fn accent_hsla(&self, a: f32) -> Hsla {
         hex(YELLOW_HEX, a)
     }
@@ -1912,24 +2035,15 @@ impl Omni {
                     )
                     .child(div().text_size(px(13.)).text_color(hex(MUTED, 1.)).whitespace_nowrap().child(preset))
                     .child(self.at("capsule:name"))
-                    .on_click(cx.listener(|this, _, _, cx| {
-                        this.toggle_popover(Popover::Library);
-                        cx.notify();
-                    })),
+                    .on_mouse_down(MouseButton::Left, self.opens(Popover::is_library, cx, |_| Popover::Library)),
             )
             .child(div().w(px(1.)).h(px(16.)).mx(px(6.)).bg(hex(0xFFFFFF, 0.12)))
-            .child(
-                icon_button("add", ICON_ADD, self.add_menu().is_some())
-                    .child(self.at("icon:add"))
-                    .on_mouse_down(MouseButton::Left, |_, _, cx| cx.stop_propagation())
-                    .on_click(cx.listener(|this, e: &ClickEvent, _, cx| {
-                        this.toggle_popover(Popover::AddMenu(AddMenu::new(
-                            point(e.position().x, px(TITLE_BAR + 6.)),
-                            None,
-                        )));
-                        cx.notify();
-                    })),
-            )
+            .child(icon_button("add", ICON_ADD, self.add_menu().is_some()).child(self.at("icon:add")).on_mouse_down(
+                MouseButton::Left,
+                self.opens(Popover::is_add_menu, cx, |e| {
+                    Popover::AddMenu(AddMenu::new(point(e.position.x, px(TITLE_BAR + 6.)), None))
+                }),
+            ))
             .child(icon_button("save", ICON_SAVE, false).child(self.at("icon:save")).on_click(cx.listener(
                 |this, _, _, cx| {
                     this.save();
@@ -1958,10 +2072,7 @@ impl Omni {
             .child(
                 icon_button("help", ICON_HELP, matches!(self.popover, Popover::Help))
                     .child(self.at("icon:help"))
-                    .on_click(cx.listener(|this, _, _, cx| {
-                        this.toggle_popover(Popover::Help);
-                        cx.notify();
-                    })),
+                    .on_mouse_down(MouseButton::Left, self.opens(Popover::is_help, cx, |_| Popover::Help)),
             )
             .child(div().flex_1())
             .child(self.status())
@@ -2931,55 +3042,70 @@ impl Omni {
         self.effect_frame(on, self.tail_view().size_full().into_any_element(), switch_view, knobs, s, open)
     }
 
-    /// The list of what can be added, where it was asked for.
-    fn add_menu_view(&self, cx: &mut Context<Self>) -> Option<impl IntoElement + use<>> {
-        let menu = self.add_menu()?;
-        let query = menu.query.to_lowercase();
-        let items: Vec<Item> =
-            self.addable(menu.after).into_iter().filter(|item| item.name().to_lowercase().contains(&query)).collect();
-        let row = |item: Item| {
-            div()
-                .id(SharedString::from(format!("add-{}", item.name())))
-                .relative()
-                .w_full()
-                .h(px(28.))
-                .px(px(10.))
-                .flex()
-                .items_center()
-                .rounded(px(7.))
-                .cursor_pointer()
-                .hover(|d| d.bg(hex(0xFFFFFF, 0.09)))
-                .text_size(px(13.))
-                .text_color(hex(TEXT, 1.))
-                .child(item.name())
-                .child(self.at(format!("add:{}", item.name())))
-                .on_mouse_down(
-                    MouseButton::Left,
-                    cx.listener(move |this, e: &MouseDownEvent, _, cx| {
-                        if let Popover::AddMenu(menu) = &mut this.popover {
-                            menu.placing = Some(Placing { item, from: e.position, to: e.position });
-                        }
-                        cx.stop_propagation();
-                        cx.notify();
-                    }),
+    /// The list of what can be added, where it was asked for: a search field
+    /// over the items, which can be clicked or dragged out onto a wire.
+    fn add_menu_popover(&self, cx: &mut Context<Self>) -> KitPopover {
+        let me = cx.entity();
+        let layout = self.layout.clone();
+        let (left, top) = match self.add_menu() {
+            Some(menu) => {
+                let count = self.add_items(menu).len();
+                let full = self.rack().len() >= EFFECT_SLOTS;
+                let height = 92. + 28. * count as f32 + if full { 22. } else { 0. };
+                (
+                    f32::from(menu.at.x).min(self.width - ADD_MENU_WIDTH - 16.).max(8.),
+                    f32::from(menu.at.y).min(self.height - height - 8.).max(TITLE_BAR + 6.),
                 )
+            }
+            None => (0., 0.),
         };
-        let full = self.rack().len() >= EFFECT_SLOTS;
-        let left = f32::from(menu.at.x).min(self.width - ADD_MENU_WIDTH - 16.).max(8.);
-        let height = 92. + 28. * items.len() as f32 + if full { 22. } else { 0. };
-        let top = f32::from(menu.at.y).min(self.height - height - 8.).max(TITLE_BAR + 6.);
-        Some(
+        let input = self.add_input.as_ref().map(|(input, _)| input.clone());
+        let mut popover =
+            self.popover_at("addmenu", point(px(left), px(top)), Anchor::TopLeft, Popover::is_add_menu, cx);
+        if let Some(input) = &input {
+            popover = popover.track_focus(&input.focus_handle(cx));
+        }
+        popover.content(move |_, _, cx| {
+            let (Some(input), Some(menu)) = (&input, me.read(cx).add_menu()) else { return div() };
+            let this = me.read(cx);
+            let full = this.rack().len() >= EFFECT_SLOTS;
+            let row = |item: Item| {
+                let me = me.clone();
+                div()
+                    .id(SharedString::from(format!("add-{}", item.name())))
+                    .relative()
+                    .w_full()
+                    .h(px(28.))
+                    .px(px(10.))
+                    .flex()
+                    .items_center()
+                    .rounded(px(7.))
+                    .cursor_pointer()
+                    .hover(|d| d.bg(hex(0xFFFFFF, 0.09)))
+                    .text_size(px(13.))
+                    .text_color(hex(TEXT, 1.))
+                    .child(item.name())
+                    .child(tag(&layout, format!("add:{}", item.name()).into()))
+                    .on_mouse_down(MouseButton::Left, move |e: &MouseDownEvent, _, cx| {
+                        me.update(cx, |this, cx| {
+                            if let Popover::AddMenu(menu) = &mut this.popover {
+                                menu.placing = Some(Placing { item, from: e.position, to: e.position });
+                            }
+                            cx.notify();
+                        });
+                        cx.stop_propagation();
+                    })
+            };
+            let note = |text: &'static str| {
+                div().px(px(10.)).pt(px(4.)).text_size(px(11.)).text_color(hex(MUTED, 1.)).child(text)
+            };
             popover_panel(div())
-                .absolute()
-                .left(px(left))
-                .top(px(top))
                 .w(px(ADD_MENU_WIDTH))
                 .p(px(8.))
                 .flex()
                 .flex_col()
                 .gap(px(2.))
-                .occlude()
-                .child(self.at("addmenu"))
+                .child(tag(&layout, "addmenu".into()))
                 .child(
                     div()
                         .h(px(28.))
@@ -2989,33 +3115,19 @@ impl Omni {
                         .rounded(px(7.))
                         .bg(hex(0, 0.24))
                         .text_size(px(13.))
-                        .text_color(hex(if menu.query.is_empty() { MUTED } else { TEXT }, 1.))
-                        .child(if menu.query.is_empty() {
-                            "Type to search".to_string()
-                        } else {
-                            format!("{}▏", menu.query)
-                        }),
+                        .text_color(hex(TEXT, 1.))
+                        .child(Input::new(input).appearance(false).bordered(false).focus_bordered(false)),
                 )
-                .children(items.into_iter().map(row))
-                .when(full, |d| {
-                    d.child(
-                        div()
-                            .px(px(10.))
-                            .pt(px(4.))
-                            .text_size(px(11.))
-                            .text_color(hex(MUTED, 1.))
-                            .child("The rack holds three effects: remove one to add another."),
-                    )
-                })
-                .child(
-                    div()
-                        .px(px(10.))
-                        .pt(px(4.))
-                        .text_size(px(11.))
-                        .text_color(hex(MUTED, 1.))
-                        .child("Click to add, or drag onto a wire."),
-                ),
-        )
+                .children(this.add_items(menu).into_iter().map(row))
+                .when(full, |d| d.child(note("The rack holds three effects: remove one to add another.")))
+                .child(note("Click to add, or drag onto a wire."))
+        })
+    }
+
+    /// What the add menu offers: what can be added there, narrowed by what was typed.
+    fn add_items(&self, menu: &AddMenu) -> Vec<Item> {
+        let query = menu.query.to_lowercase();
+        self.addable(menu.after).into_iter().filter(|item| item.name().to_lowercase().contains(&query)).collect()
     }
 
     /// What is being dragged out of the add menu, under the pointer.
@@ -3272,9 +3384,15 @@ impl Omni {
                     .text_color(hex(TEXT, 1.))
                     .child(mics::model_name(r.model))
                     .child(self.at(tag("menu")))
-                    .on_mouse_down(MouseButton::Left, |_, _, cx| cx.stop_propagation())
+                    .on_mouse_down(
+                        MouseButton::Left,
+                        self.opens(
+                            move |p| matches!(p, Popover::MicModels(open) if *open == slot),
+                            cx,
+                            move |_| Popover::MicModels(slot),
+                        ),
+                    )
                     .on_click(cx.listener(move |this, _, _, cx| {
-                        this.toggle_popover(Popover::MicModels(slot));
                         this.shown.mic_sel = slot;
                         cx.notify();
                     })),
@@ -3543,7 +3661,6 @@ impl Omni {
                     )
                     .child(self.open_mixer(cx)),
             )
-            .children(self.model_menu(cx))
             .into_any_element()
     }
 
@@ -3794,140 +3911,254 @@ impl Omni {
     }
 
     /// The model menu of a strip, above the mixer.
-    fn model_menu(&self, cx: &mut Context<Self>) -> Option<impl IntoElement + use<>> {
-        let Popover::MicModels(slot) = self.popover else { return None };
-        let setup = &self.sound.preset()?.microphones;
-        let current = setup.mics.get(slot)?.model;
-        let line_outs = self
-            .sound
-            .factory_mics()
-            .is_some_and(|f| f.mics.iter().any(|m| omnicoustic::mic_setup::model(m).is_pickup()));
-        let row = |id: u32, name: &'static str| {
-            let on = id == current;
-            div()
-                .id(SharedString::from(format!("menu-{id}")))
-                .relative()
-                .w(px(150.))
-                .h(px(26.))
-                .px(px(10.))
-                .flex()
-                .items_center()
-                .rounded(px(6.))
-                .cursor_pointer()
-                .text_size(px(12.))
-                .when(on, |d| d.bg(self.accent_hsla(0.2)))
-                .hover(|d| d.bg(hex(0xFFFFFF, 0.09)))
-                .text_color(hex(TEXT, 1.))
-                .child(name)
-                .child(self.at(format!("menu:{id}")))
-                .on_click(cx.listener(move |this, _, _, cx| {
-                    this.sound.edit_mics(|s| s.mics[slot].model = id);
-                    this.popover = Popover::None;
-                    this.commit();
-                    cx.notify();
-                }))
-        };
-        let models = mics::MODELS.iter().copied().chain(if line_outs { mics::LINE_OUTS.to_vec() } else { Vec::new() });
-        Some(
+    fn model_menu(&self, cx: &mut Context<Self>) -> KitPopover {
+        let me = cx.entity();
+        let layout = self.layout.clone();
+        let slot = if let Popover::MicModels(slot) = self.popover { slot } else { 0 };
+        self.popover_at(
+            "micmenu",
+            point(px(self.width - 14.), px(self.height - 60.)),
+            Anchor::BottomRight,
+            Popover::is_mic_models,
+            cx,
+        )
+        .content(move |_, _, cx| {
+            let this = me.read(cx);
+            let Some(setup) = this.sound.preset().map(|p| &p.microphones) else { return div() };
+            let current = setup.mics.get(slot).map_or(0, |m| m.model);
+            let line_outs = this
+                .sound
+                .factory_mics()
+                .is_some_and(|f| f.mics.iter().any(|m| omnicoustic::mic_setup::model(m).is_pickup()));
+            let accent = this.accent_hsla(0.2);
+            let models =
+                mics::MODELS.iter().copied().chain(if line_outs { mics::LINE_OUTS.to_vec() } else { Vec::new() });
+            let row = |id: u32, name: &'static str| {
+                div()
+                    .id(SharedString::from(format!("menu-{id}")))
+                    .relative()
+                    .w(px(150.))
+                    .h(px(26.))
+                    .px(px(10.))
+                    .flex()
+                    .items_center()
+                    .rounded(px(6.))
+                    .cursor_pointer()
+                    .text_size(px(12.))
+                    .when(id == current, |d| d.bg(accent))
+                    .hover(|d| d.bg(hex(0xFFFFFF, 0.09)))
+                    .text_color(hex(TEXT, 1.))
+                    .child(name)
+                    .child(tag(&layout, format!("menu:{id}").into()))
+                    .on_click(act(&me, move |this, cx| {
+                        this.sound.edit_mics(|s| s.mics[slot].model = id);
+                        this.popover = Popover::None;
+                        this.commit();
+                        cx.notify();
+                    }))
+            };
             popover_panel(div())
-                .absolute()
-                .right(px(14.))
-                .bottom(px(60.))
                 .w(px(486.))
                 .p(px(9.))
                 .flex()
                 .flex_wrap()
                 .gap(px(2.))
-                .occlude()
-                .child(self.at("micmenu"))
-                .children(models.map(|(id, name)| row(id, name))),
-        )
+                .child(tag(&layout, "micmenu".into()))
+                .children(models.map(|(id, name)| row(id, name)))
+        })
     }
 
-    fn library(&self, cx: &mut Context<Self>) -> Option<impl IntoElement + use<>> {
-        if !matches!(self.popover, Popover::Library) {
-            return None;
-        }
-        let mut list =
-            div().id("library-list").flex_1().min_h(px(0.)).overflow_y_scroll().flex().flex_col().gap(px(16.));
+    /// The library: the instruments by family, and the current instrument's presets.
+    fn library(&self, cx: &mut Context<Self>) -> KitPopover {
+        let me = cx.entity();
+        let layout = self.layout.clone();
+        self.popover_at("library", point(px(88.), px(TITLE_BAR + 6.)), Anchor::TopLeft, Popover::is_library, cx)
+            .content(move |_, _, cx| {
+                let this = me.read(cx);
+                let width = 1064f32.min(this.width - 104.);
+                popover_panel(div())
+                    .w(px(width))
+                    .h(px(640f32.min(this.height - TITLE_BAR - 22.)))
+                    .p(px(16.))
+                    .flex()
+                    .gap(px(16.))
+                    .child(tag(&layout, "library".into()))
+                    .child(this.instrument_list(&me, width - 32. - 16. - PRESET_LIST))
+                    .child(this.preset_list(&me))
+            })
+    }
+
+    /// The instruments by family: a heading, then the cards in rows as wide as
+    /// `width` holds, in a list that scrolls.
+    fn instrument_list(&self, me: &Entity<Self>, width: f32) -> impl IntoElement + use<> {
+        let entries = self.catalog.entries();
+        let columns = (((width + CARD_GAP) / (CARD_WIDTH + CARD_GAP)) as usize).max(1);
+        let mut shelves = Vec::new();
         for family in crate::catalog::Family::ALL {
-            let mut grid = div().flex().flex_wrap().gap(px(4.));
-            for (i, e) in self.catalog.entries().iter().enumerate().filter(|(_, e)| e.family == family) {
-                let on = i == self.sel;
-                let sub = if e.maker.is_empty() {
-                    e.line.clone()
-                } else {
-                    e.maker.split([',', '(', ';']).next().unwrap_or("").trim().to_string()
-                };
-                grid = grid.child(
-                    div()
-                        .id(SharedString::from(format!("lib-{}", e.id)))
-                        .relative()
-                        .w(px(190.))
-                        .p(px(10.))
-                        .rounded(px(10.))
-                        .border_1()
-                        .cursor_pointer()
-                        .border_color(if on { self.accent_hsla(0.6) } else { hex(0, 0.) })
-                        .when(on, |d| d.bg(self.accent_hsla(0.1)))
-                        .hover(|d| d.bg(hex(0xFFFFFF, 0.07)))
-                        .flex()
-                        .flex_col()
-                        .gap(px(4.))
-                        .child(
-                            div()
-                                .text_size(px(13.))
-                                .font_weight(FontWeight::MEDIUM)
-                                .text_color(hex(TEXT, 1.))
-                                .whitespace_nowrap()
-                                .overflow_hidden()
-                                .text_ellipsis()
-                                .child(e.name.clone()),
-                        )
-                        .child(
-                            div()
-                                .text_size(px(11.))
-                                .text_color(hex(MUTED, 1.))
-                                .whitespace_nowrap()
-                                .overflow_hidden()
-                                .text_ellipsis()
-                                .child(sub),
-                        )
-                        .child(self.at(format!("lib:{}", e.id)))
-                        .on_click(cx.listener(move |this, _, _, cx| {
-                            this.pick(i);
-                            cx.notify();
-                        })),
-                );
-            }
-            list = list.child(div().flex().flex_col().gap(px(6.)).child(label(family.title(), 12., MUTED)).child(grid));
+            shelves.push(Shelf::Heading(family, shelves.is_empty()));
+            let members: Vec<usize> = (0..entries.len()).filter(|i| entries[*i].family == family).collect();
+            shelves.extend(members.chunks(columns).map(|row| Shelf::Cards(row.to_vec())));
         }
-        Some(
-            popover_panel(div())
-                .absolute()
-                .left(px(88.))
-                .top(px(TITLE_BAR + 6.))
-                .w(px(1064f32.min(self.width - 104.)))
-                .h(px(640f32.min(self.height - TITLE_BAR - 22.)))
-                .p(px(16.))
-                .flex()
-                .gap(px(16.))
-                .occlude()
-                .child(self.at("library"))
-                .child(list)
-                .child(self.preset_list(cx)),
-        )
+        let sizes = shelves
+            .iter()
+            .map(|shelf| {
+                size(
+                    px(width),
+                    px(match shelf {
+                        Shelf::Heading(_, true) => HEADING,
+                        Shelf::Heading(..) => HEADING + FAMILY_GAP,
+                        Shelf::Cards(_) => CARD_HEIGHT + CARD_GAP,
+                    }),
+                )
+            })
+            .collect();
+        div()
+            .relative()
+            .flex()
+            .flex_col()
+            .flex_1()
+            .min_w(px(0.))
+            .h_full()
+            .child(
+                v_virtual_list(me.clone(), "library-instruments", Rc::new(sizes), move |this, rows, _, cx| {
+                    rows.map(|row| match &shelves[row] {
+                        Shelf::Heading(family, first) => div()
+                            .w_full()
+                            .h(px(if *first { HEADING } else { HEADING + FAMILY_GAP }))
+                            .flex()
+                            .items_end()
+                            .pb(px(6.))
+                            .child(label(family.title(), 12., MUTED))
+                            .into_any_element(),
+                        Shelf::Cards(members) => div()
+                            .w_full()
+                            .h(px(CARD_HEIGHT + CARD_GAP))
+                            .flex()
+                            .gap(px(CARD_GAP))
+                            .children(members.iter().map(|index| this.instrument_card(*index, cx)))
+                            .into_any_element(),
+                    })
+                    .collect()
+                })
+                .track_scroll(&self.library_scroll),
+            )
+            .child(Scrollbar::vertical(&self.library_scroll).viewport_from_layout())
     }
 
-    /// The current instrument's presets, beside the instruments.
-    fn preset_list(&self, cx: &mut Context<Self>) -> impl IntoElement + use<> {
-        let row = |chosen: Chosen, text: String, cx: &mut Context<Self>| {
-            let on = *self.sound.chosen() == chosen;
+    /// An instrument of the library, to choose.
+    fn instrument_card(&self, index: usize, cx: &mut Context<Self>) -> impl IntoElement + use<> {
+        let e = &self.catalog.entries()[index];
+        let on = index == self.sel;
+        let sub = if e.maker.is_empty() {
+            e.line.clone()
+        } else {
+            e.maker.split([',', '(', ';']).next().unwrap_or("").trim().to_string()
+        };
+        div()
+            .id(SharedString::from(format!("lib-{}", e.id)))
+            .relative()
+            .flex_none()
+            .w(px(CARD_WIDTH))
+            .h(px(CARD_HEIGHT))
+            .p(px(10.))
+            .rounded(px(10.))
+            .border_1()
+            .cursor_pointer()
+            .border_color(if on { self.accent_hsla(0.6) } else { hex(0, 0.) })
+            .when(on, |d| d.bg(self.accent_hsla(0.1)))
+            .hover(|d| d.bg(hex(0xFFFFFF, 0.07)))
+            .flex()
+            .flex_col()
+            .gap(px(4.))
+            .child(
+                div()
+                    .text_size(px(13.))
+                    .font_weight(FontWeight::MEDIUM)
+                    .text_color(hex(TEXT, 1.))
+                    .whitespace_nowrap()
+                    .overflow_hidden()
+                    .text_ellipsis()
+                    .child(e.name.clone()),
+            )
+            .child(
+                div()
+                    .text_size(px(11.))
+                    .text_color(hex(MUTED, 1.))
+                    .whitespace_nowrap()
+                    .overflow_hidden()
+                    .text_ellipsis()
+                    .child(sub),
+            )
+            .child(self.at(format!("lib:{}", e.id)))
+            .on_click(cx.listener(move |this, _, _, cx| {
+                this.pick(index);
+                cx.notify();
+            }))
+    }
+
+    /// The current instrument's presets, beside the instruments: the saved ones
+    /// first, in a list that scrolls.
+    fn preset_list(&self, me: &Entity<Self>) -> impl IntoElement + use<> {
+        let saved = self.sound.saved_presets();
+        let mut rows = Vec::new();
+        if !saved.is_empty() {
+            rows.push(PresetRow::Heading("My presets", false));
+            rows.extend(saved.iter().map(|name| PresetRow::Preset(Chosen::Saved(name.clone()), name.clone())));
+        }
+        rows.push(PresetRow::Heading("Presets", !saved.is_empty()));
+        rows.extend(
+            self.sound
+                .factory_presets()
+                .iter()
+                .map(|name| PresetRow::Preset(Chosen::Factory(name.clone()), self.preset_label(name))),
+        );
+        let height = |row: &PresetRow| match row {
+            PresetRow::Heading(_, below) => PRESET_HEADING + if *below { PRESET_GAP } else { 0. },
+            PresetRow::Preset(..) => PRESET_ROW,
+        };
+        let sizes = rows.iter().map(|row| size(px(PRESET_LIST - 16.), px(height(row)))).collect();
+        div()
+            .id("library-presets")
+            .relative()
+            .flex()
+            .flex_col()
+            .flex_none()
+            .w(px(PRESET_LIST))
+            .h_full()
+            .pl(px(16.))
+            .border_l_1()
+            .border_color(hex(0xFFFFFF, 0.08))
+            .child(
+                v_virtual_list(me.clone(), "library-preset-rows", Rc::new(sizes), move |this, shown, _, cx| {
+                    shown
+                        .map(|row| match &rows[row] {
+                            PresetRow::Heading(title, _) => div()
+                                .w_full()
+                                .h(px(height(&rows[row])))
+                                .flex()
+                                .items_end()
+                                .pb(px(4.))
+                                .child(label(title, 12., MUTED))
+                                .into_any_element(),
+                            PresetRow::Preset(chosen, text) => {
+                                this.preset_row(chosen.clone(), text, cx).into_any_element()
+                            }
+                        })
+                        .collect()
+                })
+                .track_scroll(&self.preset_scroll),
+            )
+            .child(Scrollbar::vertical(&self.preset_scroll).viewport_from_layout())
+    }
+
+    /// A preset of the library, to choose.
+    fn preset_row(&self, chosen: Chosen, text: &str, cx: &mut Context<Self>) -> impl IntoElement + use<> {
+        let on = *self.sound.chosen() == chosen;
+        div().w_full().h(px(PRESET_ROW)).pb(px(2.)).child(
             div()
                 .id(SharedString::from(format!("preset-{chosen:?}")))
                 .relative()
-                .flex_none()
-                .h(px(30.))
+                .size_full()
                 .px(px(10.))
                 .flex()
                 .items_center()
@@ -3944,45 +4175,17 @@ impl Omni {
                         .whitespace_nowrap()
                         .overflow_hidden()
                         .text_ellipsis()
-                        .child(text.clone()),
+                        .child(text.to_string()),
                 )
                 .child(self.at(format!("lib:preset:{text}")))
                 .on_click(cx.listener(move |this, _, _, cx| {
                     this.pick_preset(chosen.clone());
                     cx.notify();
-                }))
-        };
-        let factory: Vec<_> = self
-            .sound
-            .factory_presets()
-            .iter()
-            .map(|name| row(Chosen::Factory(name.clone()), self.preset_label(name), cx))
-            .collect();
-        let saved: Vec<_> =
-            self.sound.saved_presets().iter().map(|name| row(Chosen::Saved(name.clone()), name.clone(), cx)).collect();
-        div()
-            .id("library-presets")
-            .flex_none()
-            .w(px(240.))
-            .h_full()
-            .overflow_y_scroll()
-            .flex()
-            .flex_col()
-            .gap(px(2.))
-            .pl(px(16.))
-            .border_l_1()
-            .border_color(hex(0xFFFFFF, 0.08))
-            .when(!saved.is_empty(), |d| {
-                d.child(div().pb(px(4.)).child(label("My presets", 12., MUTED))).children(saved).child(div().h(px(12.)))
-            })
-            .child(div().pb(px(4.)).child(label("Presets", 12., MUTED)))
-            .children(factory)
+                })),
+        )
     }
 
-    fn help_popover(&self) -> Option<impl IntoElement + use<>> {
-        if !matches!(self.popover, Popover::Help) {
-            return None;
-        }
+    fn help_popover(&self, cx: &mut Context<Self>) -> KitPopover {
         let rows = [
             ("Click a key, string or bar", "plays it"),
             ("A W S E D F T G Y H U J K O L P ;", "play from C4"),
@@ -4000,27 +4203,26 @@ impl Omni {
             ("Microphones: drag a mic", "move it; hold ⌥ to raise it; drag its dot to turn it"),
             ("Esc", "close popovers"),
         ];
-        Some(
-            popover_panel(div())
-                .absolute()
-                .left(px(320.))
-                .top(px(TITLE_BAR + 6.))
-                .w(px(470.))
-                .p(px(18.))
-                .flex()
-                .flex_col()
-                .gap(px(8.))
-                .occlude()
-                .child(self.at("helppop"))
-                .child(label("Playing Omnicoustic", 13., TEXT))
-                .children(rows.into_iter().map(|(k, v)| {
-                    div()
-                        .flex()
-                        .gap(px(12.))
-                        .text_size(px(12.))
-                        .child(div().w(px(210.)).flex_shrink_0().text_color(hex(TEXT, 1.)).child(k))
-                        .child(div().text_color(hex(MUTED, 1.)).child(v))
-                })),
+        let layout = self.layout.clone();
+        self.popover_at("help", point(px(320.), px(TITLE_BAR + 6.)), Anchor::TopLeft, Popover::is_help, cx).content(
+            move |_, _, _| {
+                popover_panel(div())
+                    .w(px(470.))
+                    .p(px(18.))
+                    .flex()
+                    .flex_col()
+                    .gap(px(8.))
+                    .child(tag(&layout, "helppop".into()))
+                    .child(label("Playing Omnicoustic", 13., TEXT))
+                    .children(rows.into_iter().map(|(k, v)| {
+                        div()
+                            .flex()
+                            .gap(px(12.))
+                            .text_size(px(12.))
+                            .child(div().w(px(210.)).flex_shrink_0().text_color(hex(TEXT, 1.)).child(k))
+                            .child(div().text_color(hex(MUTED, 1.)).child(v))
+                    }))
+            },
         )
     }
 
@@ -4300,15 +4502,7 @@ fn backdrop(b: Bounds<Pixels>, window: &mut Window) {
 impl Render for Omni {
     fn render(&mut self, window: &mut Window, cx: &mut Context<Self>) -> impl IntoElement {
         self.layout.borrow_mut().clear();
-        // In a host the keys are the host's (space is its transport), but while the add menu is searched.
-        let searching = self.add_menu().is_some();
-        if self.midi.hosted() && searching != self.focus.is_focused(window) {
-            if searching {
-                self.focus.clone().focus(window, cx);
-            } else {
-                window.blur(cx);
-            }
-        }
+        self.make_add_input(window, cx);
         let moving = self.advance();
         let viewport = window.viewport_size();
         let (w, h) = (f32::from(viewport.width), f32::from(viewport.height));
@@ -4403,23 +4597,15 @@ impl Render for Omni {
             .track_focus(&self.focus)
             .on_key_down(cx.listener(Self::key_down))
             .on_key_up(cx.listener(Self::key_up))
-            .on_mouse_down(
-                MouseButton::Left,
-                cx.listener(|this, _: &MouseDownEvent, _, cx| {
-                    if !matches!(this.popover, Popover::None) {
-                        this.popover = Popover::None;
-                        cx.notify();
-                    }
-                }),
-            )
             .child(canvas(|_, _, _| (), |b, _, window, _| backdrop(b, window)).absolute().size_full())
             .child(listeners)
             .child(graph)
             .child(self.top_bar(cx))
-            .children(self.add_menu_view(cx))
             .children(self.placing_view())
-            .children(self.help_popover())
-            .children(self.library(cx))
+            .child(self.add_menu_popover(cx))
+            .child(self.help_popover(cx))
+            .child(self.library(cx))
+            .child(self.model_menu(cx))
     }
 }
 

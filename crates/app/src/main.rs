@@ -60,8 +60,8 @@ fn parse_args() -> Args {
 
 fn main() {
     let args = parse_args();
-    gpui_kit::application().run(move |cx| {
-        gpui_kit::init(cx);
+    gpui_kit::application().with_assets(gpui_kit::assets::Assets).run(move |cx| {
+        editor::init(cx);
         cx.bind_keys([KeyBinding::new("cmd-q", Quit, None)]);
         cx.on_action(|_: &Quit, cx| cx.quit());
         cx.on_window_closed(|cx, _| cx.quit()).detach();

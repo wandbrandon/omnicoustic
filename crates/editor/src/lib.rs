@@ -4,6 +4,7 @@
 //! host's window ([`embedded`]), on what the host sends. Here too: the
 //! colours, the knob and the graph itself ([`flow`], [`graph`]).
 #![forbid(unsafe_code)]
+use gpui_kit::component::{Theme, ThemeMode};
 use gpui_kit::*;
 
 mod catalog;
@@ -28,7 +29,58 @@ pub const GROUND: u32 = 0x1F1D1B;
 pub const TEXT: u32 = 0xEDE9E3;
 pub const MUTED: u32 = 0xB8B1A8;
 pub const YELLOW: u32 = 0xE6C24A;
+/// The body of a popover: warm gray, nearly opaque ([`glass`] is the translucent one).
+pub const PANEL: u32 = 0x35312D;
 const KNOB_CAP: u32 = 0x1C1A18;
+
+/// Starts GPUI and the Kit's components, and gives them the window's look: dark,
+/// warm gray ground and panels, light warm text and a yellow accent, made from
+/// the colours above. Both the app and the plug-in's embedded window call it
+/// when GPUI starts, so every Kit component in either looks like our own
+/// drawing.
+pub fn init(cx: &mut App) {
+    gpui_kit::init(cx);
+    Theme::change(ThemeMode::Dark, None, cx);
+    Theme::update(cx, |theme| {
+        let white = |a: f32| hex(0xFFFFFF, a);
+        let yellow = |a: f32| hex(YELLOW, a);
+        let c = &mut theme.colors;
+        c.background = hex(GROUND, 1.);
+        c.foreground = hex(TEXT, 1.);
+        c.muted = white(0.05);
+        c.muted_foreground = hex(MUTED, 1.);
+        c.border = white(0.09);
+        c.input = white(0.09);
+        c.popover = hex(PANEL, 0.97);
+        c.popover_foreground = hex(TEXT, 1.);
+        c.primary = hex(YELLOW, 1.);
+        c.primary_hover = yellow(0.85);
+        c.primary_active = yellow(0.7);
+        c.primary_foreground = hex(KNOB_CAP, 1.);
+        c.secondary = white(0.05);
+        c.secondary_hover = white(0.09);
+        c.secondary_active = white(0.12);
+        c.secondary_foreground = hex(TEXT, 1.);
+        c.accent = white(0.09);
+        c.accent_foreground = hex(TEXT, 1.);
+        c.ring = yellow(0.6);
+        c.caret = hex(YELLOW, 1.);
+        c.selection = yellow(0.3);
+        c.list = white(0.);
+        c.list_even = white(0.);
+        c.list_head = white(0.);
+        c.list_hover = white(0.07);
+        c.list_active = yellow(0.1);
+        c.list_active_border = yellow(0.6);
+        c.scrollbar = white(0.);
+        c.scrollbar_thumb = white(0.22);
+        c.scrollbar_thumb_hover = white(0.4);
+        c.overlay = hex(0, 0.3);
+        theme.radius = px(8.);
+        theme.radius_lg = px(16.);
+        theme.shadow = false;
+    });
+}
 
 /// A 0xRRGGBB colour with an alpha of 0..1.
 pub fn hex(rgb: u32, a: f32) -> Hsla {

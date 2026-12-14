@@ -89,10 +89,12 @@ The toolchain is stable Rust, unpinned (1.89 or newer, for `fearless_simd`; 1.99
 A change to the sound is judged against the trial by
 `scripts/measure/score.py` (see "Where it stands"), not by tests of single
 functions against captured trial values; those were removed on 2026-11-15.
-`scripts/ui/check.sh` is the window's self-check.
+`scripts/ui/check.sh` is the window's self-check: `--smoke` (about 90 s, muted) after any
+change, `--quick` or the full run after a change to the window itself.
 
-`omnicoustic-app`, `editor` and `omnicoustic-plugin` pull GPUI;
-`--exclude` all three to skip it. Slow or local tests (every factory preset,
+`omnicoustic-app`, `editor` and `omnicoustic-plugin` pull GPUI. For work on the engine
+`cargo test-engine` and `cargo check-engine` leave all three out (about 90 crates to build
+in place of 470); `cargo test-window` tests those three alone. Slow or local tests (every factory preset,
 a bundle copied alone) are `#[ignore]`d, with what they need named at the top
 of each. The tests that need the installed trial are kept in `research/`, out of the repository.
 

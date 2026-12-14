@@ -201,6 +201,50 @@ impl Driver<'_> {
         true
     }
 
+    /// A turn of the wheel over `at`, `dy` points (down is negative).
+    async fn wheel(&mut self, at: Point<Pixels>, dy: f32) {
+        self.send(PlatformInput::Scroll(ScrollEvent {
+            position: at,
+            delta: ScrollDelta::Pixels(point(px(0.), px(dy))),
+            source: ScrollSource::Pointer,
+            modifiers: Modifiers::default(),
+            touch_phase: TouchPhase::Moved,
+        }));
+        self.frames(3).await;
+    }
+
+    /// Where a wheel turns the library's instruments (or its presets): over the list, below its heading.
+    fn over_library(&mut self, presets: bool) -> Option<Point<Pixels>> {
+        let lib = self.rect("library")?;
+        Some(point(if presets { lib.right() - px(120.) } else { lib.left() + px(120.) }, lib.top() + px(200.)))
+    }
+
+    /// Whether `name` shows whole inside the library's panel.
+    fn shows(&mut self, name: &str) -> bool {
+        let lib = self.rect("library");
+        self.rect(name)
+            .zip(lib)
+            .is_some_and(|(b, lib)| b.top() >= lib.top() + px(16.) && b.bottom() <= lib.bottom() - px(16.))
+    }
+
+    /// Scrolls the library's instruments (or presets) as a hand would until `name` shows in them, and says whether it does.
+    async fn reveal(&mut self, name: &str, presets: bool) -> bool {
+        let Some(over) = self.over_library(presets) else { return false };
+        if self.shows(name) {
+            return true;
+        }
+        for _ in 0..12 {
+            self.wheel(over, 600.).await;
+        }
+        for _ in 0..40 {
+            if self.shows(name) {
+                return true;
+            }
+            self.wheel(over, -120.).await;
+        }
+        self.shows(name)
+    }
+
     async fn drag(&mut self, name: &str, dx: f32, dy: f32) -> bool {
         let Some(b) = self.rect(name) else { return false };
         let (m, p) = (Modifiers::default(), b.center());
@@ -241,17 +285,13 @@ impl Driver<'_> {
         self.frames(2).await;
     }
 
-    /// Types text, as the system would deliver it.
+    /// Types text, as the system would deliver it: each key goes to what has the
+    /// keyboard, and what that does not take goes to the text field, if one has it.
     async fn type_text(&mut self, text: &str) {
         for c in text.chars() {
             let mut keystroke = Keystroke::parse_with_os(&c.to_string(), OperatingSystem::Mac).expect("key name");
             keystroke.key_char = Some(c.to_string());
-            self.send(PlatformInput::KeyDown(KeyDownEvent {
-                keystroke: keystroke.clone(),
-                is_held: false,
-                prefer_character_input: false,
-            }));
-            self.send(PlatformInput::KeyUp(KeyUpEvent { keystroke }));
+            let _ = self.cx.update_window(self.window, |_, window, cx| window.dispatch_keystroke(keystroke, cx));
         }
         self.frames(2).await;
     }
@@ -1408,7 +1448,7 @@ async fn presets(d: &mut Driver<'_>, r: &mut Report, quick: bool) {
     d.settle_engine().await;
     d.click("capsule:name").await;
     d.frames(2).await;
-    if !d.click("lib:k2").await {
+    if !(d.reveal("lib:k2", false).await && d.click("lib:k2").await) {
         r.fail("presets", "the library does not list K2".into());
     }
     d.frames(2).await;
@@ -1421,12 +1461,23 @@ async fn presets(d: &mut Driver<'_>, r: &mut Report, quick: bool) {
     if factory.len() < 2 {
         r.fail("presets", format!("K2 lists {} presets", factory.len()));
     }
-    if d.names().iter().filter(|n| n.starts_with("lib:preset:")).count() != factory.len() {
+    // The list scrolls: from its top, every row must come by as it is turned.
+    let mut seen = std::collections::BTreeSet::new();
+    if let Some(over) = d.over_library(true) {
+        for _ in 0..12 {
+            d.wheel(over, 600.).await;
+        }
+        for _ in 0..40 {
+            seen.extend(d.names().into_iter().filter(|n| n.starts_with("lib:preset:")));
+            d.wheel(over, -120.).await;
+        }
+    }
+    if seen.len() != factory.len() {
         r.fail("presets", "the library does not show every preset of K2".into());
     }
     if let Some(second) = factory.get(1) {
         let row = d.read(|v| format!("lib:preset:{}", v.preset_label(second)));
-        if !d.click(&row).await {
+        if !(d.reveal(&row, true).await && d.click(&row).await) {
             r.fail("presets", format!("{row} is not on screen"));
         }
         d.settle_engine().await;
@@ -1463,7 +1514,8 @@ async fn presets(d: &mut Driver<'_>, r: &mut Report, quick: bool) {
                 d.settle_engine().await;
                 d.update(|v| v.popover = Popover::Library);
                 d.frames(3).await;
-                if !d.click(&format!("lib:preset:{name}")).await {
+                let row = format!("lib:preset:{name}");
+                if !(d.reveal(&row, true).await && d.click(&row).await) {
                     r.fail("presets", format!("{name} is not on screen"));
                 }
                 d.settle_engine().await;

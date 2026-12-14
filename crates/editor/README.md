@@ -38,13 +38,13 @@ MIDI keyboards connect by themselves, also when plugged in later, and play on an
 | `model.rs` | Low-poly 3D models: grands, fortepianos, harpsichords, uprights, squares, harps, guitar, mallets, pans, kalimba, electric pianos. |
 | `stage.rs` | What rings (mirrors the keys and pedals sent), camera angles on a damped spring, projection into painter-sorted shapes and back to the floor, hit testing. |
 | `mics.rs` | The preset's microphones: the engine's frame and the model's, the mixer's values, the stereo techniques. |
-| `lib.rs` | The colours, the glass panel and the knob. |
+| `lib.rs` | The colours, the Kit's theme made from them (`init`, called by the app and by the plug-in's window when GPUI starts), the glass panel and the knob. |
 | `flow.rs`, `graph.rs` | The graph itself: viewport, wires, minimap. |
 | `embedded.rs` | GPUI inside a host's window (the plugin's). |
 | `paint.rs` | GPUI painting: the 3D view's shapes, SVG-path icons. |
 | `midi.rs` | MIDI devices: finds and connects them, sends to the engine, tells the window what was played. In a host: only hears what the host played. |
 | `sound.rs` | The window's view of the engine (`omnicoustic::session`): the preset being edited, what there is to choose, the status line. |
-| `window.rs` | The window: the nodes and what each shows, the top bar, the popovers (library, help, add menu, a strip's model menu). The graph itself is `flow.rs` and `graph.rs`. |
+| `window.rs` | The window: the nodes and what each shows, the top bar, the popovers (library, help, add menu, a strip's model menu: GPUI Kit popovers, with its input for the add menu's search and its virtual lists, with their scrollbars, for the library). The graph itself is `flow.rs` and `graph.rs`. |
 | `check.rs` | The self-check (feature `check`, which the app's `check` feature turns on). |
 
 ## Self-check

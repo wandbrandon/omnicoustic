@@ -105,7 +105,7 @@ num-complex = "0.4.6"
 libm = "0.2"
 # Property tests: the regressions and invariants each crate checks.
 proptest = "1"
-gpui-kit = { version = "=1.0.0", default-features = false, features = ["gpui-pre"] }
+gpui-kit = { version = "=1.0.0", default-features = false, features = ["gpui-pre", "component", "assets"] }
 
 # Thin link-time optimization across the crates and one codegen unit per
 # crate: the render loop's calls cross dsp, physics, effects and engine.

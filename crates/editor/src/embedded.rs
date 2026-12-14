@@ -18,7 +18,8 @@ fn with_app<R>(f: impl FnOnce(&mut App) -> R) -> R {
         let app = app.get_or_init(|| {
             Box::leak(Box::new(
                 Application::new_inaccessible(Rc::new(gpui_platform_macos::MacPlatform::new_embedded()))
-                    .run_embedded(gpui_kit::init),
+                    .with_assets(gpui_kit::assets::Assets)
+                    .run_embedded(crate::init),
             ))
         });
         app.update(f)
