@@ -12,8 +12,10 @@ fur = ["run", "--release", "-p", "omnicoustic", "--example", "fur_elise", "--"]
 # omnicoustic-app, omnicoustic-plugin) are left out, about 90 crates to build
 # in place of 470. One shape for each, so the build cache is not rebuilt for a
 # different set of features.
+# Tests use the `fast` profile: a rebuild after one edit takes seconds where
+# release takes minutes; `cargo test --release --workspace` stays the full gate.
 test-engine = [
-    "test", "--release", "--workspace",
+    "test", "--profile", "fast", "--workspace",
     "--exclude", "editor", "--exclude", "omnicoustic-app", "--exclude", "omnicoustic-plugin",
 ]
 check-engine = [

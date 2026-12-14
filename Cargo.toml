@@ -113,6 +113,16 @@ gpui-kit = { version = "=1.0.0", default-features = false, features = ["gpui-pre
 lto = "thin"
 codegen-units = 1
 
+# The tests' profile for work in progress: optimized as release, but each crate
+# compiled alone, in parallel pieces and incrementally, so one edit does not
+# recompile and re-link everything after it (`cargo test --profile fast`).
+[profile.fast]
+inherits = "release"
+lto = "off"
+codegen-units = 16
+incremental = true
+debug = 0
+
 # Live playback renders in the audio callback; unoptimized engine code runs
 # about 8x slower than real time and underruns. The engine crates (and
 # their dependencies) are optimized in dev builds too, keeping debug info

@@ -94,7 +94,9 @@ change, `--quick` or the full run after a change to the window itself.
 
 `omnicoustic-app`, `editor` and `omnicoustic-plugin` pull GPUI. For work on the engine
 `cargo test-engine` and `cargo check-engine` leave all three out (about 90 crates to build
-in place of 470); `cargo test-window` tests those three alone. Slow or local tests (every factory preset,
+in place of 470). `cargo test-engine` builds with the `fast` profile (release without
+link-time optimization, incremental): measured on 2026-12-14, the rebuild after an edit in
+`dsp` took 9 s against 261 s for release, and the tests then ran in 143 s against 103 s; `cargo test-window` tests those three alone. Slow or local tests (every factory preset,
 a bundle copied alone) are `#[ignore]`d, with what they need named at the top
 of each. The tests that need the installed trial are kept in `research/`, out of the repository.
 
