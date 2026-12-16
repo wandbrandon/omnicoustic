@@ -1,59 +1,109 @@
 # Omnicoustic
 
-A modelled-instrument sound engine in Rust: a port of a reference
-instrument's sound engine, checked stage by stage against its running trial.
-The goal is that every factory preset sounds the same as in the trial.
+Omnicoustic is a modelled instrument: pianos, harps, mallets, a pipe organ and a violin, computed from physics as you play. It's written in Rust and runs on its own or as a plug-in in your DAW.
 
-    cargo run --release -p omnicoustic --example fur_elise -- --preset "Shigeru Kawai SK-EX Warm" --wav OUT.wav
+![A grand piano seen from the inside, with a C major chord held and its five strings lit](docs/images/piano.png)
 
-renders Für Elise; `--midi FILE` renders a MIDI file instead, `--list
---instrument NAME` lists an instrument's presets. Live playing is the app's.
+## What it can do
 
-The `omnicoustic` renderer plays every instrument of the library, keyed,
-organ or violin, with the same options (`--tail`, `--threads`, `--polyphony`, `--dry`,
-`--verbose` and the rest; its file's head lists them):
+There are 54 instruments and 868 presets: concert grands, an upright, fortepianos, harpsichords, electric pianos, a Clavinet, harps, a guitar, vibraphones, marimba, steel drum, hand pans, a three-manual church organ and a violin.
 
-    cargo run --release -p omnicoustic --bin omnicoustic -- \
-        --preset "Baroque Cathedral I" --midi in.mid --wav out.wav --verbose
+Most of the sound is calculated while you play. On a piano that means hammers hitting strings, strings ringing in sympathy, dampers, half-pedalling and a soundboard. The organ models its pipes and their wind, and the violin has a bow that sticks and slips on the string. Recordings only fill in details, such as pedal and key noises.
 
-Nothing in this workspace reads the trial's files: the app, the plugin, the
-renderers and the probes play the instrument library in `library/`, RON
-files and WAV samples converted once from the trial's data
-(`library::files` describes the layout):
+The window lays the signal out from left to right, and it moves as you play:
 
-    cargo run --release -p omnicoustic-app                  # the window
-    cargo run --release -p omnicoustic --bin omnicoustic -- \
-        --preset "Shigeru Kawai SK-EX Warm" --midi in.mid --wav out.wav
+![The node graph: MIDI, piano, microphones, delay, two equalizers, reverb and output](docs/images/graph.png)
 
-What does read them (the package and preset readers, the converter that
-writes `library/`, the probes that compare with the trial's dumps) is kept
-in `research/`, outside this workspace and out of the repository.
+- **Shape the instrument.** Change the hammer hardness, strike point, tuning, dynamics and wear, or pull stops on the organ.
+- **Place microphones.** Drag up to eight around the instrument, pick a model for each, and mix them. A–B, X–Y, ORTF, M–S and binaural setups are one click away.
+- **Add effects.** Drop up to three on the wire, before the reverb: tremolo, wah, chorus, flanger, phaser, delay, fuzz, amp, compressor or EQ.
+- **Play it.** MIDI keyboards connect by themselves, with all the pedals, pitch bend and MPE. No keyboard? Click the keys, or type on the `A` to `;` row.
+- **Render files.** A command-line tool turns a MIDI file into a WAV with any preset.
 
-A build running from this checkout finds `library/` by itself;
-`$OMNICOUSTIC_LIBRARY` names another, and a bundle (app or plugin) plays the
-one inside it (`crates/omnicoustic/src/library.rs`).
+![The church organ, with the pipes that are sounding lit](docs/images/organ.png)
 
-## Where it stands
+Some things aren't done yet. The harpsichord's registers and the MIDI recorder are in the window but don't reach the engine, and there's no menu for temperaments or rooms. The app and plug-in have only been run on macOS. The [full list of controls](crates/editor/SETTINGS.md) says what works and what doesn't.
 
-Every factory preset is rendered by the trial and by us from the same test
-MIDI and scored by how audible the difference is (1 = just noticeable):
+## Run it
 
-    python3 scripts/measure/render.py trial    # once per test MIDI: the trial's references
-    python3 scripts/measure/render.py ours
-    python3 scripts/measure/score.py --midi full
+You need a Mac, a current stable [Rust](https://rustup.rs) (1.100 is what we build with) and Apple's command line tools (`xcode-select --install`).
 
-`docs/audibility-metric.md` has the method, the evidence that the score
-follows hearing, and the latest results.
+```sh
+git clone https://github.com/wandbrandon/omnicoustic.git
+cd omnicoustic
+cargo run --release -p omnicoustic-app
+```
 
-The violin is our own instrument on an engine recreated from a reference
-violin: with its plain body and no room it is scored against the reference's render
-of `fixtures/midi/violin.mid` (169 parts, each under its settings) the same
-way, and sits at the reference's own take-to-take difference. Its bodies and presets
-are ours (`crates/violin/examples/library.rs` writes them into the library)
-and it plays in the library's rooms; `crates/editor/SETTINGS.md` lists
-the reference's settings against it.
+The first build takes a few minutes. To open on a particular instrument, add its id: `cargo run --release -p omnicoustic-app -- harp`.
 
-## Layout
+To render a MIDI file instead:
+
+```sh
+cargo run --release -p omnicoustic --bin omnicoustic -- \
+    --preset "Baroque Cathedral I" --midi fixtures/midi/organ.mid --wav organ.wav
+```
+
+`--list-presets` prints every preset name.
+
+## Use it in your DAW (VST3, AU, CLAP)
+
+One script builds the plug-in in all three formats. You need the same tools as above; the Steinberg SDK, CMake and full Xcode aren't required.
+
+Close your DAW, then run:
+
+```sh
+scripts/plugin/install.sh
+```
+
+Open the DAW, rescan plug-ins if Omnicoustic isn't listed, and add it to an instrument track.
+
+| Format | Installed in | Use it for |
+|---|---|---|
+| VST3 | `~/Library/Audio/Plug-Ins/VST3` | Ableton Live, Cubase, Reaper, Bitwig and most others |
+| Audio Unit | `~/Library/Audio/Plug-Ins/Components` | Logic, GarageBand |
+| CLAP | `~/Library/Audio/Plug-Ins/CLAP` | Bitwig, Reaper |
+
+**If you only want the VST3**, build without installing and copy that one bundle:
+
+```sh
+scripts/plugin/install.sh --build-only
+mkdir -p ~/Library/Audio/Plug-Ins/VST3
+rm -rf ~/Library/Audio/Plug-Ins/VST3/Omnicoustic.vst3
+cp -R target/plugin/Omnicoustic.vst3 ~/Library/Audio/Plug-Ins/VST3/
+```
+
+Use the script rather than plain `cargo build`. Cargo only makes the library file; the script turns it into a signed bundle with the instruments inside, so it plays wherever you put it.
+
+The script is for macOS and builds for the kind of Mac it runs on. There's no Windows or Linux plug-in yet. [The plug-in's README](crates/plugin/README.md) covers automation, installing on another Mac, and testing.
+
+## How close is it?
+
+The keyed instruments and the organ are ports of a reference instrument's engine, and the goal is for every factory preset to sound the same. We render the same MIDI through both and score the difference with a hearing model, where 1 is the smallest difference a careful listener could notice.
+
+In the latest full run, 696 of the 800 keyed presets and all 56 organ presets scored below 1. That's a model's opinion: nobody has done a proper listening test yet. [The method and results](docs/audibility-metric.md) are written up in full.
+
+The violin is its own instrument, with our own bodies and presets, on an engine recreated from a reference violin.
+
+## Working on the code
+
+Read [the code principles](docs/code-principles.md) first. In short: write the maths rather than the machine, stay in pure Rust, and judge changes by ear. [The plan](docs/plan.md) says where things are headed.
+
+### Tests
+
+```sh
+cargo test-engine                # everything but the window: the everyday run
+cargo test-window                # the window, app and plug-in
+scripts/ui/check.sh --smoke      # drives the real window, muted, in about 90 seconds
+cargo test --release --workspace # the full set
+```
+
+- `cargo test-engine` uses the `fast` profile, which skips link-time optimization. After an edit in `dsp` it rebuilds in 9 s instead of 261 s, though the tests take 143 s instead of 103 s (measured 2026-12-14). `cargo check-engine` only type-checks the same crates.
+- Run the smoke check after any change, and `--quick` or the full check after changing the window.
+- If a change affects the sound, score it with `scripts/measure/score.py`.
+- Slow tests are marked `#[ignore]`, and each file says what they need.
+- Format only the crates you touched, with `cargo fmt -p <crate>`. `cargo fmt --all` would also reformat `vendor/gpui`.
+
+### Layout
 
 | Path | What |
 |---|---|
@@ -73,36 +123,15 @@ the reference's settings against it.
 | `scripts/measure` | The test MIDI, the scores of our renders against the trial's, the metric's own check (the scripts that drive the trial are local, not in the repository) |
 | `tools/compare` | Scores a render of ours against the trial's: the hearing model and its terms |
 | `tools/probes` | Read-only diagnostics over the library (one example each): key preparation, mode tables, preset features, the live MIDI path |
-| `library` | The instrument library: 58 instruments with their samples, 800 factory presets, the rooms (generated) |
+| `library` | The instrument library: instruments with their samples, 868 factory presets, the rooms (generated) |
 | `fixtures` | Test MIDI files (`midi/`), the organ tests' data and the violin chain's recorded input (`violin/`) |
 | `docs/plan.md` | The plan: simplify, readable equations, fast on every platform |
 | `docs/audibility-metric.md` | How ours is measured against the trial, and the evidence the score works |
 | `docs/code-principles.md` | How numeric code is written: the maths not the machine, std and math crates before hand-written maths, nothing platform-specific, parity judged by ear |
 | `crates/editor/SETTINGS.md` | Every control of the reference interface against what the window shows |
 
-## Tests
+### The instrument library
 
-    cargo test --release --workspace
+Everything plays from `library/`: RON files and short WAV samples. A build in this checkout finds it by itself, a plug-in carries its own copy, and `$OMNICOUSTIC_LIBRARY` points to another one.
 
-The toolchain is stable Rust, unpinned (1.89 or newer, for `fearless_simd`; 1.99.1 is what it is built with). `rustfmt.toml` sets the format; format with a package list (`cargo fmt -p engine -p prepare ...`), never `cargo fmt --all`, which would also format `vendor/gpui`. `cargo clippy --workspace --all-targets` runs clean of errors.
-
-A change to the sound is judged against the trial by
-`scripts/measure/score.py` (see "Where it stands"), not by tests of single
-functions against captured trial values; those were removed on 2026-11-15.
-`scripts/ui/check.sh` is the window's self-check: `--smoke` (about 90 s, muted) after any
-change, `--quick` or the full run after a change to the window itself.
-
-`omnicoustic-app`, `editor` and `omnicoustic-plugin` pull GPUI. For work on the engine
-`cargo test-engine` and `cargo check-engine` leave all three out (about 90 crates to build
-in place of 470). `cargo test-engine` builds with the `fast` profile (release without
-link-time optimization, incremental): measured on 2026-12-14, the rebuild after an edit in
-`dsp` took 9 s against 261 s for release, and the tests then ran in 143 s against 103 s; `cargo test-window` tests those three alone. Slow or local tests (every factory preset,
-a bundle copied alone) are `#[ignore]`d, with what they need named at the top
-of each. The tests that need the installed trial are kept in `research/`, out of the repository.
-
-## Ground rules
-
-The installed trial is never modified; runtime inspection uses a re-signed
-debug copy in a scratch folder. The trial's own files are not checked in: packages and renders stay
-under `target/`. The instrument library in `library/` is converted from the
-trial's data, so it is kept to this repository.
+The library was converted from the reference trial's data, so please keep it, and any plug-in built with it, to your own machines. The tools that read the original files aren't in this repository, and the installed trial is never modified.

@@ -78,8 +78,12 @@ fn main() {
             ..Default::default()
         };
         let instrument = args.instrument.clone();
-        // A check plays to the device, so its blocks are timed, but muted.
-        let sounding = if args.check.is_some() { audio::Sounding::Muted } else { audio::Sounding::Heard };
+        // A check plays to the device, so its blocks are timed, but muted; a snapshot's chord is only to be seen.
+        let sounding = if args.check.is_some() || args.snapshot.is_some() {
+            audio::Sounding::Muted
+        } else {
+            audio::Sounding::Heard
+        };
         // GPUI opens the window on its executor; the rest follows once it is open.
         let opening = gpui_kit::open_window(options, cx, move |window, cx| {
             let view = cx.new(|cx| Omni::new(&instrument, |midi| Arc::new(audio::Device::new(midi, sounding)), cx));
